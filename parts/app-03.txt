@@ -1,0 +1,1184 @@
+ "https://commons.wikimedia.org/wiki/File:%E6%B4%B1%E6%B5%B7%E4%B8%8B%E5%92%8C%E6%B9%BE%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD_2025-07-24_01.jpg"
+    }
+   ]
+  }
+ ],
+ "德宏傣族景颇族自治州": [
+  {
+   "role": "flagship",
+   "kind": "旗舰植物",
+   "name": "董棕",
+   "latin": "Caryota obtusa",
+   "badge": "国家二级保护野生植物",
+   "text": "高大的棕榈类植物，二回羽状大叶如鱼尾展开，见于盈江铜壁关一带热带季雨林。",
+   "more": "董棕茎干富含淀粉，历史上曾为山民的救荒食物。铜壁关自然保护区是德宏热带森林的重要保存地。",
+   "img": "assets/ffe2e076cd484109.jpg",
+   "credit": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Caryota_obtusa_kz01.jpg",
+   "gallery": [
+    {
+     "img": "assets/ffe2e076cd484109.jpg",
+     "cap": "董棕",
+     "credit": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Caryota_obtusa_kz01.jpg"
+    },
+    {
+     "img": "assets/c46f551a50dbcf9e.jpg",
+     "cap": "董棕全貌 · 羽叶展开",
+     "credit": "Kahuroa · Public domain · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Caryota_obtusa.jpg"
+    },
+    {
+     "img": "assets/a335c813cdcd7ed9.jpg",
+     "cap": "小羽片特写 · 鱼尾状叶",
+     "credit": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Caryota_obtusa_kz03.jpg"
+    },
+    {
+     "img": "assets/de78ceed3f6ee193.jpg",
+     "cap": "开花结果后枯萎 · 棕榈的一生",
+     "credit": "KATHERINE WAGNER-REISS · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Caryota_obtusa%E2%80%94fruiting_in_this_monocarpic_species_05.jpg"
+    }
+   ]
+  },
+  {
+   "role": "flower",
+   "kind": "代表花卉",
+   "name": "凤凰花",
+   "latin": "Delonix regia",
+   "badge": "边城夏日 · 红霞满树",
+   "text": "凤凰木夏日开花，满树橙红如霞，芒市、瑞丽的街道与村寨常以凤凰花为行道树。",
+   "more": "凤凰木原产马达加斯加，在德宏的热带季风气候中花期长、长势盛，是边城夏日的标志色彩。",
+   "img": "assets/4e196178aa9ce316.jpg",
+   "credit": "Alejandro  Bayer Tamayo from Armenia, Colombia · CC BY-SA 2.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Acacia_roja_-_Flamboyant_(Delonix_regia)_-_Flor_(14343722568).jpg",
+   "gallery": [
+    {
+     "img": "assets/4e196178aa9ce316.jpg",
+     "cap": "凤凰花",
+     "credit": "Alejandro  Bayer Tamayo from Armenia, Colombia · CC BY-SA 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Acacia_roja_-_Flamboyant_(Delonix_regia)_-_Flor_(14343722568).jpg"
+    },
+    {
+     "img": "assets/20826ceac17d9329.jpg",
+     "cap": "凤凰木全貌 · 满树红霞",
+     "credit": "Timothy A · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Delonix_regia_-_Gulmohar_Theppakadu_Junction_Mudumalai_Apr24_A7C_10871.jpg"
+    },
+    {
+     "img": "assets/d3238d3b4a94f3e0.jpg",
+     "cap": "凤凰花特写 · 红瓣黄纹",
+     "credit": "Ahmed Nisar · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Delonix_regia_(Gulmohar)_flower_petal.jpg"
+    },
+    {
+     "img": "assets/a4063c2ed0c3d29c.jpg",
+     "cap": "花簇与羽叶",
+     "credit": "דג קטן · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Delonix_regia_21.jpg"
+    }
+   ]
+  },
+  {
+   "role": "scenery",
+   "kind": "自然风光",
+   "name": "瑞丽江",
+   "latin": "",
+   "badge": "中缅边境江河",
+   "text": "瑞丽江流经瑞丽坝子，姐告一带江面开阔，两岸田园与村寨相连，是边境风光的代表。",
+   "more": "瑞丽江为伊洛瓦底江水系，德宏坝子多沿江分布。江畔的傣族村寨与田园构成滇西边境的日常图景。",
+   "img": "assets/ffceb93931faf7cb.jpg",
+   "credit": "瑞丽江的河水 · CC BY-SA 4.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:%E7%91%9E%E4%B8%BD%E6%B1%9F%E5%A7%90%E5%91%8A%E6%AE%B501.jpg",
+   "anchorArch": "river",
+   "gallery": [
+    {
+     "img": "assets/ffceb93931faf7cb.jpg",
+     "cap": "瑞丽江姐告段",
+     "credit": "瑞丽江的河水 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E7%91%9E%E4%B8%BD%E6%B1%9F%E5%A7%90%E5%91%8A%E6%AE%B501.jpg"
+    },
+    {
+     "img": "assets/39c4f569bffc04d7.jpg",
+     "cap": "瑞丽江河谷 · 云雾山峦",
+     "credit": "瑞丽江的河水 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E7%91%9E%E4%B8%BD%E6%B1%9F_2018-06-23_03.jpg"
+    },
+    {
+     "img": "assets/4bb03a1bf22645bf.jpg",
+     "cap": "瑞丽江宽阔江面",
+     "credit": "jason_she · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E7%91%9E%E4%B8%BD%E6%B1%9F_-_panoramio.jpg"
+    },
+    {
+     "img": "assets/74bb6f406b7d84d3.jpg",
+     "cap": "江峡之间 · 边境江河",
+     "credit": "Eiquay at Burmese Wikipedia · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E1%80%9B%E1%80%BD%E1%80%BE%E1%80%B1%E1%80%9C%E1%80%AE%E1%80%99%E1%80%BC%E1%80%85%E1%80%BA.jpg"
+    }
+   ]
+  }
+ ],
+ "怒江傈僳族自治州": [
+  {
+   "role": "flagship",
+   "kind": "旗舰植物",
+   "name": "贡山三尖杉",
+   "latin": "Cephalotaxus lanceolata",
+   "badge": "珍稀濒危植物",
+   "text": "产于贡山一带，轮生枝条平展下垂、叶线形而长，是三尖杉属中分布狭窄的珍稀种类。",
+   "more": "贡山三尖杉生长于怒江流域湿润山地，种群稀少。图廊照片为清迈的研究级观察记录，按异名 Cephalotaxus griffithii 鉴定，与贡山种群同种。",
+   "img": "assets/eceb702169c6d8cc.jpg",
+   "credit": "Caleb Catto · CC BY · iNaturalist",
+   "src": "https://www.inaturalist.org/observations/134932246",
+   "gallery": [
+    {
+     "img": "assets/eceb702169c6d8cc.jpg",
+     "cap": "贡山三尖杉枝叶 · 异名 C. griffithii，清迈观察记录",
+     "credit": "Caleb Catto · CC BY · iNaturalist",
+     "src": "https://www.inaturalist.org/observations/134932246"
+    },
+    {
+     "img": "assets/6117ac05654de94f.jpg",
+     "cap": "树干与平展枝条",
+     "credit": "Caleb Catto · CC BY · iNaturalist",
+     "src": "https://www.inaturalist.org/observations/134932246"
+    },
+    {
+     "img": "assets/a443c8b2befab1af.jpg",
+     "cap": "线形叶特写 · 两列排列",
+     "credit": "Caleb Catto · CC BY · iNaturalist",
+     "src": "https://www.inaturalist.org/observations/134932246"
+    }
+   ]
+  },
+  {
+   "role": "flower",
+   "kind": "代表花卉",
+   "name": "大白杜鹃",
+   "latin": "Rhododendron decorum",
+   "badge": "峡谷高山 · 白花成簇",
+   "text": "怒江峡谷两侧高山带，大白杜鹃春夏盛开，洁白花团缀于云雾缭绕的山坡。",
+   "more": "怒江流域海拔落差大，杜鹃种类丰富，花期自峡谷向高山推进，是三江并流区域的植物多样性缩影。",
+   "img": "assets/d4706fdf34b28f29.jpg",
+   "credit": "Daderot · CC0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_decorum_-_RHS_Garden_Harlow_Carr_-_North_Yorkshire,_England_-_DSC01270.jpg",
+   "gallery": [
+    {
+     "img": "assets/d4706fdf34b28f29.jpg",
+     "cap": "大白杜鹃",
+     "credit": "Daderot · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_decorum_-_RHS_Garden_Harlow_Carr_-_North_Yorkshire,_England_-_DSC01270.jpg"
+    },
+    {
+     "img": "assets/e9281ded5035c2a9.jpg",
+     "cap": "心叶大白杜鹃（亚种）· 比利时根特植物园",
+     "credit": "阿橋 HQ · CC BY-SA 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E5%BF%83%E8%91%89%E5%A4%A7%E7%99%BD%E6%9D%9C%E9%B5%91_Rhododendron_decorum_ssp_cordatum_-%E6%AF%94%E5%88%A9%E6%99%82_Ghent_University_Botanical_Garden,_Belgium-_(9227098637).jpg"
+    },
+    {
+     "img": "assets/51369e6c2f1e6dd9.jpg",
+     "cap": "植株全貌 · 加拿大 VanDusen 植物园",
+     "credit": "Daderot · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_decorum_-_VanDusen_Botanical_Garden_-_Vancouver,_BC_-_DSC07285.jpg"
+    },
+    {
+     "img": "assets/092866af6b286e53.jpg",
+     "cap": "叶丛 · 德国马尔堡植物园",
+     "credit": "Krzysztof Golik · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_decorum_in_Marburg_BG_(1).jpg"
+    }
+   ]
+  },
+  {
+   "role": "scenery",
+   "kind": "自然风光",
+   "name": "怒江大峡谷",
+   "latin": "",
+   "badge": "三江并流核心区",
+   "text": "怒江在高黎贡山与碧罗雪山之间深切成谷，江面湍急、两岸村寨悬于半山，是东方大峡谷的代表。",
+   "more": "怒江大峡谷属三江并流世界自然遗产，傈僳族、独龙族、怒族世居于此，溜索与栈道曾是过江的日常。",
+   "img": "assets/99f7757ed15f376b.jpg",
+   "credit": "山海风 · CC BY-SA 3.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:%E6%80%92%E6%B1%9F%E5%B3%A1%E8%B0%B7_-_panoramio.jpg",
+   "anchorArch": "canyon",
+   "gallery": [
+    {
+     "img": "assets/99f7757ed15f376b.jpg",
+     "cap": "怒江峡谷",
+     "credit": "山海风 · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E6%80%92%E6%B1%9F%E5%B3%A1%E8%B0%B7_-_panoramio.jpg"
+    },
+    {
+     "img": "assets/30b1919606c524b2.jpg",
+     "cap": "怒江大峡谷 · 云雾深切",
+     "credit": "Chentaocui · CC BY 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:The_Grand_Canyon_of_the_Nujiang_River,_Yunnan,_China_-_2019_May.jpg"
+    },
+    {
+     "img": "assets/f0a877dc5157f80a.jpg",
+     "cap": "怒江福贡段 · 航拍",
+     "credit": "瑞丽江的河水 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E6%80%92%E6%B1%9F%E7%A6%8F%E8%B4%A1%E6%AE%B5_-_%E8%88%AA%E6%8B%8D_-_2024-06-02_04.jpg"
+    },
+    {
+     "img": "assets/c1bb168dbe6063ae.jpg",
+     "cap": "贡山石门关 · 峡谷江面",
+     "credit": "Kcx36 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E8%B4%A1%E5%B1%B1%E5%8E%BF%E7%9F%B3%E9%97%A8%E5%85%B3_2026-02-27.jpg"
+    }
+   ]
+  }
+ ],
+ "迪庆藏族自治州": [
+  {
+   "role": "flagship",
+   "kind": "旗舰植物",
+   "name": "高山杜鹃",
+   "latin": "Rhododendron spp.",
+   "badge": "高山灌丛代表类群",
+   "text": "香格里拉高山带杜鹃种类繁多，春夏之交花团锦簇，与草甸、雪山构成滇西北的高山花园。",
+   "more": "迪庆是杜鹃属植物的重要分布区，从河谷到雪线均有种类分布。花季与高山草甸的格桑花、绿绒蒿接力开放。",
+   "img": "assets/03f06524b0f6627c.jpg",
+   "credit": "Daderot · CC0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_decorum_-_RHS_Garden_Harlow_Carr_-_North_Yorkshire,_England_-_DSC01277.jpg",
+   "gallery": [
+    {
+     "img": "assets/03f06524b0f6627c.jpg",
+     "cap": "大白杜鹃 · 高山杜鹃代表",
+     "credit": "Daderot · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_decorum_-_RHS_Garden_Harlow_Carr_-_North_Yorkshire,_England_-_DSC01277.jpg"
+    },
+    {
+     "img": "assets/1ba671678779aa31.jpg",
+     "cap": "黄杯杜鹃花序 · 香格里拉野外观察记录",
+     "credit": "Morten Ross · CC BY · iNaturalist",
+     "src": "https://www.inaturalist.org/observations/393916475"
+    },
+    {
+     "img": "assets/d83ab8bd93473be5.jpg",
+     "cap": "高山杜鹃岩生境 · 香格里拉",
+     "credit": "Morten Ross · CC BY · iNaturalist",
+     "src": "https://www.inaturalist.org/observations/393916475"
+    },
+    {
+     "img": "assets/07429ffeefb3cfac.jpg",
+     "cap": "腋花杜鹃灌丛 · 香格里拉野外",
+     "credit": "Morten Ross · CC BY · iNaturalist",
+     "src": "https://www.inaturalist.org/observations/393916319"
+    }
+   ]
+  },
+  {
+   "role": "flower",
+   "kind": "代表花卉",
+   "name": "绿绒蒿",
+   "latin": "Meconopsis betonicifolia",
+   "badge": "高山蓝花 · 雪山脚下",
+   "text": "绿绒蒿花色天蓝、姿态清雅，生长于迪庆高山草甸与灌丛边缘，是高山花卉中的明星。",
+   "more": "绿绒蒿属多分布于喜马拉雅至横断山区，迪庆的高山带是其重要栖息地，花期集中在初夏。",
+   "img": "assets/9aad719e439296ff.jpg",
+   "credit": "Krzysztof Golik · CC BY-SA 4.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Meconopsis_betonicifolia_01.jpg",
+   "gallery": [
+    {
+     "img": "assets/9aad719e439296ff.jpg",
+     "cap": "绿绒蒿",
+     "credit": "Krzysztof Golik · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Meconopsis_betonicifolia_01.jpg"
+    },
+    {
+     "img": "assets/53c1a7302798be1a.jpg",
+     "cap": "绿绒蒿单朵 · 冰岛阿克雷里植物园",
+     "credit": "Hedwig Storch · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Scheinmohn_(Meconopsis_betonicifolia)_5863.JPG"
+    },
+    {
+     "img": "assets/58c9789ad7b1c6e4.jpg",
+     "cap": "蓝花与粉色花丛",
+     "credit": "Jerzy Strzelecki · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Meconopsis_betonicifolia_01(js).jpg"
+    },
+    {
+     "img": "assets/195bed61e0e71c56.jpg",
+     "cap": "花苞与露珠",
+     "credit": "Vinayaraj · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Meconopsis_betonicifolia_-_Himalayan_blue_poppy_on_way_from_Gangria_to_Hemkund_at_Valley_of_Flowers_National_Park_-_during_LGFC_-_VOF_2019_(7).jpg"
+    }
+   ]
+  },
+  {
+   "role": "scenery",
+   "kind": "自然风光",
+   "name": "梅里雪山",
+   "latin": "",
+   "badge": "卡瓦格博 · 云南最高峰",
+   "text": "梅里雪山主峰卡瓦格博海拔6740米，为云南最高峰。飞来寺一带是观日照金山的经典位置。",
+   "more": "梅里雪山是藏传佛教神山，至今保持未登顶纪录。澜沧江在山脚深切而过，雪山与峡谷垂直落差惊人。",
+   "img": "assets/ca0e15f9d5ce8586.jpg",
+   "credit": "瑞丽江的河水 · CC BY-SA 4.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E6%A0%B8%E5%BF%83%E5%B1%B1%E5%B3%B0%E5%85%A8%E6%99%AF_-_2025-05-10_IMG_3463.jpg",
+   "anchorArch": "snowPeak",
+   "gallery": [
+    {
+     "img": "assets/ca0e15f9d5ce8586.jpg",
+     "cap": "梅里雪山核心山峰全景",
+     "credit": "瑞丽江的河水 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E6%A0%B8%E5%BF%83%E5%B1%B1%E5%B3%B0%E5%85%A8%E6%99%AF_-_2025-05-10_IMG_3463.jpg"
+    },
+    {
+     "img": "assets/744f5fa10c6275fe.jpg",
+     "cap": "梅里雪山日照金山",
+     "credit": "JL Cogburn · CC BY-SA 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Kawagebo_%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A,_Meili_Snow_Mountains_%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1,_Yunnan,_2009_(51993576390).jpg"
+    },
+    {
+     "img": "assets/fe7e1eec5f564ac1.jpg",
+     "cap": "卡瓦格博峰 · 云海之上",
+     "credit": "Eric Feng · CC BY-SA 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A.jpg"
+    },
+    {
+     "img": "assets/a5928873cf8a49c7.jpg",
+     "cap": "卡瓦格博峰全景 · 晴空",
+     "credit": "瑞丽江的河水 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A%E5%B3%B0_-_2025-05-10_IMG_3513.jpg"
+    }
+   ]
+  }
+ ]
+};
+
+/* ---------- 专属视图标注小窗口 ----------
+   每州市 3 个标注点（旗舰植物 / 代表花卉 / 自然风光），锚点落在专属视图
+   实际生成的对应 3D 元素上（buildSet 注册坐标），折叠竖线与小窗口逐帧
+   跟随投影；默认展开旗舰植物，其余以圆点标记点击切换。点击小窗口展开
+   1:1 分屏：左半 3D 图示放大对准该物种，右半详情大图与完整介绍
+   （移动端上下划分），关闭后镜头柔和回到专属视图全屏。
+   真实照片均为 Wikimedia Commons / iNaturalist 开放授权图，详情右半为
+   图廊（大图+图注/来源+横向缩略图，箭头/滑动/方向键切换），每条 2–4 张，
+   逐张注明作者、授权与原图页；玉龙蕨、贡山三尖杉为研究级观察记录，
+   已注明学名异名与拍摄地。望天树、大树杜鹃开放照片稀缺，各 2 张。 */
+var calloutState={region:null,active:0,visible:false,cardOpen:true,split:false,
+ anchors:null,world:[null,null,null],screen:[null,null,null],
+ cardX:-999,cardY:-999,cardInit:false,showTimer:null};
+var splitCamImpl=null, splitResetImpl=null;
+var coLayer=document.getElementById('calloutLayer'),
+    coDots=document.getElementById('calloutDots'),
+    coCard=document.getElementById('calloutCard'),
+    coLine=document.getElementById('calloutLine'),
+    coEnd=document.getElementById('calloutEnd'),
+    splitPanel=document.getElementById('splitPanel'),
+    splitTag=document.getElementById('splitTag');
+var coDotEls=[];
+for(var coi=0;coi<3;coi++){
+ var coBtn=document.createElement('button');
+ coBtn.type='button'; coBtn.className='co-dot'; coBtn.setAttribute('data-co',coi);
+ coBtn.innerHTML='<i></i><span></span>';
+ coDots.appendChild(coBtn); coDotEls.push(coBtn);
+}
+function coEsc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+/* 移动端照片走 560px 小图（assets/callouts/m/），桌面用原图；原图链接不变 */
+function mobImg(src){return (isMobileLayout()&&src&&src.indexOf('assets/callouts/')===0)
+ ?src.replace('assets/callouts/','assets/callouts/m/'):src;}
+function coItems(){return CALLOUTS[calloutState.region]||[];}
+function registerCalloutAnchors(name,anchors){
+ if(name===focusName||name===calloutState.region)calloutState.anchors=anchors;
+ calloutState.pendingAnchors=calloutState.pendingAnchors||{};
+ calloutState.pendingAnchors[name]=anchors;
+}
+function renderCalloutDots(){
+ var items=coItems();
+ coDotEls.forEach(function(el,i){
+  var it=items[i];
+  el.style.display=it?'':'none';
+  if(!it)return;
+  el.querySelector('span').textContent=it.name;
+  el.setAttribute('aria-label','查看'+it.kind+'：'+it.name);
+  el.classList.toggle('active',i===calloutState.active&&calloutState.cardOpen);
+ });
+}
+function renderCalloutCard(){
+ var it=coItems()[calloutState.active]; if(!it)return;
+ var img=it.img
+  ?'<div class="co-img"><img src="'+coEsc(mobImg(it.img))+'" alt="'+coEsc(it.name)+'真实照片" loading="lazy" decoding="async">'
+  :'<div class="co-img noimg">文字介绍 · 暂无开放授权照片';
+ coCard.innerHTML='<div class="co-card-in">'+img+
+  '<button class="co-close" type="button" aria-label="关闭小窗口">✕</button></div>'+
+  '<div class="co-body"><div class="co-kind">'+coEsc(it.kind)+' · '+coEsc(INFO[calloutState.region].short)+'</div>'+
+  '<div><h3>'+coEsc(it.name)+'</h3>'+(it.latin?'<span class="co-latin">'+coEsc(it.latin)+'</span>':'')+'</div>'+
+  '<span class="co-badge">'+coEsc(it.badge)+'</span>'+
+  '<p class="co-text">'+coEsc(it.text)+'</p>'+
+  '<div class="co-foot"><span class="co-credit">'+(it.credit
+    ?'图：'+coEsc(it.credit)+' <a href="'+coEsc(it.src)+'" target="_blank" rel="noopener">原图</a>'
+    :'暂无可查证的开放授权照片')+'</span>'+
+  '<button class="co-expand" type="button">展开详情 →</button></div></div></div>';
+ coCard.classList.toggle('hide',!calloutState.cardOpen);
+ renderCalloutDots();
+}
+function galleryOf(it){
+ if(it.gallery&&it.gallery.length)return it.gallery;
+ if(it.img)return [{img:it.img,cap:it.name,credit:it.credit,src:it.src}];
+ return [];
+}
+/* 图廊切换：预加载完成后柔和淡入淡出，缩略图横向滑动跟随；箭头/缩略图/
+   触摸左右滑/键盘方向键均可切换，不重渲染整个面板以免打断滚动位置 */
+function setGallery(it,gal,i){
+ if(!gal.length)return;
+ i=((i%gal.length)+gal.length)%gal.length;
+ if(i===calloutState.gal)return;
+ calloutState.gal=i;
+ var g=gal[i], main=document.getElementById('spMain');
+ if(!main)return;
+ var swap=function(){
+  main.src=mobImg(g.img);
+  main.alt=it.name+'真实照片：'+(g.cap||'');
+  main.classList.remove('fading');
+ };
+ main.classList.add('fading');
+ var pre=new Image();
+ pre.onload=function(){setTimeout(swap,REDUCED?0:160);};
+ pre.onerror=swap;
+ pre.src=mobImg(g.img);
+ if(pre.complete&&pre.naturalWidth)setTimeout(swap,REDUCED?0:160);
+ var cap=document.getElementById('spCap'), cr=document.getElementById('spCredit'),
+     ct=document.getElementById('spCount');
+ if(cap)cap.textContent=g.cap||it.name;
+ if(cr)cr.innerHTML='图：'+coEsc(g.credit)+' <a href="'+coEsc(g.src)+'" target="_blank" rel="noopener">原图页</a>';
+ if(ct)ct.textContent=(i+1)+' / '+gal.length;
+ splitPanel.querySelectorAll('[data-gal]').forEach(function(b,j){
+  b.classList.toggle('on',j===i);
+  if(j===i&&b.scrollIntoView)b.scrollIntoView({behavior:REDUCED?'auto':'smooth',inline:'nearest',block:'nearest'});
+ });
+ /* 预载相邻一张，连续切换不等待 */
+ var nx=gal[(i+1)%gal.length]; if(nx){var im=new Image(); im.src=mobImg(nx.img);}
+}
+function wireGallery(it,gal){
+ if(gal.length<2)return;
+ var prev=document.getElementById('spPrev'), next=document.getElementById('spNext'),
+     stage=document.getElementById('spStage');
+ if(prev)prev.addEventListener('click',function(){setGallery(it,gal,calloutState.gal-1);});
+ if(next)next.addEventListener('click',function(){setGallery(it,gal,calloutState.gal+1);});
+ splitPanel.querySelectorAll('[data-gal]').forEach(function(b){
+  b.addEventListener('click',function(){setGallery(it,gal,parseInt(b.getAttribute('data-gal'),10));});
+ });
+ if(stage){
+  var tx=null,ty=null;
+  stage.addEventListener('touchstart',function(e){
+   tx=e.touches[0].clientX; ty=e.touches[0].clientY;
+  },{passive:true});
+  stage.addEventListener('touchend',function(e){
+   if(tx===null)return;
+   var dx=e.changedTouches[0].clientX-tx, dy=e.changedTouches[0].clientY-ty;
+   tx=ty=null;
+   if(Math.abs(dx)>42&&Math.abs(dx)>Math.abs(dy)*1.4)
+    setGallery(it,gal,calloutState.gal+(dx<0?1:-1));
+  },{passive:true});
+ }
+ calloutState.galIt=it; calloutState.galList=gal;
+}
+function renderSplitPanel(){
+ var items=coItems(), it=items[calloutState.active]; if(!it)return;
+ var d=INFO[calloutState.region];
+ calloutState.gal=0;
+ splitTag.innerHTML=coEsc(d.short)+'专属视图<small>'+coEsc(it.kind)+' · '+coEsc(it.name)+'</small>';
+ var gal=galleryOf(it), g0=gal[0];
+ var img=gal.length
+  ?'<div class="sp-gallery"><div class="sp-stage" id="spStage">'+
+   '<img class="main" id="spMain" src="'+coEsc(mobImg(g0.img))+'" decoding="async" alt="'+coEsc(it.name)+'真实照片：'+coEsc(g0.cap||'')+'">'+
+   (gal.length>1?'<span class="sp-count" id="spCount">1 / '+gal.length+'</span>'+
+    '<button class="sp-arrow prev" type="button" id="spPrev" aria-label="上一张图片">‹</button>'+
+    '<button class="sp-arrow next" type="button" id="spNext" aria-label="下一张图片">›</button>':'')+
+   '<div class="sp-cap"><b id="spCap">'+coEsc(g0.cap||it.name)+'</b>'+
+   '<span id="spCredit">图：'+coEsc(g0.credit)+' <a href="'+coEsc(g0.src)+'" target="_blank" rel="noopener">原图页</a></span></div></div>'+
+   (gal.length>1?'<div class="sp-thumbs" id="spThumbs" aria-label="图片图廊，共'+gal.length+'张">'+
+    gal.map(function(g,i){
+     return '<button type="button" data-gal="'+i+'"'+(i===0?' class="on"':'')+
+      ' aria-label="第'+(i+1)+'张：'+coEsc(g.cap||it.name)+'">'+
+      '<img src="'+coEsc(mobImg(g.img))+'" alt="" loading="lazy" decoding="async"></button>';
+    }).join('')+'</div>':'')+'</div>'
+  :'<div class="sp-img noimg">文字介绍 · 暂无可查证的开放授权照片</div>';
+ var nav=items.map(function(x,i){
+  return '<button type="button" data-sp="'+i+'"'+(i===calloutState.active?' class="on"':'')+'>'+coEsc(x.kind)+' · '+coEsc(x.name)+'</button>';
+ }).join('');
+ splitPanel.innerHTML='<div class="sp-in"><div class="sp-top">'+
+  '<span class="sp-kicker">'+coEsc(it.kind)+' · '+coEsc(calloutState.region)+'</span>'+
+  '<button class="sp-close" type="button" id="splitClose">✕ 返回专属视图</button></div>'+
+  img+'<div class="sp-body"><h2>'+coEsc(it.name)+'</h2>'+
+  (it.latin?'<p class="sp-latin">'+coEsc(it.latin)+'</p>':'')+
+  '<span class="sp-badge">'+coEsc(it.badge)+'</span>'+
+  '<p class="sp-text">'+coEsc(it.text)+'</p><p class="sp-text">'+coEsc(it.more)+'</p>'+
+  '<div class="sp-meta"><div><span>所属州市</span><b>'+coEsc(d.short)+'</b></div>'+
+  '<div><span>区域</span><b>'+coEsc(d.zone)+'</b></div>'+
+  '<div><span>类别</span><b>'+coEsc(it.kind)+'</b></div></div>'+
+  (gal.length?'<p class="sp-credit">图廊共 '+gal.length+' 张真实照片，均为开放授权（Wikimedia Commons / iNaturalist），逐张在图下注明作者、授权与原图页链接；拍摄地与物种身份经原图页查证，异名与异地拍摄已在图注说明。</p>'
+            :'<p class="sp-credit">该物种暂无可查证的开放授权照片，此处以文字介绍，左侧模型为按真实特征制作的艺术化示意。</p>')+
+  '<div class="sp-nav" aria-label="切换标注">'+nav+'</div></div></div>';
+ var closeBtn=document.getElementById('splitClose');
+ if(closeBtn)closeBtn.addEventListener('click',closeSplit);
+ wireGallery(it,gal);
+ splitPanel.querySelectorAll('[data-sp]').forEach(function(b){
+  b.addEventListener('click',function(){
+   selectCallout(parseInt(b.getAttribute('data-sp'),10));
+   renderSplitPanel();
+   if(splitCamImpl&&calloutState.world[calloutState.active])
+    splitCamImpl(calloutState.world[calloutState.active]);
+  });
+ });
+}
+function selectCallout(i){
+ if(i===calloutState.active&&calloutState.cardOpen)return;
+ calloutState.active=i; calloutState.cardOpen=true; calloutState.cardSide=null;
+ renderCalloutCard();
+}
+function openSplit(){
+ if(calloutState.split||!calloutState.visible)return;
+ calloutState.split=true; calloutState.cardOpen=true;
+ renderSplitPanel();
+ document.body.classList.add('split-open');
+ splitPanel.setAttribute('aria-hidden','false');
+ coLayer.setAttribute('aria-hidden','true');
+ if(splitCamImpl&&calloutState.world[calloutState.active])
+  splitCamImpl(calloutState.world[calloutState.active]);
+}
+function closeSplit(){
+ if(!calloutState.split)return;
+ calloutState.split=false;
+ document.body.classList.remove('split-open');
+ splitPanel.setAttribute('aria-hidden','true');
+ if(calloutState.visible)coLayer.setAttribute('aria-hidden','false');
+ if(splitResetImpl)splitResetImpl();
+}
+function showCallouts(name){
+ if(!CALLOUTS[name])return;
+ calloutState.region=name; calloutState.active=0;
+ calloutState.cardOpen=true; calloutState.visible=true; calloutState.cardInit=false; calloutState.cardSide=null;
+ if(calloutState.pendingAnchors&&calloutState.pendingAnchors[name])
+  calloutState.anchors=calloutState.pendingAnchors[name];
+ renderCalloutCard();
+ coLayer.classList.add('on');
+ coLayer.setAttribute('aria-hidden','false');
+ /* 预载本州市三张真实照片，切换/展开时不闪烁 */
+ /* 移动端只预载当前一张，其余点开再懒加载，省流量与解码 */
+ (isMobileLayout()?coItems().slice(calloutState.active,calloutState.active+1):coItems())
+  .forEach(function(it){if(it.img){var im=new Image();im.src=mobImg(it.img);}});
+}
+function hideCallouts(){
+ if(calloutState.showTimer){clearTimeout(calloutState.showTimer);calloutState.showTimer=null;}
+ closeSplit();
+ calloutState.visible=false; calloutState.region=null; calloutState.anchors=null;
+ coLayer.classList.remove('on');
+ coLayer.setAttribute('aria-hidden','true');
+}
+function scheduleCallouts(name){
+ if(calloutState.showTimer)clearTimeout(calloutState.showTimer);
+ /* 生长动画（旗舰压轴约 2.2s 长成）完成后，线条与小窗口再淡入 */
+ calloutState.showTimer=setTimeout(function(){
+  calloutState.showTimer=null;
+  if(viewMode==='single'&&focusName===name)showCallouts(name);
+ },REDUCED?400:2350);
+}
+coDots.addEventListener('click',function(e){
+ var b=e.target.closest?e.target.closest('[data-co]'):null; if(!b)return;
+ var i=parseInt(b.getAttribute('data-co'),10);
+ if(i===calloutState.active&&calloutState.cardOpen)openSplit();
+ else selectCallout(i);
+});
+coCard.addEventListener('click',function(e){
+ if(e.target.closest&&e.target.closest('.co-close')){
+  calloutState.cardOpen=false;
+  coCard.classList.add('hide'); renderCalloutDots();
+  return;
+ }
+ if(e.target.closest&&e.target.closest('a'))return;
+ openSplit();
+});
+/* 竖屏分屏 sheet：拖动顶部把手下拉关闭，拖动不足则弹回 */
+var splitDrag=null;
+splitPanel.addEventListener('pointerdown',function(e){
+ var mode=layoutMode();
+ if(mode!=='phone'&&mode!=='tablet')return;
+ if(!e.target.closest||!e.target.closest('.sp-top'))return;
+ if(e.target.closest('button'))return;
+ splitDrag={id:e.pointerId,y0:e.clientY,dy:0};
+});
+splitPanel.addEventListener('pointermove',function(e){
+ if(!splitDrag||e.pointerId!==splitDrag.id)return;
+ splitDrag.dy=Math.max(0,e.clientY-splitDrag.y0);
+ if(splitDrag.dy>4){
+  splitPanel.style.transition='none';
+  splitPanel.style.transform='translateY('+splitDrag.dy+'px)';
+ }
+});
+function endSplitDrag(e){
+ if(!splitDrag||(e&&e.pointerId!==splitDrag.id))return;
+ var dy=splitDrag.dy; splitDrag=null;
+ if(dy<=4){splitPanel.style.transition='';splitPanel.style.transform='';return;}
+ splitPanel.style.transition='transform .5s cubic-bezier(.22,.61,.21,1)';
+ if(dy>96){
+  splitPanel.style.transform='translateY(103%)';
+  closeSplit();
+ }else splitPanel.style.transform='';
+ setTimeout(function(){splitPanel.style.transition='';splitPanel.style.transform='';},560);
+}
+splitPanel.addEventListener('pointerup',endSplitDrag);
+splitPanel.addEventListener('pointercancel',endSplitDrag);
+
+/* ---------- 状态与信息面板（与 3D 区块联动） ---------- */
+var selected=null, hoverName=null, infoEl=document.getElementById('info');
+/* 视图状态机：province 总览 / entering 飞入中 / single 专属视图 / exiting 飞回中 */
+var viewMode='province', focusName=null, enterRegionImpl=null, exitRegionImpl=null;
+/* 单击 / 双击分工：单击未升起区块立即升起选中；单击已升起区块先等一个双击窗口——
+   窗口内再点同一区块 = 双击飞入专属视图，窗口过后无第二击才落下取消选中。
+   这样双击已升起区块时不会先掉下去再弹起来。等待期间区块先轻沉一点（见帧循环
+   liftT），让单击立刻有已点反馈；悬停微升与单击锁定升起的高度差见 LIFT_*。 */
+var DBL_CLICK_MS=350;
+/* 移动端布局模式：与 CSS 断点一一对应——横屏手机（含 932px 宽 Pro Max 横屏）、
+   竖屏手机、小平板竖屏、桌面。JS 侧抽屉/取景/标注边界都以此为准。 */
+function layoutMode(){
+ var w=window.innerWidth,h=window.innerHeight;
+ if(h<=500&&w<=1024&&w>h)return 'landscape';
+ if(w<=900)return w>600?'tablet':'phone';
+ return 'desktop';
+}
+function isMobileLayout(){return layoutMode()!=='desktop';}
+/* 安全区实测（刘海/灵动岛/手势条 + 宿主底栏 --bottom-padding）：
+   探针元素读 env() 计算值，供相机取景与标注钳制避让。 */
+var safeProbe=null;
+function safeInsets(){
+ if(!safeProbe){
+  safeProbe=document.createElement('div');
+  safeProbe.style.cssText='position:fixed;left:0;top:0;width:0;height:0;visibility:hidden;pointer-events:none;'+
+   'padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)';
+  document.body.appendChild(safeProbe);
+ }
+ var cs=getComputedStyle(safeProbe);
+ var bp=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--bottom-padding'))||0;
+ return {t:parseFloat(cs.paddingTop)||0,r:parseFloat(cs.paddingRight)||0,
+  b:Math.max(parseFloat(cs.paddingBottom)||0,bp),l:parseFloat(cs.paddingLeft)||0};
+}
+var pendingDeselect=null, pendingDeselectTimer=null;
+var lastBlockTapName=null, lastBlockTapTime=0, lastBlockTapX=0, lastBlockTapY=0;
+function clearPendingDeselect(){
+ if(pendingDeselectTimer){clearTimeout(pendingDeselectTimer); pendingDeselectTimer=null;}
+ pendingDeselect=null;
+}
+function clearBlockTap(){lastBlockTapName=null; lastBlockTapTime=0;}
+function scheduleDeselect(name,ms){
+ clearPendingDeselect();
+ pendingDeselect=name;
+ pendingDeselectTimer=setTimeout(function(){
+  pendingDeselectTimer=null; pendingDeselect=null; clearBlockTap();
+  if(viewMode==='province'&&selected===name)select(null,false);
+ },ms||DBL_CLICK_MS);
+}
+var MAXPOP=8460088, MAXAREA=44265.74;
+function fmt(n){return n.toLocaleString('zh-CN');}
+/* ---------- 漂浮 UI：左上层级（hero）+ 右侧玻璃抽屉（页签） ---------- */
+var ECO_LABEL={plateau:'滇中高原',lake:'高原湖泊',montane:'山地森林',alpine:'高山带',monsoon:'季风常绿阔叶林',rainforest:'热带雨林',karst:'喀斯特山地',dryhot:'干热河谷'};
+var SCENE_ITEM_LABEL={snowPeak:'雪峰',greenPeak:'青山',lake:'湖泊',river:'江河',terrace:'梯田',karst:'喀斯特峰林',canyon:'峡谷',meadow:'高山草甸',teaHill:'茶山',rainforest:'热带雨林',farmland:'田园坝子',village:'村落',cloud:'云朵'};
+var activeTab='overview';
+function metricCard(label,value,sub){
+ return '<div class="metric"><span>'+label+'</span><b title="'+value+'">'+value+'</b>'+(sub?'<small>'+sub+'</small>':'')+'</div>';
+}
+function updateHero(name){
+ var place=document.getElementById('heroPlace'),num=document.getElementById('heroNum'),
+     unit=document.getElementById('heroUnit'),status=document.getElementById('heroStatus'),
+     metrics=document.getElementById('heroMetrics'),
+     dk=document.getElementById('drawerKicker'),dt=document.getElementById('drawerTitle');
+ if(!name){
+  place.textContent='云南'; num.textContent='39.41'; unit.textContent='万 km² · 全省面积';
+  status.textContent='彩云之南 · 十六州市';
+  metrics.innerHTML=metricCard('州市','16 个','8 市 + 8 自治州')+
+   metricCard('常住人口','4720.9 万','2020 七普')+
+   metricCard('世居少数民族','25 个','海拔落差逾 6600 米');
+  dk.textContent='全省总览'; dt.textContent='彩云之南 · 十六州市';
+  return;
+ }
+ var d=INFO[name],pl=PLANTS[name],fl=FLOWERS[name],sc=SCENERY[name];
+ var single=(viewMode==='single'||viewMode==='entering')&&name===focusName;
+ place.textContent=d.short;
+ num.textContent=(d.area/10000).toFixed(2);
+ unit.textContent='万 km² · 占全省 '+(d.area/394100*100).toFixed(1)+'%';
+ status.textContent=d.zone+' · '+d.type.replace(' · 省会','')+(single?' · 专属视图':'')+'——'+(sc?sc.label:d.seat);
+ metrics.innerHTML=
+  metricCard('代表植物',pl?pl.name:'—',pl?pl.latin:'')+
+  metricCard('代表花卉',fl?fl.name:'—',d.short+'真实分布')+
+  metricCard('自然风光',sc?sc.label:'—',d.seat);
+ dk.textContent=(single?'专属视图 · ':'州市详情 · ')+d.zone;
+ dt.textContent=name;
+}
+function tabPanels(overview,plant,flower,scenery){
+ function panel(key,html){return '<div class="tab-panel'+(activeTab===key?' on':'')+'" data-panel="'+key+'">'+html+'</div>';}
+ return panel('overview',overview)+panel('plant',plant)+panel('flower',flower)+panel('scenery',scenery);
+}
+function list16(kind){
+ return '<div class="list16">'+ORDER.map(function(n){
+  var v=kind==='plant'?PLANTS[n].name:(kind==='flower'?FLOWERS[n].name:SCENERY[n].label);
+  return '<button type="button" data-select="'+n+'"><b>'+v+'</b><span>'+INFO[n].short+' →</span></button>';
+ }).join('')+'</div>';
+}
+function renderInfo(name){
+ updateHero(name);
+ if(!name){
+  infoEl.innerHTML=tabPanels(
+   '<div class="kicker">云南省 · 总览</div><h2>彩云之南，十六州市</h2>'+
+   '<p class="seat">省会昆明 · 8 个地级市 + 8 个自治州</p>'+
+   '<div class="grid"><div class="cell"><span>总面积</span><b>39.41</b> <small>万 km²</small></div>'+
+   '<div class="cell"><span>常住人口（七普）</span><b>4720.9</b> <small>万人</small></div></div>'+
+   '<p class="row">从梅里雪山到西双版纳雨林，海拔落差逾 6600 米。单击地图区块或下方 Dock 升起选中，再点一次（或双击区块）进入专属 3D 视图。空闲时每轮随机抽 5–6 个州市同时生长 Q 版微缩景观。</p>',
+   '<div class="kicker">十六州市 · 旗舰植物</div><p class="row">每州市一种真实分布的代表植物，点任意一行选中该州市：</p>'+list16('plant'),
+   '<div class="kicker">十六州市 · 代表花卉</div><p class="row">杜鹃、山茶、海菜花、格桑花、鸡蛋花、珙桐花……按真实分布点缀在各州市区块上：</p>'+list16('flower'),
+   '<div class="kicker">十六州市 · 自然风光</div><p class="row">苍山洱海、滇池、玉龙雪山、哈尼梯田等微缩景观，按真实方位生长在区块上：</p>'+list16('scenery'));
+  return;
+ }
+ var d=INFO[name],pl=PLANTS[name],fl=FLOWERS[name],sc=SCENERY[name];
+ var isDetail=(viewMode==='single'||viewMode==='entering')&&name===focusName;
+ var overview=
+  '<div class="kicker">'+d.zone+' · '+d.type+(isDetail?' · 专属视图':'')+'</div><h2>'+name+'</h2>'+
+  '<p class="seat">'+d.seat+'</p>'+
+  '<p class="detail-lead">'+d.intro+'</p>'+
+  '<div class="grid"><div class="cell"><span>面积</span><b>'+fmt(Math.round(d.area))+'</b> <small>km² · 占全省 '+(d.area/394100*100).toFixed(1)+'%</small></div>'+
+  '<div class="cell"><span>常住人口 · 2020 七普</span><b>'+(d.pop/10000).toFixed(1)+'</b> <small>万人</small></div></div>'+
+  '<div class="barlab"><span>人口规模（相对昆明）</span><span>'+fmt(d.pop)+' 人</span></div><div class="bar"><i style="width:'+Math.max(2,d.pop/MAXPOP*100)+'%\"></i></div>'+
+  '<p class="row"><b>民族</b>　'+d.ethnic+'</p>'+
+  '<p class="row"><b>代表景点</b></p><div class="tags">'+d.spots.map(function(x){return '<span>'+x+'</span>';}).join('')+'</div>'+
+  '<p class="row"><b>特产美食</b>　'+d.food+'</p>'+
+  (isDetail?
+   '<div class="framework"><div class="fw-head"><b>专题内容框架</b><small>方向待确定</small></div>'+
+   '<div class="fw-slots"><div>专题一<span>内容待定</span></div><div>专题二<span>内容待定</span></div><div>专题三<span>内容待定</span></div></div>'+
+   '<p>这一区先预留给后续专题：地图最终要传递什么内容确定后，在此展开。当前页先以已有数据呈现，不编造新内容。</p></div>'+
+   '<button class="enter-btn ghost" type="button" data-exit="1">← 返回全省总览</button>'
+   :
+   '<button class="enter-btn" type="button" data-enter="'+name+'">进入 '+d.short+' 专属视图 →</button>'+
+   '<p class="enter-hint">或双击地图上的'+d.short+'区块 / 再点一次 Dock 进入</p>');
+ var plant=pl?
+  '<div class="kicker">代表植物 · '+d.short+'</div>'+
+  '<p class="big-name">'+pl.name+'</p><p class="big-latin">'+pl.latin+'</p>'+
+  '<p class="row">'+pl.note+'</p>'+
+  '<div class="grid"><div class="cell"><span>生态群落</span><b style="font-size:15px">'+(ECO_LABEL[pl.eco]||pl.eco)+'</b></div>'+
+  '<div class="cell"><span>所属州市</span><b style="font-size:15px">'+d.short+'</b><small> '+d.zone+'</small></div></div>'+
+  '<p class="row">旗舰植物在专属视图中压轴长成、体量最大，伴生群落按'+(ECO_LABEL[pl.eco]||'')+'的真实构成铺陈。</p>'+
+  (isDetail?'':'<button class="enter-btn" type="button" data-enter="'+name+'">进入专属视图看它生长 →</button>')
+  :'<p class="row">暂无记录。</p>';
+ var flower=fl?
+  '<div class="kicker">代表花卉 · '+d.short+'</div>'+
+  '<p class="big-name">'+fl.name+'</p>'+
+  '<p class="row">'+fl.name+'真实分布于'+name+'，以花团形态点缀在区块的植物群落之间，与代表植物'+(pl?pl.name:'')+'一同生长。</p>'+
+  '<div class="grid"><div class="cell"><span>所属州市</span><b style="font-size:15px">'+d.short+'</b><small> '+d.zone+'</small></div>'+
+  '<div class="cell"><span>驻地</span><b style="font-size:15px">'+d.seat.replace(/^[^驻]*驻/,'')+'</b></div></div>'+
+  '<p class="row"><b>赏花去处</b></p><div class="tags">'+d.spots.map(function(x){return '<span>'+x+'</span>';}).join('')+'</div>'
+  :'<p class="row">暂无记录。</p>';
+ var scenery=sc?
+  '<div class="kicker">自然风光 · '+d.short+'</div>'+
+  '<p class="big-name">'+sc.label+'</p>'+
+  '<p class="row">Q 版微缩景观按真实方位摆放在'+d.short+'区块上，随植物一同生长：山峰隆起、湖面展开、云朵飘入。</p>'+
+  '<p class="row"><b>景观构成</b></p><div class="tags">'+sc.items.map(function(x){return '<span>'+(SCENE_ITEM_LABEL[x]||x)+'</span>';}).join('')+'</div>'+
+  '<p class="row"><b>代表景点</b></p><div class="tags">'+d.spots.map(function(x){return '<span>'+x+'</span>';}).join('')+'</div>'+
+  '<p class="row"><b>特产美食</b>　'+d.food+'</p>'
+  :'<p class="row">暂无记录。</p>';
+ infoEl.innerHTML=tabPanels(overview,plant,flower,scenery);
+}
+/* 页签切换与抽屉收起 */
+document.querySelectorAll('.tabs button').forEach(function(b){
+ b.addEventListener('click',function(){
+  activeTab=b.getAttribute('data-tab');
+  document.querySelectorAll('.tabs button').forEach(function(x){x.classList.toggle('on',x===b);});
+  infoEl.querySelectorAll('.tab-panel').forEach(function(pn){
+   pn.classList.toggle('on',pn.getAttribute('data-panel')===activeTab);
+  });
+ });
+});
+var drawerEl=document.getElementById('drawer'),drawerToggle=document.getElementById('drawerToggle');
+if(isMobileLayout()){drawerEl.classList.add('collapsed');drawerToggle.setAttribute('aria-expanded','false');}
+function expandDrawer(){drawerEl.classList.remove('collapsed');drawerToggle.setAttribute('aria-expanded','true');}
+function collapseDrawerMobile(){if(isMobileLayout()){drawerEl.classList.add('collapsed');drawerToggle.setAttribute('aria-expanded','false');}}
+drawerToggle.addEventListener('click',function(){
+ var collapsed=drawerEl.classList.toggle('collapsed');
+ drawerToggle.setAttribute('aria-expanded',collapsed?'false':'true');
+});
+/* 移动端抽屉手势：拖动标题行上滑展开/下滑收起（跟手 + 松手吸附），点按标题行切换 */
+var drawerHead=drawerEl.querySelector('.drawer-head'), drawerDrag=null;
+drawerHead.addEventListener('pointerdown',function(e){
+ if(!isMobileLayout())return;
+ if(e.target.closest&&e.target.closest('#drawerToggle'))return;
+ drawerDrag={id:e.pointerId,y0:e.clientY,h0:drawerEl.offsetHeight,
+  wasCollapsed:drawerEl.classList.contains('collapsed'),moved:false};
+ if(drawerHead.setPointerCapture){try{drawerHead.setPointerCapture(e.pointerId);}catch(err){}}
+});
+drawerHead.addEventListener('pointermove',function(e){
+ if(!drawerDrag||e.pointerId!==drawerDrag.id)return;
+ var dy=e.clientY-drawerDrag.y0;
+ if(!drawerDrag.moved&&Math.abs(dy)<5)return;
+ if(!drawerDrag.moved){
+  drawerDrag.moved=true;
+  drawerEl.classList.add('dragging');
+  if(drawerDrag.wasCollapsed)drawerEl.classList.remove('collapsed');
+  drawerEl.style.maxHeight=drawerDrag.h0+'px';
+ }
+ var maxH=layoutMode()==='landscape'?window.innerHeight-160
+  :Math.min(window.innerHeight*0.52,560);
+ drawerEl.style.maxHeight=Math.max(56,Math.min(maxH,drawerDrag.h0-dy))+'px';
+});
+function endDrawerDrag(e){
+ if(!drawerDrag||(e&&e.pointerId!==drawerDrag.id))return;
+ var d=drawerDrag; drawerDrag=null;
+ drawerEl.classList.remove('dragging');
+ if(!d.moved){
+  var c=drawerEl.classList.toggle('collapsed');
+  drawerToggle.setAttribute('aria-expanded',c?'false':'true');
+  return;
+ }
+ var h=drawerEl.offsetHeight;
+ drawerEl.style.maxHeight='';
+ var collapse=d.wasCollapsed?(h<d.h0+40):(h<d.h0-70||h<150);
+ drawerEl.classList.toggle('collapsed',collapse);
+ drawerToggle.setAttribute('aria-expanded',collapse?'false':'true');
+}
+drawerHead.addEventListener('pointerup',endDrawerDrag);
+drawerHead.addEventListener('pointercancel',endDrawerDrag);
+/* 横竖屏旋转 / 窗口跨断点：进入移动布局收起抽屉，回到桌面关闭搜索条 */
+var lastLayoutMode=layoutMode();
+window.addEventListener('resize',function(){
+ var m=layoutMode();
+ if(m===lastLayoutMode)return;
+ lastLayoutMode=m;
+ drawerEl.style.maxHeight='';
+ if(m!=='desktop')collapseDrawerMobile();
+ else document.body.classList.remove('search-open');
+});
+/* 移动端手势提示数秒后淡出（桌面提示不受影响，见 CSS 作用域） */
+setTimeout(function(){document.body.classList.add('hint-off');},9000);
+var chipBtns={};
+function refreshLabels(){
+ ORDER.forEach(function(n){
+  var el=labelEls[n]; if(!el)return;
+  el.classList.toggle('sel',n===selected);
+  el.classList.toggle('hover',n===hoverName&&n!==selected);
+  el.classList.toggle('dim',!!selected&&n!==selected&&n!==hoverName);
+ });
+}
+function select(name,scroll,expand){
+ /* 移动端选中不自动展开底部抽屉，以免盖住刚升起的区块；桌面保持展开 */
+ if(expand&&name&&!isMobileLayout())expandDrawer();
+ clearPendingDeselect(); /* 任何新的选中/取消都作废等待中的落下 */
+ selected=name;
+ ORDER.forEach(function(n){ if(chipBtns[n])chipBtns[n].classList.toggle('on',n===name); });
+ if(name&&chipBtns[name]&&chipBtns[name].scrollIntoView)
+  chipBtns[name].scrollIntoView({behavior:(typeof REDUCED!=='undefined'&&REDUCED)?'auto':'smooth',
+   inline:'center',block:'nearest'});
+ if(name&&isMobileLayout()&&drawerEl.classList.contains('collapsed')){
+  drawerEl.classList.remove('nudge'); void drawerEl.offsetWidth;
+  drawerEl.classList.add('nudge');
+ }
+ refreshLabels();
+ renderInfo(name);
+ /* 全屏漂浮 UI：选中只更新 hero 与抽屉，不滚动页面 */
+}
+function setHover(name){
+ if(hoverName===name)return;
+ hoverName=name;
+ refreshLabels();
+ var box=document.getElementById('map3d');
+ box.classList.toggle('pointing',!!name);
+ if(!name)tip.classList.remove('on');
+}
+
+
+/* ---------- 专属视图入口：面板按钮 / 返回按钮 / Esc ---------- */
+var backBtnEl=document.getElementById('backBtn'), focusCardEl=document.getElementById('focusCard');
+function syncViewUI(){
+ var single=(viewMode==='single'||viewMode==='entering');
+ document.body.classList.toggle('is-single',single);
+ document.body.classList.toggle('is-transitioning',viewMode==='entering'||viewMode==='exiting');
+ backBtnEl.disabled=viewMode!=='single';
+ focusCardEl.setAttribute('aria-hidden',single?'false':'true');
+}
+function updateFocusCard(name){
+ var d=INFO[name]; if(!d)return;
+ document.getElementById('focusTitle').textContent=name;
+ document.getElementById('focusMeta').textContent=d.zone+' · '+d.type+' · '+d.seat+(PLANTS[name]?' · 代表植物 '+PLANTS[name].name:'')+(SCENERY[name]?' · '+SCENERY[name].label:'');
+}
+function requestEnter(name){
+ clearPendingDeselect(); clearBlockTap();
+ /* 移动端专属视图先收起抽屉，给标注小窗口与模型留出完整画面（可手动展开） */
+ if(name){if(isMobileLayout())collapseDrawerMobile(); else expandDrawer();}
+ if(!name||viewMode==='entering'||viewMode==='exiting')return;
+ if(viewMode==='single'&&focusName===name)return;
+ if(enterRegionImpl){enterRegionImpl(name);return;}
+ /* WebGL 不可用时仍切换到专属介绍框架 */
+ viewMode='single'; focusName=name; updateFocusCard(name); syncViewUI(); select(name,false);
+}
+function requestExit(){
+ clearPendingDeselect(); clearBlockTap();
+ collapseDrawerMobile();
+ if(viewMode!=='single')return;
+ if(exitRegionImpl){exitRegionImpl();return;}
+ viewMode='province'; focusName=null; syncViewUI(); renderInfo(selected);
+}
+backBtnEl.addEventListener('click',requestExit);
+infoEl.addEventListener('click',function(e){
+ var en=e.target.closest?e.target.closest('[data-enter]'):null;
+ var ex=e.target.closest?e.target.closest('[data-exit]'):null;
+ var sl=e.target.closest?e.target.closest('[data-select]'):null;
+ if(en)requestEnter(en.getAttribute('data-enter'));
+ else if(ex)requestExit();
+ else if(sl){
+  var nm=sl.getAttribute('data-select'); clearBlockTap();
+  if(viewMode==='single'){if(nm!==focusName)requestEnter(nm);}
+  else if(viewMode==='province')select(nm,false,true);
+ }
+});
+window.addEventListener('keydown',function(e){
+ if(calloutState.split&&(e.key==='ArrowLeft'||e.key==='ArrowRight')&&calloutState.galList){
+  setGallery(calloutState.galIt,calloutState.galList,
+   calloutState.gal+(e.key==='ArrowRight'?1:-1));
+  return;
+ }
+ if(e.key!=='Escape')return;
+ if(document.body.classList.contains('search-open'))closeSearch(true);
+ else if(calloutState.split)closeSplit(); /* 分屏时 Esc 先关详情，恢复专属视图 */
+ else requestExit();
+});
+
+/* 州市列表 */
+var chipsEl=document.getElementById('chips');
+ORDER.forEach(function(name){
+ var b=document.createElement('button'); b.type='button';
+ b.textContent=INFO[name].short;
+ b.title=INFO[name].short+'：点击升起选中，再点进入专属视图';
+ b.addEventListener('click',function(){
+  clearBlockTap(); /* Dock 点选不与地图点击拼成双击 */
+  if(viewMode==='entering'||viewMode==='exiting')return;
+  if(viewMode==='single'){if(name!==focusName)requestEnter(name);return;}
+  if(selected===name)requestEnter(name); /* 已升起再点 = 进入专属视图（落下取消请单击地图区块） */
+  else select(name,false,true);
+ });
+ b.addEventListener('mouseenter',function(){if(viewMode==='province')setHover(name);});
+ b.addEventListener('mouseleave',function(){setHover(null);});
+ b.addEventListener('focus',function(){if(viewMode==='province')setHover(name);});
+ b.addEventListener('blur',function(){setHover(null);});
+ chipsEl.appendChild(b); chipBtns[name]=b;
+});
+
+/* 搜索 */
+var q=document.getElementById('q'), empty=document.getElementById('empty');
+q.addEventListener('input',function(){
+ var v=q.value.trim(), any=false;
+ ORDER.forEach(function(n){
+  var hit=!v||n.indexOf(v)>-1||INFO[n].short.indexOf(v)>-1||INFO[n].zone.indexOf(v)>-1;
+  chipBtns[n].classList.toggle('hide',!hit); if(hit)any=true;
+ });
+ empty.style.display=any?'none':'block';
+});
+q.addEventListener('keydown',function(e){
+ if(e.key!=='Enter')return;
+ var v=q.value.trim(); if(!v)return;
+ var hit=ORDER.filter(function(n){return n.indexOf(v)>-1||INFO[n].short.indexOf(v)>-1;})[0];
+ if(!hit)return;
+ clearBlockTap();
+ if(viewMode==='single'){if(hit!==focusName)requestEnter(hit);}
+ else if(viewMode==='province')select(hit,false,true);
+ closeSearch(true);
+});
+var searchToggle=document.getElementById('searchToggle'),
+    searchCancel=document.getElementById('searchCancel');
+function closeSearch(clear){
+ document.body.classList.remove('search-open');
+ searchToggle.setAttribute('aria-expanded','false');
+ if(clear&&q.value){q.value='';q.dispatchEvent(new Event('input'));}
+ if(document.activeElement===q)q.blur();
+}
+searchToggle.addEventListener('click',function(){
+ var open=document.body.classList.toggle('search-open');
+ searchToggle.setAttribute('aria-expanded',open?'true':'false');
+ if(open)setTimeout(function(){q.focus();},60);
+ else closeSearch(false);
+});
+searchCancel.addEventListener('click',function(){closeSearch(true);});
+
+/* ---------- 24 小时光影系统 ----------
+   关键帧插值驱动全部配色：天空、主光源（日光/月光）、区块顶面/侧面/描边/辉光、
+   与 UI 玻璃面板同步过渡；背景为平滑渐变 + 细椭圆环（恒定白色，不参与插值）
+   + 沿环外围运行的日/月圆（见 updateOrbitSun）
+   + 仅夜间淡入的左上/右下角落星点（见 .night-stars 与 applyCSS 中的 --stars-op）。
+   配色原则：夜晚绿色降纯度转深青绿、辉光用月光青蓝（不用荧光绿压黑底）；
+   白天天青米白底衬玉石绿；日出日落边缘染暖金/珊瑚。 */
+var REDUCED=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* 低端触摸机：关玻璃模糊等合成特效（见 CSS .lowfx），先于 3D 建模生效 */
+if(window.matchMedia&&window.matchMedia('(pointer:coarse)').matches&&
+ ((navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=4)||
+  (navigator.deviceMemory&&navigator.deviceMemory<=4)))
+ document.body.classList.add('lowfx');
+function hexRGB(h){return [parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];}
+function ss(a,b,x){var k=Math.max(0,Math.min(1,(x-a)/(b-a)));return k*k*(3-2*k);}
+var SKY_COLORS=['skyTop','skyMid','skyBot','ink','muted','accent','accent2','onAccent','card',
+ 'top','side','dim','edge','glowCol','sun','hemiSky','hemiGround','rim','under','labelInk','labelShadow','selBg'];
+var SKY_NUMS=['cardA','sunI','hemiI','rimI','underI','exposure','edgeO','emis'];
+var SKY_KEYS=[
+ {t:0,   skyTop:'#060b1a',skyMid:'#0b1626',skyBot:'#03060f',
+  ink:'#e9f3f2',muted:'#93aabd',accent:'#8fd8e8',accent2:'#4fa8c9',onAccent:'#06222e',card:'#0d1c2e',cardA:.66,
+  top:'#357a5c',side:'#4a3a30',dim:'#24584a',edge:'#8fd0e8',glowCol:'#3d8fc4',
+  sun:'#bcd9ff',sunI:1.35,hemiSky:'#9fc4e8',hemiGround:'#0a2a24',hemiI:1,rim:'#5fb8d8',rimI:.7,under:'#2e7fae',underI:.35,
+  exposure:1.3,edgeO:.62,emis:1.05,
+  labelInk:'#eef7f2',labelShadow:'#02141e',selBg:'#17506b'},
+ {t:5,   skyTop:'#0a1226',skyMid:'#16233e',skyBot:'#0a101e',
+  ink:'#eaf2f2',muted:'#9db0c0',accent:'#9fd8e0',accent2:'#5fb0c0',onAccent:'#07242e',card:'#101e30',cardA:.66,
+  top:'#32755a',side:'#46382e',dim:'#24584a',edge:'#9fd4e0',glowCol:'#4a9ac4',
+  sun:'#c4dcff',sunI:1.15,hemiSky:'#a8c8e8',hemiGround:'#0c2e26',hemiI:.98,rim:'#6fc0d8',rimI:.65,under:'#3a8ab0',underI:.32,
+  exposure:1.22,edgeO:.6,emis:1,
+  labelInk:'#eef7f2',labelShadow:'#02141e',selBg:'#1a5670'},
+ {t:6.5, skyTop:'#5d7fa8',skyMid:'#c98a72',skyBot:'#f2c184',
+  ink:'#fdf3e8',muted:'#e0c8b4',accent:'#ffb37a',accent2:'#ff8a66',onAccent:'#3a1c08',card:'#2a2438',cardA:.62,
+  top:'#35965f',side:'#6e4f3a',dim:'#2a7256',edge:'#ffc978',glowCol:'#ff9a66',
+  sun:'#ffb37a',sunI:1.9,hemiSky:'#bcd4ea',hemiGround:'#3a4a3a',hemiI:1.12,rim:'#ffc978',rimI:.9,under:'#e88a5c',underI:.3,
+  exposure:1.22,edgeO:.68,emis:.9,
+  labelInk:'#fff8ec',labelShadow:'#3a2410',selBg:'#8a4a26'},
+ {t:9,   skyTop:'#9fd0e8',skyMid:'#d9edf2',skyBot:'#f4efe0',
+  ink:'#17352c',muted:'#5a7268',accent:'#12805c',accent2:'#2ea873',onAccent:'#ffffff',card:'#ffffff',cardA:.68,
+  top:'#3fae6a',side:'#8a6248',dim:'#27795a',edge:'#ffffff',glowCol:'#7fd8ae',
+  sun:'#fff2dc',sunI:1.9,hemiSky:'#dff2ff',hemiGround:'#7a9a7a',hemiI:.75,rim:'#bfe8d8',rimI:.5,under:'#a8d8b8',underI:.18,
+  exposure:1,edgeO:.55,emis:.35,
+  labelInk:'#ffffff',labelShadow:'#063222',selBg:'#0d6b4a'},
+ {t:12,  skyTop:'#8ec9e8',skyMid:'#cfeaf2',skyBot:'#f7f3e4',
+  ink:'#14332a',muted:'#547065',accent:'#0d7a56',accent2:'#2ea873',onAccent:'#ffffff',card:'#ffffff',cardA:.7,
+  top:'#45b572',side:'#91684c',dim:'#26825f',edge:'#ffffff',glowCol:'#8fe0b8',
+  sun:'#ffffff',sunI:2.15,hemiSky:'#e4f4ff',hemiGround:'#82a282',hemiI:.85,rim:'#c4ecd8',rimI:.45,under:'#aee0c0',underI:.15,
+  exposure:.98,edgeO:.5,emis:.3,
+  labelInk:'#ffffff',labelShadow:'#063222',selBg:'#0b6b4a'},
+ {t:15,  skyTop:'#9cc8e0',skyMid:'#e2ecd6',skyBot:'#f6e6c4',
+  ink:'#1a3628',muted:'#5f7260',accent:'#147a54',accent2:'#35a06a',onAccent:'#ffffff',card:'#fffdf4',cardA:.68,
+  top:'#3da866',side:'#86603f',dim:'#267a56',edge:'#fff4d8',glowCol:'#a8d88a',
+  sun:'#ffe8c0',sunI:1.9,hemiSky:'#e0f0e8',hemiGround:'#7a9470',hemiI:.75,rim:'#ffe0a8',rimI:.55,under:'#bcd8a0',underI:.16,
+  exposure:1,edgeO:.55,emis:.35,
+  labelInk:'#ffffff',labelShadow:'#063222',selBg:'#0e6b48'},
+ {t:18.5,skyTop:'#46548c',skyMid:'#c96f5a',skyBot:'#f0a868',
+  ink:'#fdf0e4',muted:'#e2c4ae',accent:'#ffb37a',accent2:'#ff8a5c',onAccent:'#3a1a08',card:'#2c2438',cardA:.64,
+  top:'#35966c',side:'#1d5c46',dim:'#276b52',edge:'#ffb37a',glowCol:'#ff8a5c',
+  sun:'#ff9a5c',sunI:1.9,hemiSky:'#a8b4dc',hemiGround:'#3a3630',hemiI:1.15,rim:'#ffb37a',rimI:.95,under:'#d87a52',underI:.3,
+  exposure:1.22,edgeO:.7,emis:.95,
+  labelInk:'#fff6ea',labelShadow:'#38200e',selBg:'#8a4226'},
+ {t:20,  skyTop:'#101a36',skyMid:'#1c2a4a',skyBot:'#080e1c',
+  ink:'#eaf2f2',muted:'#98aabe',accent:'#8fd0e8',accent2:'#4f9ec9',onAccent:'#06222e',card:'#0e1c2e',cardA:.66,
+  top:'#33755a',side:'#45362c',dim:'#24584a',edge:'#8fcbe8',glowCol:'#3d8fc4',
+  sun:'#bcd9ff',sunI:1.4,hemiSky:'#9fc4e8',hemiGround:'#0a2a24',hemiI:1,rim:'#5fb8d8',rimI:.7,under:'#2e7fae',underI:.34,
+  exposure:1.28,edgeO:.62,emis:1.05,
+  labelInk:'#eef7f2',labelShadow:'#02141e',selBg:'#17506b'}
+];
+SKY_KEYS.push(Object.assign({},SKY_KEYS[0],{t:24}));
+SKY_KEYS.forEach(function(k){SKY_COLORS.forEach(function(f){k[f]=hexRGB(k[f]);});});
+/* 采样结果写入预分配对象：播放/过渡期间每帧调用，不产生垃圾回收压力 */
+var skySample={};
+SKY_COLORS.forEach(function(f){skySample[f]=[0,0,0];});
+function sampleSky(t){
+ var i=0;
+ while(i<SKY_KEYS.length-2&&t>SKY_KEYS[i+1].t)i++;
+ var a=SKY_KEYS[i],b=SKY_KEYS[i+1];
+ var k=(t-a.t)/Math.max(0.0001,b.t-a.t); k=k*k*(3-2*k);
+ var s=skySample;
+ for(var j=0;j<SKY_COLORS.length;j++){
+  var f=SKY_COLORS[j],c=s[f],A=a[f],B=b[f];
+  c[0]=A[0]+(B[0]-A[0])*k; c[1]=A[1]+(B[1]-A[1])*k; c[2]=A[2]+(B[2]-A[2])*k;
+ }
+ for(var m=0;m<SKY_NUMS.length;m++){var g=SKY_NUMS[m];s[g]=a[g]+(b[g]-a[g])*k;}
+ return s;
+}
+function phaseName(t){
+ if(t<1||t>=23)return '子夜';
+ if(t<4.5)return '深夜';
+ if(t<6)return '黎明前';
+ if(t<7.5)return '日出';
+ if(t<10.5)return '上午';
+ if(t<13.5)return '正午';
+ if(t<16.5)return '下午';
+ if(t<18)return '黄昏';
+ if(t<19.5)return '日落';
+ if(t<21)return '入夜';
+ return '夜晚';
+}
+function rgb(c){return 'rgb('+Math.round(c[0])+','+Math.round(c[1])+','+Math.round(c[2])+')';}
+function rgba(c,a){return 'rgba('+Math.round(c[0])+','+Math.round(c[1])+','+Math.round(c[2])+','+a.toFixed(3)+')';}
+function rgbMix(a,b,k){return 'rgb('+Math.round(a[0]+(b[0]-a[0])*k)+','+Math.round(a[1]+(b[1]-a[1])*k)+','+Math.round(a[2]+(b[2]-a[2])*k)+')';}
+function rgbaMix(a,b,k,al){return 'rgba('+Math.round(a[0]+(b[0]-a[0])*k)+','+Math.round(a[1]+(b[1]-a[1])*k)+','+Math.round(a[2]+(b[2]-a[2])*k)+','+al.toFixed(3)+')';}
+
+/* ---------- 日/月圆：沿椭圆环外围运行 ----------
+   轨迹与环同心（505,325）、同倾角（-13°），半径放大一圈（499×206，环为 465×178），
+   圆心始终在环线外侧、与环线保持间距，圆面不与环线重合；整圆在背景图层、地图之后。
+   相位随 24 小时变换：6:30 东侧（右）升起 → 12:30 上方 → 18:30 西侧（左）落下 →
+   0:30 转到下方。大小随虚实连续变化：高度越高（白天上方、越实）圆越大越亮，
+   越低（夜晚下方、越虚）越小越暗；夜里不消失，而是以月亮形态继续沿外围运行。
+   整个圆是单一纯色，颜色随时间连续插值：清晨暖橙 → 正午暖白/淡金 → 傍晚橙红 →
+   入夜转冷白/银蓝（月亮）→ 子夜银白 → 黎明前转回暖色。黄昏/黎明的暖冷交接
+   加了中间色标，避免直接插值出脏灰紫。逐帧只写 transform/opacity/颜色变量并去重，
+   拖动时间轴与播放时平滑跟随，不触发布局重排（left/top 为百分比定位）。 */
+var orbitSunEl=document.getElementById('orbitSun'), lastSunKey='';
+/* [时刻, R, G, B]：0 点与 24 点同色，首尾闭合、连续无跳变 */
+var ORB_COLOR_STOPS=[
+ [0,   235,241,250], /* 子夜：银白（月亮） */
+ [2,   228,236,248],
+ [4.8, 206,218,238], /* 黎明前：银蓝转暗，随后转暖 */
+ [5.7, 238,196,158],
+ [6.5, 255,166,88],  /* 清晨：暖橙（太阳升起） */
+ [8,   255,196,120],
+ [10,  255,226,168],
+ [12.5,255,244,214], /* 正午：暖白/淡金 */
+ [15,  255,230,176],
+ [17,  255,198,122],
+ [18.5,248,116,66],  /* 傍晚：橙红（太阳落下） */
+ [19.2,228,132,96],
+ [19.9,200,216,240], /* 入夜：转冷白/银蓝（月亮） */
+ [21,  214,228,246],
+ [22,  222,233,248],
+ [24,  235,241,250]
+];
+function orbColor(t){
+ var i=0;
+ while(i<ORB_COLOR_STOPS.length-2&&t>ORB_COLOR_STOPS[i+1][0])i++;
+ var a=ORB_COLOR_STOPS[i], b=ORB_COLOR_STOPS[i+1];
+ var k=(t-a[0])/Math.max(0.0001,b[0]-a[0]); k=k*k*(3-2*k);
+ return 'rgb('+Math.round(a[1]+(b[1]-a[1])*k)+','+
+               Math.round(a[2]+(b[2]-a[2])*k)+','+
+               Math.round(a[3]+(b[3]-a[3])*k)+')';
+}
+function updateOrbitSun(t){
+ if(!orbitSunEl)return;
+ var phi=(6.5-t)*Math.PI/12; /* 每小时 15°：东(0°)→上(-90°)→西(180°)→下(90°) */
+ var lx=499*Math.cos(phi), ly=206*Math.sin(phi);
+ var X=505+0.97437*lx+0.22495*ly, Y=325-0.22495*lx+0.97437*ly; /* rotate(-13°) */
+ var elev=Math.sin((t-6.5)/12*Math.PI); /* 高度：正午 1、日出日落 0、子夜 -1 */
+ var scale=0.62+0.38*ss(-0.35,0.9,elev); /* 越实越大、越虚越小（夜里月亮较小） */
+ var op=0.62+0.34*ss(-0.25,0.35,elev); /* 夜里较暗但不消失：子夜约 .62，正午约 .96 */
+ var col=orbColor(t);
+ var left=(X/10).toFixed(2)+'%', top=(Y/6.4).toFixed(2)+'%',
+     tr='translate(-50%,-50%) scale('+scale.toFixed(3)+')',
+     opS=op.toFixed(3);
+ var key=left+'|'+top+'|'+tr+'|'+opS+'|'+col;
+ if(key===lastSunKey)return;
+ lastSunKey=key;
+ orbitSunEl.style.left=left;
+ orbitSunEl.style.top=top;
+ orbitSunEl.style.transform=tr;
+ orbitSunEl.style.opacity=opS;
+ orbitSunEl.style.setProperty('--orb-color',col);
+}
+
+var simT=12, curSky=null, timeMode='live', playing=false, scrubbing=false;
+var SPEEDS=[0.5,1,2,4], speedIdx=1, nowTween=null, applySky3D=null, lastCssMs=0;
+function localNowH(){var d=new Date();return d.getHours()+d.getMinutes()/60+d.getSeconds()/3600;}
+var tbClock=document.getElementById('tbClock'), tbPhase=document.getElementById('tbPhase'),
+    tbLive=document.getElementById('tbLive'), tbRange=document.getElementById('tbRange'),
+    tbPlay=document.getElementById('tbPlay'), tbSpeed=document.getElementById('tbSpeed');
+var ICON_PLAY='<svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.2v11.6c0 .8.9 1.3 1.6.9l8-5.8c.6-.4.6-1.3 0-1.8l-8-5.8C4.9.9 4 1.4 4 2.2z"/></svg>';
+var ICON_PAUSE='<svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="1.2"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="1.2"/></svg>';
+function refreshPlayBtn(){
+ tbPlay.innerHTML=playing?ICON_PAUSE:ICON_PLAY;
+ tbPlay.setAttribute('aria-label',playing?'暂停光影流转':'播放 24 小时光影流转');
+}
+/* CSS 变量写入去重：值未变（量化后）就不写，避免整页样式失效与渐变/毛玻璃重绘 */
+var cssCache={},
+    mapCardEl=document.getElementById('mapcard'), tbOrbEl=document.querySelector('.tb-orb'),
+    lastClockTxt='', lastPhaseTxt='', lastLiveOff=null, lastRangeVal=-1, lastOrbY=-999, tbTrackH=300;
+function setVar(name,val){
+ if(cssCache[name]===val)return;
+ 

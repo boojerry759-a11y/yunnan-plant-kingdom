@@ -1,0 +1,1032 @@
+shrub:function(rng){var b=new GeoBuilder();
+    trunk(b,0,0,0.5,0.09);
+    ball(b,0,0.95,0,0.58,LEAF_M);
+    ball(b,0.52,0.72,0.3,0.42,LEAF_L);
+    ball(b,-0.5,0.76,-0.26,0.4,LEAF_D);
+    ball(b,0.05,1.32,-0.12,0.4,LEAF_L);
+    return b.build();},
+   rhodo:function(rng){var b=new GeoBuilder();
+    /* 高山杜鹃：圆润灌木团 + 满冠粉红花球 */
+    ball(b,0,0.62,0,0.68,LEAF_D);
+    ball(b,0.58,0.46,0.3,0.46,LEAF_M);
+    ball(b,-0.56,0.48,-0.28,0.44,LEAF_M);
+    flowerDots(b,0,0.85,0,0.66,20,0xff8fab,0.14,rng);
+    flowerDots(b,0.3,0.62,0.2,0.42,8,0xffb3c6,0.12,rng);
+    flowerDots(b,-0.32,0.66,-0.18,0.4,7,0xff6b9d,0.12,rng);
+    return b.build();},
+   cycad:function(rng){var b=new GeoBuilder();
+    /* 攀枝花苏铁：短粗圆茎 + 羽叶四周辐射 */
+    b.add(new THREE.CylinderGeometry(0.3,0.42,0.62,CONE2_SEG),0xb08968,0,0.31,0);
+    ball(b,0,0.66,0,0.32,0xc4a07a,0.75);
+    for(var i=0;i<10;i++)frond(b,0,0.72,0,i/10*Math.PI*2+rng()*0.25,0.5+rng()*0.3,1.2,i%2?0x2e9e6b:LEAF_L);
+    for(var j=0;j<5;j++)frond(b,0,0.82,0,j/5*Math.PI*2+0.35,0.95,0.8,LEAF_Y);
+    return b.build();},
+   camellia:function(rng){var b=new GeoBuilder();
+    /* 云南山茶：圆球树冠 + 大朵红花球 */
+    ballTree(b,rng,1.05,0.78,[LEAF_D,LEAF_M,LEAF_D]);
+    flowerDots(b,0,1.78,0,0.8,15,0xe63950,0.17,rng);
+    flowerDots(b,0.35,1.42,0.3,0.48,6,0xff5d73,0.14,rng);
+    return b.build();},
+   tea:function(rng){var b=new GeoBuilder();
+    /* 古茶树：粗壮分叉干 + 圆润大冠 + 白色茶花点缀 */
+    trunk(b,0,0,0.95,0.24);
+    b.limb(0,0.85,0,0.55,0.8,0.25,0.75,0.11,0.06,BARK,7);
+    b.limb(0,0.9,0,-0.5,0.85,-0.2,0.7,0.1,0.055,BARK,7);
+    ball(b,0,1.95,0,0.85,LEAF_M);
+    ball(b,0.72,1.6,0.35,0.58,LEAF_L);
+    ball(b,-0.68,1.66,-0.3,0.56,LEAF_D);
+    ball(b,0.1,2.5,-0.15,0.55,LEAF_L);
+    flowerDots(b,0,2.0,0,0.85,10,0xffffff,0.1,rng);
+    return b.build();},
+   broadleaf:function(rng){var b=new GeoBuilder();
+    ballTree(b,rng,1.55,0.95,[LEAF_M,LEAF_L,LEAF_D]);
+    return b.build();},
+   dove:function(rng){var b=new GeoBuilder();
+    /* 珙桐：圆球冠 + 垂挂白色苞片如鸽群 */
+    ballTree(b,rng,1.5,0.92,[LEAF_M,LEAF_L,LEAF_D]);
+    for(var j=0;j<13;j++){var aa=rng()*Math.PI*2,rr=0.6+rng()*0.55,
+      bx=Math.cos(aa)*rr,bz=Math.sin(aa)*rr,by=1.95+rng()*0.85;
+     ball(b,bx,by,bz,0.07,0x8a5f45,0.9);
+     b.add(new THREE.SphereGeometry(1,SPH2_W,SPH2_H),0xffffff,bx+0.14,by-0.18,bz,
+      0.5,aa,0.7,0.13,0.05,0.3);
+     b.add(new THREE.SphereGeometry(1,SPH2_W,SPH2_H),0xfff6e5,bx-0.13,by-0.16,bz,
+      -0.4,aa,-0.7,0.11,0.045,0.25);}
+    return b.build();},
+   conifer:function(rng){var b=new GeoBuilder();
+    /* 苍山冷杉：Q 版锥形塔松，层层收窄 */
+    coneTree(b,rng,3.1,1.02,[NEEDLE,LEAF_M,LEAF_D]);
+    return b.build();},
+   cephalotaxus:function(rng){var b=new GeoBuilder();
+    /* 贡山三尖杉：轮层圆盘枝盘平展下垂 */
+    trunk(b,0,0,2.2,0.14);
+    for(var w=0;w<4;w++){var wy=0.95+w*0.5,wr=0.92-w*0.16;
+     ball(b,0,wy,0,wr,w%2?NEEDLE:LEAF_D,0.34);
+     for(var i=0;i<6;i++){var a=i/6*Math.PI*2+w*0.55;
+      ball(b,Math.sin(a)*wr*0.92,wy-0.16,Math.cos(a)*wr*0.92,0.2,LEAF_M,0.7);}}
+    ball(b,0,3.0,0,0.34,LEAF_L,0.95);
+    return b.build();},
+   pine:function(rng){var b=new GeoBuilder();
+    /* 云南松/思茅松：通直干 + 伞形圆顶松冠 */
+    trunk(b,0,0,2.0,0.16,0xa97a58);
+    ball(b,0,2.62,0,1.05,0x35a06a,0.5);
+    ball(b,0.78,2.34,0.4,0.62,NEEDLE,0.5);
+    ball(b,-0.75,2.4,-0.35,0.6,LEAF_M,0.5);
+    ball(b,0.1,3.02,-0.1,0.58,LEAF_L,0.55);
+    return b.build();},
+   palm:function(rng){var b=new GeoBuilder();
+    /* 董棕：高大单干 + 顶生大羽叶垂展 + 果串 */
+    var px=0.18,pz=-0.08;
+    b.limb(0,0,0,0.07,1,-0.03,2.75,0.17,0.12,0xb08968,9);
+    for(var s=1;s<5;s++)b.add(new THREE.TorusGeometry(0.16-s*0.012,0.028,6,12),
+     0x9a7a58,0.07*s*0.55,s*0.55,-0.03*s*0.55,Math.PI/2,0,0);
+    for(var i=0;i<9;i++)frond(b,px,2.82,pz,i/9*Math.PI*2+rng()*0.25,0.42+rng()*0.3,1.75,i%2?0x35b06a:LEAF_L);
+    for(var j=0;j<4;j++)frond(b,px,2.95,pz,j/4*Math.PI*2+0.4,0.9,1.15,LEAF_Y);
+    flowerDots(b,px,2.6,pz,0.22,8,0xffb35c,0.09,rng);
+    return b.build();},
+   treefern:function(rng){var b=new GeoBuilder();
+    /* 桫椤：茎干 + 茎顶羽叶伞盖 */
+    trunk(b,0,0,1.6,0.2,0x8a6a4f);
+    ball(b,0.05,1.66,-0.03,0.3,0xa97a58,0.8);
+    for(var i=0;i<9;i++)frond(b,0.05,1.74,-0.03,i/9*Math.PI*2+rng()*0.25,0.4+rng()*0.3,1.65,i%2?0x35b06a:LEAF_L);
+    for(var j=0;j<4;j++)frond(b,0.05,1.86,-0.03,j/4*Math.PI*2+0.3,0.85,1.05,LEAF_Y);
+    return b.build();},
+   bamboo:function(rng){var b=new GeoBuilder();
+    for(var i=0;i<6;i++){var a=i/6*Math.PI*2,ox=Math.sin(a)*0.24,oz=Math.cos(a)*0.24,
+      lean=0.08+rng()*0.16,h=2.7+rng()*0.8;
+     var tip=b.limb(ox,0,oz,Math.sin(a)*lean,1,Math.cos(a)*lean,h,0.065,0.04,0x6fca7e,7);
+     for(var nd=1;nd<5;nd++){var k=nd/5;
+      b.add(new THREE.TorusGeometry(0.062-k*0.016,0.018,5,10),0x43b06a,
+       ox+Math.sin(a)*lean*h*k*0.98,h*k,oz+Math.cos(a)*lean*h*k,Math.PI/2,0,0);}
+     ball(b,tip[0],tip[1]+0.1,tip[2],0.34,LEAF_L,0.8);
+     ball(b,tip[0]+0.26,tip[1]-0.3,tip[2]+0.14,0.24,LEAF_M,0.8);}
+    return b.build();},
+   vine:function(rng){var b=new GeoBuilder();
+    trunk(b,0.3,0.2,2.0,0.1);
+    ball(b,0.3,2.25,0.2,0.55,LEAF_M);
+    for(var i=0;i<6;i++){var k=i/6,a=k*Math.PI*3.4;
+     ball(b,0.3+Math.cos(a)*0.42,0.35+k*1.7,0.2+Math.sin(a)*0.42,0.24,i%2?LEAF_L:LEAF_M,0.85);}
+    flowerDots(b,0.3,2.3,0.2,0.55,7,0xff8fab,0.1,rng);
+    return b.build();},
+   magnolia:function(rng){var b=new GeoBuilder();
+    /* 华盖木：宽广伞盖圆冠 + 枝顶大白花 */
+    trunk(b,0,0,2.1,0.22,0xb8a88f);
+    ball(b,0,3.05,0,1.25,LEAF_M,0.62);
+    ball(b,0.95,2.7,0.45,0.72,LEAF_L,0.62);
+    ball(b,-0.92,2.76,-0.4,0.7,LEAF_D,0.62);
+    ball(b,0.1,3.62,-0.15,0.72,LEAF_L,0.66);
+    for(var j=0;j<11;j++){var aa=rng()*Math.PI*2,rr=0.7+rng()*0.85;
+     var fx=Math.cos(aa)*rr,fz=Math.sin(aa)*rr,fy=2.95+rng()*0.75;
+     ball(b,fx,fy,fz,0.17,0xfff6e5,0.85);
+     ball(b,fx,fy+0.1,fz,0.07,0xffb3c6,0.9);}
+    return b.build();},
+   rhodoTree:function(rng){var b=new GeoBuilder();
+    /* 大树杜鹃：乔木圆冠满缀粉红花团 */
+    trunk(b,0,0,1.35,0.24);
+    ball(b,0,2.35,0,1.02,LEAF_D);
+    ball(b,0.8,1.95,0.42,0.66,LEAF_M);
+    ball(b,-0.76,2.02,-0.38,0.62,LEAF_M);
+    ball(b,0.08,3.05,-0.12,0.64,LEAF_L);
+    flowerDots(b,0,2.55,0,1.0,24,0xff8fab,0.17,rng);
+    flowerDots(b,0.45,2.05,0.3,0.6,10,0xffb3c6,0.14,rng);
+    flowerDots(b,-0.4,2.15,-0.25,0.55,8,0xff6b9d,0.14,rng);
+    return b.build();},
+   emergent:function(rng){var b=new GeoBuilder();
+    /* 望天树：通直高干冲出林冠 + 板根 + 伞形圆冠 */
+    for(var i=0;i<5;i++){var a=i/5*Math.PI*2;
+     b.add(new THREE.ConeGeometry(0.2,1.0,6),0xb08968,
+      Math.sin(a)*0.4,0.45,Math.cos(a)*0.4,Math.cos(a)*0.45,a,-Math.sin(a)*0.45,1,1,0.4);}
+    trunk(b,0,0,4.1,0.2,0xc4a88a);
+    ball(b,0,4.55,0,1.05,LEAF_M,0.6);
+    ball(b,0.85,4.25,0.4,0.62,LEAF_L,0.6);
+    ball(b,-0.82,4.3,-0.38,0.6,LEAF_D,0.6);
+    ball(b,0.08,5.05,-0.1,0.58,LEAF_L,0.65);
+    return b.build();},
+   aquatic:function(rng){var b=new GeoBuilder();
+    /* 海菜花：小片湖面 + 漂浮叶团 + 白色花球（不规则岸线，非圆盘） */
+    lakeShape(b,0.62);
+    for(var i=0;i<7;i++){var a=i/7*Math.PI*2+rng()*0.5,rr=0.3+rng()*0.5;
+     ball(b,Math.sin(a)*rr,0.22,Math.cos(a)*rr*0.8,0.2,i%2?0x35b06a:LEAF_L,0.4);}
+    for(var j=0;j<6;j++){var aa=j/6*Math.PI*2+0.5,fx=Math.sin(aa)*0.5,fz=Math.cos(aa)*0.4;
+     trunk(b,fx,fz,0.42,0.025,0x4da465);
+     ball(b,fx,0.52,fz,0.14,0xffffff,0.9);
+     ball(b,fx,0.62,fz,0.06,0xffd93d,0.9);}
+    return b.build();},
+   /* ---------- 代表性自然风光微缩景观 ---------- */
+   snowPeak:function(rng){var b=new GeoBuilder();
+    peak(b,-0.35,0,4.3,1.85,true,0x43b06a);
+    peak(b,1.45,0.55,2.7,1.25,true,0x35a06a);
+    peak(b,-1.75,0.7,2.1,1.05,false,0x57c47e);
+    coneTreeAt(b,-1.15,-0.95,1.15,rng);coneTreeAt(b,1.0,-1.05,0.95,rng);
+    return b.build();},
+   greenPeak:function(rng){var b=new GeoBuilder();
+    peak(b,-0.3,0,3.5,1.8,false,0x43b06a);
+    peak(b,1.4,0.5,2.4,1.3,false,0x57c47e);
+    peak(b,-1.7,0.65,1.9,1.05,false,0x35a06a);
+    coneTreeAt(b,-1.0,-0.95,1.05,rng);coneTreeAt(b,0.95,-1.0,0.9,rng);
+    ballTreeAt(b,1.85,-0.7,0.8,rng);
+    return b.build();},
+   lake:function(rng){var b=new GeoBuilder();
+    lakeShape(b,1.25);
+    ballTreeAt(b,-2.15,-0.85,0.85,rng);
+    coneTreeAt(b,2.2,-0.9,1.0,rng);
+    flowerDots(b,1.5,0.3,0.95,0.4,6,0xff8fab,0.11,rng);
+    return b.build();},
+   river:function(rng){var b=new GeoBuilder();
+    var pts=[[-2.2,0.9],[-1.3,0.25],[-0.35,0.62],[0.55,-0.05],[1.45,0.3],[2.25,-0.35]];
+    pts.forEach(function(p,i){
+     ball(b,p[0],0.04,p[1],0.78,SAND,0.16);
+     ball(b,p[0],0.12,p[1],0.68,i%2?WATER:WATER_L,0.15);
+    });
+    ballTreeAt(b,-1.5,-0.95,0.9,rng);ballTreeAt(b,0.9,1.05,0.8,rng);
+    coneTreeAt(b,1.95,0.85,0.95,rng);
+    return b.build();},
+   terrace:function(rng){var b=new GeoBuilder();
+    /* 哈尼梯田：阶梯色块层层叠起，水田映天、稻浪金黄 */
+    var cols=[0x7fd8f2,0xa8dc7a,0xffd93d,0x6fca7e,0x7fd8f2,0xa8dc7a];
+    for(var i=0;i<6;i++){
+     var r=2.15-i*0.31;
+     b.add(new THREE.CylinderGeometry(r,r*1.04,0.3,DISC_SEG),cols[i],
+      (i%2?0.16:-0.12),0.15+i*0.29,(i%3-1)*0.1,0,0,0,1,1,0.74);
+    }
+    ballTreeAt(b,-1.95,-1.0,0.75,rng);
+    coneTreeAt(b,2.0,0.9,0.9,rng);
+    return b.build();},
+   karst:function(rng){var b=new GeoBuilder();
+    /* 喀斯特峰林：圆润石峰簇 + 峰顶绿团 */
+    [[-1.15,0.25,3.1,0.95],[0.35,-0.15,3.7,1.1],[1.6,0.45,2.6,0.85],[-0.35,0.95,2.0,0.7]]
+    .forEach(function(s){
+     b.add(new THREE.SphereGeometry(1,SPH_W,SPH_H),ROCK,s[0],s[2]*0.42,s[1],0,s[0]*2,0,s[3],s[2]*0.55,s[3]);
+     ball(b,s[0],s[2]*0.92,s[1],s[3]*0.52,LEAF_M,0.7);
+     ball(b,s[0]+s[3]*0.4,s[2]*0.62,s[1]+0.2,s[3]*0.34,LEAF_L,0.7);
+    });
+    lakeShapeAt(b,0.4,1.55,0.55);
+    return b.build();},
+   canyon:function(rng){var b=new GeoBuilder();
+    /* 怒江峡谷：两山夹一江 */
+    peak(b,-1.55,0,3.9,1.55,true,0x35a06a);
+    peak(b,1.6,0.15,3.5,1.45,false,0x43b06a);
+    [[0,-1.5],[0.18,-0.55],[-0.12,0.45],[0.1,1.45]].forEach(function(p,i){
+     ball(b,p[0],0.1,p[1],0.62,i%2?WATER_L:WATER,0.18);
+    });
+    coneTreeAt(b,-0.85,1.25,0.9,rng);coneTreeAt(b,0.95,-1.3,0.85,rng);
+    return b.build();},
+   meadow:function(rng){var b=new GeoBuilder();
+    /* 高山草甸：缓坡绿毯 + 格桑花点缀 + 小松 */
+    ball(b,0,0.1,0,1.9,0x8fe08a,0.24);
+    ball(b,1.25,0.08,0.7,1.15,0xa8dc7a,0.24);
+    ball(b,-1.3,0.08,-0.55,1.05,0x6fca7e,0.24);
+    flowerDots(b,0,0.55,0,1.45,16,0xff8fab,0.11,rng);
+    flowerDots(b,0.6,0.48,0.5,0.9,10,0xffffff,0.1,rng);
+    flowerDots(b,-0.7,0.48,-0.4,0.8,8,0xffd93d,0.1,rng);
+    coneTreeAt(b,-1.7,0.85,1.0,rng);coneTreeAt(b,1.85,-0.75,0.9,rng);
+    return b.build();},
+   teaHill:function(rng){var b=new GeoBuilder();
+    /* 茶山：圆丘 + 一圈圈茶垄 */
+    ball(b,0,0.05,0,1.95,0x57c47e,0.52);
+    for(var i=0;i<4;i++){
+     var r=1.62-i*0.36;
+     b.add(new THREE.TorusGeometry(r,0.13,7,26),i%2?LEAF_M:LEAF_D,
+      0,0.42+i*0.3,0,Math.PI/2,0,0,1,0.82,1);
+    }
+    ball(b,0,1.62,0,0.5,LEAF_L,0.75);
+    flowerDots(b,0,1.78,0,0.5,7,0xffffff,0.1,rng);
+    ballTreeAt(b,2.05,0.75,0.8,rng);
+    return b.build();},
+   cloud:function(rng){var b=new GeoBuilder();
+    ball(b,0,0,0,0.72,0xffffff,0.78);
+    ball(b,0.68,-0.08,0.12,0.52,0xffffff,0.78);
+    ball(b,-0.66,-0.1,-0.08,0.48,0xf4f9ff,0.78);
+    ball(b,0.15,0.34,-0.1,0.5,0xffffff,0.8);
+    return b.build();},
+   farmland:function(rng){var b=new GeoBuilder();
+    /* 田园坝子：黄绿田块拼贴 + 小树 */
+    var cols=[0xffd93d,0xa8dc7a,0xf2d8a0,0x6fca7e,0xffe66d,0x8fe08a];
+    for(var i=0;i<6;i++){
+     var gx=(i%3-1)*1.28,gz=(Math.floor(i/3)-0.5)*1.3;
+     b.add(new THREE.BoxGeometry(1.22,0.22,1.24),cols[i],gx,0.11,gz,0,(i%2?0.04:-0.03),0);
+    }
+    ballTreeAt(b,-1.9,-1.05,0.8,rng);ballTreeAt(b,1.95,1.0,0.75,rng);
+    return b.build();},
+   village:function(rng){var b=new GeoBuilder();
+    /* 彝人古镇风貌：白墙小屋 + 陶土坡顶，依山而聚 */
+    peak(b,-1.55,-0.75,2.5,1.35,false,0x57c47e);
+    [[0.15,0.55,0.85],[1.25,0.15,0.7],[0.65,-0.75,0.62],[-0.55,1.05,0.58],[1.7,0.95,0.52]]
+    .forEach(function(s){
+     b.add(new THREE.BoxGeometry(s[2],s[2]*0.72,s[2]*0.85),0xfff6e5,s[0],s[2]*0.36,s[1],0,s[0],0);
+     b.add(new THREE.ConeGeometry(s[2]*0.78,s[2]*0.55,4),0xd97b54,
+      s[0],s[2]*0.72+s[2]*0.27,s[1],0,Math.PI/4+s[0],0);
+    });
+    ballTreeAt(b,1.95,-0.85,0.8,rng);coneTreeAt(b,-0.25,-1.25,0.9,rng);
+    flowerDots(b,0.7,0.35,1.25,0.55,8,0xe63950,0.11,rng);
+    return b.build();},
+   rainforest:function(rng){var b=new GeoBuilder();
+    /* 热带雨林团：高低错落的圆球冠 + 棕榈 + 花团 */
+    ballTreeAt(b,-1.15,0.35,1.25,rng);
+    ballTreeAt(b,0.75,-0.45,1.5,rng);
+    ballTreeAt(b,1.75,0.75,1.0,rng);
+    ball(b,-0.15,0.55,1.05,0.72,LEAF_D);
+    ball(b,0.35,0.42,-1.15,0.6,LEAF_L);
+    flowerDots(b,0.4,1.9,0,1.3,14,0xff8c42,0.13,rng);
+    flowerDots(b,-0.8,1.35,0.6,0.8,9,0xff8fab,0.12,rng);
+    return b.build();},
+   path:function(rng){var b=new GeoBuilder();
+    /* 林间小径：沙色踏步蜿蜒穿林，石块与草簇点缀 */
+    var pts=[[-2.1,0.75],[-1.35,0.2],[-0.55,0.55],[0.3,-0.05],[1.1,0.35],[1.95,-0.3]];
+    pts.forEach(function(p,i){
+     ball(b,p[0],0.05,p[1],0.62,0xf2e2bc,0.18);
+     ball(b,p[0]+0.3,0.09,p[1]-0.28,0.3,0xe6d3a8,0.22);
+     if(i%2===0)ball(b,p[0]-0.55,0.16,p[1]+0.5,0.2,ROCK,0.7);
+     ball(b,p[0]+0.55,0.2,p[1]+0.45,0.3,i%2?LEAF_L:LEAF_Y,0.55);
+    });
+    coneTreeAt(b,-1.7,-0.95,0.9,rng);ballTreeAt(b,1.75,0.95,0.8,rng);
+    return b.build();}
+  };
+  function coneTreeAt(b,x,z,s,rng){
+   trunk(b,x,z,0.5*s,0.1*s);
+   b.add(new THREE.ConeGeometry(0.52*s,1.05*s,CONE2_SEG),NEEDLE,x,0.95*s,z);
+   b.add(new THREE.ConeGeometry(0.38*s,0.85*s,CONE2_SEG),LEAF_M,x,1.42*s,z);
+   ball(b,x,1.88*s,z,0.13*s,LEAF_L,1);
+  }
+  function ballTreeAt(b,x,z,s,rng){
+   trunk(b,x,z,0.85*s,0.12*s);
+   ball(b,x,1.35*s,z,0.62*s,LEAF_M);
+   ball(b,x+0.42*s,1.08*s,z+0.2*s,0.42*s,LEAF_L);
+   ball(b,x-0.4*s,1.12*s,z-0.18*s,0.4*s,LEAF_D);
+  }
+  function lakeShapeAt(b,x,z,s){
+   ball(b,x,0.05,z,1.35*s,SAND,0.16);
+   ball(b,x,0.13,z,1.18*s,WATER,0.15);
+   ball(b,x-0.35*s,0.22,z+0.15*s,0.45*s,WATER_L,0.1);
+  }
+  var plantGeoCache={}, plantMat=null;
+  function plantGeo(arch){
+   if(!plantGeoCache[arch])plantGeoCache[arch]=ARCH_BUILDERS[arch](mulberry(hashStr(arch)));
+   return plantGeoCache[arch];
+  }
+  function getPlantMesh(region,arch){
+   if(!region.plantMeshes)region.plantMeshes={};
+   var m=region.plantMeshes[arch];
+   if(m)return m;
+   if(!plantMat)plantMat=new MatCls({vertexColors:true,roughness:0.95,
+    metalness:0,flatShading:false,emissive:0x14281c,emissiveIntensity:0.5});
+   m=new THREE.InstancedMesh(plantGeo(arch),plantMat,80);
+   m.count=0;m.frustumCulled=false;m.castShadow=false;m.receiveShadow=false;
+   m.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+   region.group.add(m);
+   region.plantMeshes[arch]=m;
+   return m;
+  }
+
+  /* --- 区块内落点池：真实边界内采样（点在多边形内 + 边缘留白），懒生成缓存 --- */
+  function pointInRing(x,z,ring){
+   var inside=false;
+   for(var i=0,j=ring.length-1;i<ring.length;j=i++){
+    var xi=ring[i][0],zi=-ring[i][1],xj=ring[j][0],zj=-ring[j][1];
+    if(((zi>z)!==(zj>z))&&(x<(xj-xi)*(z-zi)/(zj-zi)+xi))inside=!inside;
+   }
+   return inside;
+  }
+  function pointInRegion(region,x,z){
+   for(var p=0;p<region.polys.length;p++){
+    var poly=region.polys[p];
+    if(!pointInRing(x,z,poly[0]))continue;
+    var inHole=false;
+    for(var h=1;h<poly.length;h++)if(pointInRing(x,z,poly[h])){inHole=true;break;}
+    if(!inHole)return true;
+   }
+   return false;
+  }
+  function regionPoints(region){
+   if(region.plantPts)return region.plantPts;
+   var rng=mulberry(hashStr(region.name+'pts')),pts=[],tries=0;
+   var minX=region.cx-region.w/2,maxX=region.cx+region.w/2,
+       minZ=region.cz-region.d/2,maxZ=region.cz+region.d/2;
+   while(pts.length<180&&tries<9000){
+    tries++;
+    var x=minX+rng()*(maxX-minX),z=minZ+rng()*(maxZ-minZ);
+    if(!pointInRegion(region,x,z))continue;
+    var mg=0.68;
+    if(!pointInRegion(region,x+mg,z)||!pointInRegion(region,x-mg,z)||
+       !pointInRegion(region,x,z+mg)||!pointInRegion(region,x,z-mg))continue;
+    var ok=true;
+    for(var i=0;i<pts.length;i++){
+     var dx=pts[i].x-x,dz=pts[i].z-z;
+     if(dx*dx+dz*dz<1.26*1.26){ok=false;break;}
+    }
+    if(!ok)continue;
+    var dc=Math.hypot(x-region.pcx,z-region.pcz);
+    pts.push({x:x,z:z,dc:dc});
+   }
+   var maxDc=1;
+   pts.forEach(function(p){if(p.dc>maxDc)maxDc=p.dc;});
+   pts.forEach(function(p){p.dn=p.dc/maxDc;});
+   region.plantPts=pts;
+   return pts;
+  }
+  function pickPoints(region,count,minDist,rng,prefer,avoid){
+   var pool=regionPoints(region).slice();
+   if(avoid&&avoid.length)pool=pool.filter(function(p){
+    for(var a=0;a<avoid.length;a++){
+     var dx=p.x-avoid[a].x,dz=p.z-avoid[a].z;
+     if(dx*dx+dz*dz<avoid[a].r*avoid[a].r)return false;
+    }
+    return true;
+   });
+   /* prefer: 'center' 中心优先 / 'spread' 均匀散布（按距中心分层抽样） */
+   if(prefer==='center')pool.sort(function(a,b){return a.dc-b.dc;});
+   else pool.sort(function(a,b){return (a.dn+rng()*0.55)-(b.dn+rng()*0.55);});
+   var out=[];
+   /* 两轮贪心：首轮按 minDist 均匀散布；大区块株数多时若凑不满，
+      次轮放宽间距补齐，保证按面积定的株数真正长出来、不斑秃 */
+   for(var pass=0;pass<2&&out.length<count;pass++){
+    var md=pass===0?minDist:minDist*0.7;
+    for(var i=0;i<pool.length&&out.length<count;i++){
+     var p=pool[i];
+     if(out.indexOf(p)>=0)continue;
+     var ok=true;
+     for(var j=0;j<out.length;j++){
+      var dx=out[j].x-p.x,dz=out[j].z-p.z;
+      if(dx*dx+dz*dz<md*md){ok=false;break;}
+     }
+     if(ok)out.push(p);
+    }
+   }
+   return out;
+  }
+
+  /* --- 植物集合（sets）：每层动画一组，状态 in/hold/out，对象复用 --- */
+  var plantSets=[]; /* {name,kind,plants,elapsed,state,outElapsed,regionDelay} */
+  function makePlant(arch,p,scale,delay,dur,rng,flagship){
+   var gt=growType(arch);
+   return {arch:arch,x:p.x,z:p.z,dn:p.dn,scale:scale,delay:delay,dur:dur,
+    rotY:SCENERY_ARCH[arch]?(rng()-0.5)*0.9:rng()*Math.PI*2,phase:rng()*Math.PI*2,
+    grow:gt,yOff:arch==='cloud'?3.4:0,
+    sway:gt!=='plant'?0:(arch==='herb'||arch==='fern'||arch==='grass'?0.04:
+     (arch==='emergent'||arch==='magnolia'?0.01:0.022)),
+    flagship:!!flagship,
+    tint:0.92+rng()*0.16};
+  }
+  function flagshipScale(arch,layer){
+   var h=PLANT_ARCH_H[arch];
+   if(layer==='single')return Math.min(2.6,Math.max(1.3,7.2/h));
+   if(layer==='selected')return Math.min(2.0,Math.max(1.0,5.4/h));
+   return Math.min(1.6,Math.max(0.75,4.6/h)); /* 轮播克制，不抢主体 */
+  }
+  function buildSet(name,kind){
+   var region=regions[name],info=PLANTS[name],rng=mulberry(hashStr(name+kind)+((Math.random()*1e9)|0));
+   var flowerArch=(FLOWERS[name]||{}).arch||'flowersPink';
+   var mix=ECO_MIX[info.eco].map(function(a){return a==='flower'?flowerArch:a;});
+   /* 低层填充权重更高：草甸/花丛/灌木铺满空处，乔木点睛不拥挤 */
+   mix.push(flowerArch,flowerArch,flowerArch,'grass','grass','grass','bushBall','bushBall','herb');
+   var plants=[],i,p,arch;
+   function mixArch(){return mix[(rng()*mix.length)|0];}
+   /* 按真实面积配比株数（见 region.area）：密度大体均匀，
+      普洱（369）轮播约 18 株、德宏（94）约 6 株，小区块克制不拥挤 */
+   var area=region.area||region.w*region.d;
+   function areaCount(per,base,min,max){
+    return Math.max(min,Math.min(max,Math.round((base+area/per)*plantScale)));
+   }
+
+   /* --- 风光先占位：主风光完整呈现，补充风光+云朵填空；
+          山地类靠北（后景）、水面/田野靠南（前景），互避且避开中心旗舰/标签 --- */
+   var sc=SCENERY[name]||{items:[]}, extra=EXTRA_SCENERY[name]||[];
+   var plan=[];
+   if(kind==='carousel'){
+    plan.push({arch:sc.items[0],scale:1.08,delay:0.05,main:true});
+    /* 大区块轮播时多一处风光：第二主风光（是云朵则换补充风光，轮播不飘云），
+       最大的普洱再加一处补充风光，景观元素也随面积丰富 */
+    if(area>=235){
+     var second=(sc.items[1]&&sc.items[1]!=='cloud')?sc.items[1]:extra[0];
+     if(second&&second!=='cloud')
+      plan.push({arch:second,scale:0.92,delay:0.18,main:false});
+    }
+    if(area>=330&&extra[0]&&extra[0]!=='cloud')
+     plan.push({arch:extra[0],scale:0.85,delay:0.3,main:false});
+   }else if(kind==='selected'){
+    sc.items.forEach(function(a,idx){plan.push({arch:a,scale:1.4,delay:0.1+idx*0.14,main:true});});
+    if(extra[0])plan.push({arch:extra[0],scale:1.12,delay:0.38,main:false});
+    if(area>=260&&extra[1]&&extra[1]!=='cloud')
+     plan.push({arch:extra[1],scale:1.0,delay:0.5,main:false});
+   }else{
+    sc.items.forEach(function(a,idx){plan.push({arch:a,scale:1.74,delay:0.16+idx*0.2,main:true});});
+    extra.forEach(function(a,idx){plan.push({arch:a,scale:1.34,delay:0.55+idx*0.22,main:false});});
+   }
+   /* 云朵：单击 1 朵、专属 2 朵（主/补充里已有的计入），飘在区块边缘上空 */
+   var cloudWant=kind==='carousel'?0:(kind==='selected'?1:2);
+   var cloudHave=plan.filter(function(q){return q.arch==='cloud';}).length;
+   for(i=cloudHave;i<cloudWant;i++)
+    plan.push({arch:'cloud',scale:kind==='single'?(i?0.85:1.08):0.95,
+     delay:kind==='single'?0.8+i*0.25:0.6,main:false});
+   var poolAll=regionPoints(region);
+   var placed=[], avoid=[];
+   var BACK={snowPeak:1,greenPeak:1,karst:1,canyon:1,teaHill:1,village:1,rainforest:1,terrace:1};
+   plan.forEach(function(item){
+    if(!item.arch)return;
+    var wide=(item.arch==='lake'||item.arch==='river'||item.arch==='terrace'||
+      item.arch==='farmland'||item.arch==='meadow'||item.arch==='path')?1.2:1;
+    item.scale*=wide;
+    item.r=(SCENERY_R[item.arch]||3)*(item.scale/1.45);
+    var best=null,bestScore=1e9;
+    for(var q=0;q<poolAll.length;q++){
+     var cand=poolAll[q];
+     /* 避开中心：旗舰植物与州市标签所在 */
+     var dcx=cand.x-region.pcx,dcz=cand.z-region.pcz;
+     var dCenter=Math.hypot(dcx,dcz);
+     if(item.arch!=='cloud'&&dCenter<(kind==='carousel'?2.0:3.1))continue;
+     var ok=true;
+     for(var m=0;m<placed.length;m++){
+      if(placed[m].arch==='cloud'||item.arch==='cloud')continue;
+      var dx=placed[m].x-cand.x,dz=placed[m].z-cand.z;
+      var need=(placed[m].r+item.r)*0.6;
+      if(dx*dx+dz*dz<need*need){ok=false;break;}
+     }
+     if(!ok)continue;
+     var score=rng()*0.7;
+     var geo=(SCENERY_POS[name]||{})[item.arch];
+     if(item.arch==='cloud')score+=Math.abs(cand.dn-0.72)*3;      /* 云靠边缘 */
+     else if(geo){ /* 按真实方位落位：距目标方位点越近越好 */
+      var tx=region.pcx+geo[0]*region.w*0.3, tz=region.pcz+geo[1]*region.d*0.3;
+      score+=Math.hypot(cand.x-tx,cand.z-tz)*0.55;
+     }
+     else if(BACK[item.arch])score+=(cand.z-region.cz)*0.22+Math.abs(cand.dn-0.5)*1.4;
+     else score-=(cand.z-region.cz)*0.2+Math.abs(cand.dn-0.52)*1.4;
+     if(score<bestScore){bestScore=score;best=cand;}
+    }
+    if(!best){ /* 小区块放宽：取距已放风光最远的点 */
+     var far=-1;
+     poolAll.forEach(function(cand){
+      var md=1e9;
+      placed.forEach(function(pl){
+       if(pl.arch==='cloud'||item.arch==='cloud')return;
+       md=Math.min(md,Math.hypot(pl.x-cand.x,pl.z-cand.z));
+      });
+      if(md>far){far=md;best=cand;}
+     });
+    }
+    if(!best)best={x:region.pcx,z:region.pcz,dn:0.3};
+    item.x=best.x;item.z=best.z;item.dn=best.dn;
+    placed.push(item);
+    if(item.arch!=='cloud')avoid.push({x:best.x,z:best.z,r:item.r*0.74});
+    var scPlant=makePlant(item.arch,best,item.scale,item.delay,0.95,rng,false);
+    /* 专属视图标注锚点：主风光中与标注风光对应的一项 */
+    if(kind==='single'&&item.main&&CALLOUTS[name]&&item.arch===CALLOUTS[name][2].anchorArch)
+     scPlant.role='scenery';
+    plants.push(scPlant);
+   });
+
+   if(kind==='carousel'){
+    /* 轮播株数按面积：德宏 6、版纳/玉溪 7–8、临沧/迪庆/昭通约 10、
+       楚雄/大理/曲靖约 12、文山/红河约 13、普洱 18；大区块旗舰多一株陪衬 */
+    var count0=areaCount(21,0,6,18);
+    var pts=pickPoints(region,count0,count0>12?2.15:(count0>9?2.45:2.8),rng,'spread',avoid);
+    for(i=0;i<pts.length;i++){
+     p=pts[i];
+     var isFlag=i<(area>=200?3:2);
+     arch=isFlag?info.arch:mixArch();
+     var sc1=isFlag?flagshipScale(arch,'carousel')*(0.85+rng()*0.3)
+       :Math.min(1.5,4.4/PLANT_ARCH_H[arch])*(0.85+rng()*0.45);
+     plants.push(makePlant(arch,p,sc1,p.dn*0.45+rng()*0.12,0.75,rng,isFlag));
+    }
+   }else if(kind==='selected'){
+    /* 单击株数按面积：德宏约 18、临沧/迪庆约 27、文山/红河约 32、普洱 34 */
+    var count=areaCount(12,10,17,34);
+    var pts2=pickPoints(region,count,1.7,rng,'spread',avoid);
+    /* 中心向外波浪：延迟随距中心距离递增；中心株为旗舰（避开风光足迹后最靠中心者） */
+    pts2.sort(function(a,b){return a.dc-b.dc;});
+    for(i=0;i<pts2.length;i++){
+     p=pts2[i];
+     var isFlag2=(i===0||i===4||i===10||(i===18&&count>28));
+     arch=isFlag2?info.arch:mixArch();
+     var sc2=isFlag2?flagshipScale(arch,'selected')*(i===0?1:0.7+rng()*0.2)
+       :Math.min(1.5,4.9/PLANT_ARCH_H[arch])*(0.8+rng()*0.48);
+     plants.push(makePlant(arch,p,sc2,p.dn*0.55+rng()*0.1,0.62,rng,isFlag2));
+    }
+   }else{ /* single：由低到高分层，旗舰压轴；密度高于单击态，株数按面积
+              （德宏 40、临沧/迪庆约 48、文山/红河约 55、普洱 67） */
+    var count3=areaCount(9,26,40,68);
+    var pts3=pickPoints(region,count3,1.45,rng,'spread',avoid);
+    var low=['grass',flowerArch,'herb',flowerArch,'grass','grass'],
+        mid=['bushBall','rhodo','shrub',flowerArch,'bushBall'],
+        tall=['broadleaf','conifer','pine','broadleaf'];
+    if(info.eco==='lake'){low=['aquatic','grass',flowerArch,'aquatic','grass'];mid=['bushBall','grass',flowerArch];tall=['broadleaf','bamboo','pine'];}
+    if(info.eco==='rainforest'){mid=['bushBall','fern','shrub',flowerArch];tall=['broadleaf','palm','treefern','vine','bamboo','broadleaf'];}
+    if(info.eco==='monsoon'){mid=['bushBall','fern','shrub',flowerArch];tall=['broadleaf','tea','bamboo','pine','treefern'];}
+    if(info.eco==='karst'){low=['grass','fern','sanqi',flowerArch,'grass'];mid=['bushBall','fern',flowerArch];tall=['broadleaf','bamboo','treefern','broadleaf'];}
+    if(info.eco==='plateau'){mid=['bushBall','camellia','shrub',flowerArch];tall=['pine','broadleaf','camellia','pine'];}
+    if(info.eco==='alpine'){mid=['rhodo','bushBall',flowerArch,'fern'];tall=['conifer','broadleaf','conifer','pine'];}
+    if(info.eco==='montane'){mid=['rhodo','bushBall','fern',flowerArch];tall=['conifer','broadleaf','pine','conifer'];}
+    if(info.eco==='dryhot'){low=['grass','herb',flowerArch,'grass'];mid=['cycad','bushBall','cycad',flowerArch];tall=['pine','broadleaf','bushBall'];}
+    var tiers=[];
+    pts3.forEach(function(pt,idx){
+     var r=idx/Math.max(1,pts3.length);
+     tiers.push(r<0.46?0:(r<0.75?1:2));
+    });
+    /* 旗舰占避开风光后离中心最近的点，压轴长成 */
+    var centerPt=pts3.slice().sort(function(a,b){return a.dc-b.dc;})[0];
+    for(i=0;i<pts3.length;i++){
+     p=pts3[i];
+     if(p===centerPt)continue;
+     var tier=tiers[i];
+     arch=tier===0?low[(rng()*low.length)|0]:(tier===1?mid[(rng()*mid.length)|0]:tall[(rng()*tall.length)|0]);
+     if(i===6||i===15||i===26)arch=info.arch; /* 三株较小的同种旗舰陪衬 */
+     var base=tier===0?1.28:(tier===1?1.42:1.58);
+     var sc3=Math.min(base,5.5/PLANT_ARCH_H[arch])*(0.82+rng()*0.44);
+     if(arch===info.arch)sc3=flagshipScale(arch,'single')*0.6;
+     var delay=(tier===0?rng()*0.45:(tier===1?0.45+rng()*0.45:0.88+rng()*0.5));
+     plants.push(makePlant(arch,p,sc3,delay,0.7,rng,arch===info.arch));
+    }
+    if(centerPt){
+     var flagPlant=makePlant(info.arch,centerPt,
+      flagshipScale(info.arch,'single'),1.32,0.85,rng,true);
+     flagPlant.role='flagship'; /* 标注锚点：压轴长成的旗舰植物 */
+     plants.push(flagPlant);
+    }
+    /* 标注锚点：代表花卉花团——取距旗舰与主风光较远、靠前的一丛 */
+    var flowerBest=null,flowerScore=-1;
+    plants.forEach(function(pl){
+     if(pl.arch!==flowerArch||pl.role)return;
+     var dMin=1e9;
+     plants.forEach(function(q){
+      if(q.role)dMin=Math.min(dMin,Math.hypot(pl.x-q.x,pl.z-q.z));
+     });
+     var score=Math.min(dMin,9)+pl.z*0.12-Math.abs(pl.dn-0.55)*2;
+     if(score>flowerScore){flowerScore=score;flowerBest=pl;}
+    });
+    if(flowerBest)flowerBest.role='flower';
+   }
+   var set={name:name,kind:kind,region:region,plants:plants,
+    elapsed:0,state:'in',outElapsed:0,regionDelay:0,done:false};
+   plantSets.push(set);
+   if(kind==='single'){
+    /* 注册标注锚点（旗舰/花卉/风光的实际落点与高度），供折线小窗口投影跟随 */
+    var anchors=[null,null,null];
+    plants.forEach(function(pl){
+     var idx=pl.role==='flagship'?0:(pl.role==='flower'?1:(pl.role==='scenery'?2:-1));
+     if(idx>=0&&!anchors[idx])
+      anchors[idx]={x:pl.x,z:pl.z,h:(PLANT_ARCH_H[pl.arch]||1)*pl.scale};
+    });
+    registerCalloutAnchors(name,anchors);
+   }
+   return set;
+  }
+  function shrinkSet(set,fast){
+   if(set.state==='out'||set.done)return;
+   set.state='out';set.outElapsed=0;set.fast=!!fast;
+  }
+  function shrinkKind(name,kind,fast){
+   plantSets.forEach(function(s){
+    if(s.name===name&&(!kind||s.kind===kind))shrinkSet(s,fast);
+   });
+  }
+  function hasSet(name,kind){
+   return plantSets.some(function(s){return s.name===name&&s.kind===kind&&s.state!=='out';});
+  }
+
+  /* --- 轮播调度：每轮随机抽 5–6 个不重复州市，随机排列组合 --- */
+  var carousel={phase:'idle',timer:smallScr?-1.4:0.9,sets:[],queue:[],lastKey:''};
+  var swayScale=1, carouselOff=false, degradeLevel=0; /* 掉帧自适应降档状态（见帧循环） */
+  function carouselPick(){
+   for(var attempt=0;attempt<24;attempt++){
+    var pool=ORDER.slice();
+    for(var i=pool.length-1;i>0;i--){ /* Fisher–Yates 洗牌 */
+     var j=(Math.random()*(i+1))|0,t=pool[i];pool[i]=pool[j];pool[j]=t;
+    }
+    var names=pool.slice(0,(smallScr?3:5)+((Math.random()*2)|0)); /* 桌面 5–6 个，移动端 3–4 个 */
+    var key=names.slice().sort().join('|');
+    if(key!==carousel.lastKey){carousel.lastKey=key;return names;}
+   }
+   return names;
+  }
+  function carouselStartGroup(){
+   /* 分帧建模：每帧只建一个州市的植物集，首屏与轮播切换都不阻塞主线程 */
+   carousel.queue=carouselPick();
+   carousel.sets=[];
+   carousel.phase='build';carousel.timer=0;
+  }
+  function carouselAbort(fast){
+   carousel.sets.forEach(function(s){shrinkSet(s,fast);});
+   carousel.sets=[];carousel.queue=[];carousel.phase='idle';carousel.timer=0.7;
+  }
+  function updateCarousel(dt,paused){
+   if(REDUCED||carouselOff){
+    if(carousel.phase!=='idle')carouselAbort(true);
+    return;
+   }
+   if(viewMode!=='province'||selected){ /* 选中/专属时轮播让位 */
+    if(carousel.phase!=='idle')carouselAbort(true);
+    return;
+   }
+   if(paused)return; /* 悬停/拖动：冻结节奏，植物保持摇曳 */
+   if(carousel.phase==='build'){
+    var qn=carousel.queue.shift();
+    if(qn){
+     var qs=buildSet(qn,'carousel');
+     qs.regionDelay=carousel.sets.length*0.22; /* 错峰依次生长 */
+     carousel.sets.push(qs);
+    }
+    if(!carousel.queue.length){carousel.phase='grow';carousel.timer=0;}
+    return;
+   }
+   carousel.timer+=dt;
+   if(carousel.phase==='idle'){
+    if(carousel.timer>=0.7)carouselStartGroup();
+   }else if(carousel.phase==='grow'){
+    /* 错峰（最晚约 1.1s）+生长后进入停留 */
+    if(carousel.timer>=2.2){carousel.phase='hold';carousel.timer=0;}
+   }else if(carousel.phase==='hold'){
+    if(carousel.timer>=3.5){ /* 停留约 3.5s 后优雅收缩消散 */
+     carousel.sets.forEach(function(s){shrinkSet(s,false);});
+     carousel.phase='shrink';carousel.timer=0;
+    }
+   }else if(carousel.phase==='shrink'){
+    if(carousel.timer>=1.05){
+     carousel.sets=[];
+     carousel.phase='idle';carousel.timer=0.25;
+    }
+   }
+  }
+
+  /* --- 选中层：轮询 selected 变化（地图/列表/搜索统一走这里；初始无选中，不建选中层） --- */
+  var plantSelSeen=null,plantSelInit=false;
+  function updateSelectedLayer(){
+   if(!plantSelInit){plantSelInit=true;plantSelSeen=selected;
+    if(selected&&viewMode==='province')buildSet(selected,'selected');
+    return;
+   }
+   if(selected===plantSelSeen)return;
+   var prev=plantSelSeen;plantSelSeen=selected;
+   if(prev)shrinkKind(prev,'selected',false);
+   if(selected&&viewMode==='province'&&!hasSet(selected,'selected'))
+    buildSet(selected,'selected');
+  }
+  /* 专属视图钩子（由 startTransition/finishTransition 调用） */
+  function plantBeginEnter(name){
+   carouselAbort(true);
+   shrinkKind(name,'selected',true);
+   shrinkKind(name,'carousel',true);
+   hideCallouts(); /* 飞入/切换州市时标注先退场，生长完成后再淡入 */
+  }
+  function plantGrowSingle(name){
+   shrinkKind(name,'selected',true);
+   if(!hasSet(name,'single'))buildSet(name,'single');
+   scheduleCallouts(name);
+  }
+  function plantBeginExit(name){shrinkKind(name,'single',false); hideCallouts();}
+  function plantAfterExit(name){
+   if(selected===name&&!hasSet(name,'selected'))buildSet(name,'selected');
+  }
+
+  /* --- 每帧推进与实例矩阵写入 --- */
+  function easeOutBack(p){var c=1.35;var q=p-1;return 1+(c+1)*q*q*q+c*q*q;}
+  function easeOutCubic(p){return 1-Math.pow(1-p,3);}
+  var _pm=new THREE.Matrix4(),_pq=new THREE.Quaternion(),_pe=new THREE.Euler(),
+      _pp=new THREE.Vector3(),_ps=new THREE.Vector3(),_pc=new THREE.Color();
+  function updatePlants(dt,t,paused){
+   updateSelectedLayer();
+   updateCarousel(dt,paused);
+   var busy=false;
+   /* 先推进各 set 时钟 */
+   for(var si=plantSets.length-1;si>=0;si--){
+    var s=plantSets[si];
+    if(s.kind==='carousel'&&paused&&s.state!=='out'){
+     /* 轮播暂停：生长冻结（收缩不受暂停影响，保证让位及时） */
+    }else if(s.state==='out'){
+     s.outElapsed+=dt;
+     if(s.outElapsed>1.25){s.done=true;plantSets.splice(si,1);continue;}
+     busy=true;
+    }else{
+     s.elapsed+=dt;
+     var maxEnd=0;
+     for(var pi=0;pi<s.plants.length;pi++)
+      maxEnd=Math.max(maxEnd,s.regionDelay+s.plants[pi].delay+s.plants[pi].dur);
+     if(s.elapsed<maxEnd)busy=true;
+    }
+   }
+   /* 按州市聚合写入实例（同一州市多 set 共存时统一计数） */
+   var byRegion={};
+   plantSets.forEach(function(s){
+    (byRegion[s.name]=byRegion[s.name]||[]).push(s);
+   });
+   ORDER.forEach(function(name){
+    var region=regions[name];
+    if(!region.plantMeshes&&!byRegion[name])return;
+    var counters={};
+    var sets=byRegion[name]||[];
+    sets.forEach(function(s){
+     s.plants.forEach(function(pl){
+      var p;
+      if(s.state==='out'){
+       /* 反向收回：边缘先收、中心后收（与中心向外生长互逆） */
+       var outDelay=(1-pl.dn)*0.34+(s.fast?0:0.08);
+       p=1-(s.outElapsed-outDelay)/(s.fast?0.5:0.68);
+      }else{
+       p=(s.elapsed-s.regionDelay-pl.delay)/pl.dur;
+      }
+      p=p<0?0:(p>1?1:p);
+      if(p<=0.001)return;
+      var mesh=getPlantMesh(region,pl.arch);
+      var idx=counters[pl.arch]||0;
+      if(idx>=80)return;
+      counters[pl.arch]=idx+1;
+      /* 生长方式分工：植物抽茎展叶（Y 弹性过冲、XZ 滞后）；
+         山峰/梯田/峰林隆起（Y 为主）；湖面/河流/田园展开（XZ 为主）；
+         云朵升起飘入并轻轻漂移 */
+      var sy,sxz,driftX=0,bobY=0;
+      if(REDUCED){sy=1;sxz=1;}
+      else if(pl.grow==='spread'){
+       sxz=Math.max(0.001,easeOutBack(p)); sy=0.25+0.75*easeOutCubic(p);
+      }else if(pl.grow==='rise'){
+       sy=Math.max(0.001,easeOutBack(p));
+       sxz=0.5+0.5*easeOutCubic(p);
+      }else if(pl.grow==='cloud'){
+       sy=sxz=Math.max(0.001,easeOutBack(p));
+       driftX=Math.sin(t*0.32+pl.phase)*0.85*p;
+       bobY=Math.sin(t*0.55+pl.phase*1.3)*0.22*p;
+      }else{
+       sy=easeOutBack(p);
+       var spread=easeOutCubic(Math.max(0,Math.min(1,(p-0.16)/0.84)));
+       sxz=0.2+0.8*spread;
+      }
+      var sway=REDUCED?0:Math.sin(t*1.35+pl.phase)*pl.sway*p*swayScale;
+      var sway2=REDUCED?0:Math.cos(t*1.05+pl.phase*1.7)*pl.sway*0.7*p*swayScale;
+      _pe.set(sway2,pl.rotY,sway);_pq.setFromEuler(_pe);
+      _pp.set(pl.x+driftX,THICK+0.44+(pl.yOff||0)*easeOutCubic(p)+bobY,pl.z);
+      _ps.set(pl.scale*sxz,pl.scale*Math.max(0.001,sy),pl.scale*sxz);
+      _pm.compose(_pp,_pq,_ps);
+      mesh.setMatrixAt(idx,_pm);
+      _pc.setScalar(pl.tint);
+      mesh.setColorAt(idx,_pc);
+     });
+    });
+    if(region.plantMeshes){
+     Object.keys(region.plantMeshes).forEach(function(arch){
+      var m=region.plantMeshes[arch],c=counters[arch]||0;
+      if(m.count!==c||c>0){
+       m.count=c;
+       m.instanceMatrix.needsUpdate=true;
+       if(m.instanceColor)m.instanceColor.needsUpdate=true;
+      }
+      m.visible=c>0&&region.fade>0.02;
+     });
+    }
+   });
+   return busy;
+  }
+
+ /* 动画循环：每块独立缓动，快速划过互不冲突 */
+ var tmpV=new THREE.Vector3(), last=performance.now(), startMs=last;
+ var lastPickX=-9999,lastPickY=-9999,lastPickMs=0,lastPickCam=new THREE.Vector3(1e9,0,0);
+ var regionList=ORDER.map(function(n){return {name:n,r:regions[n],lab:labelEls[n]};});
+ regionList.forEach(function(it){if(it.r){it.r.lastGlow=-1;it.r.lastDim=-1;it.r.lastFade=-1;it.r.labOp=-1;it.r.prevLift=0;it.r.labX=-9999;it.r.labY=-9999;it.r.labBehind=null;}});
+ /* 自适应分辨率：掉帧时逐档降像素比保流畅，确认有余量后逐档升回上限 */
+ var dprCur=dprStart;
+ var fpsAcc=0, workAcc=0, fpsN=0, fpsCooldown=0, lastShadowMs=0;
+ function frame(now){
+  requestAnimationFrame(frame);
+  if(ctxLost||!mapVisible){last=now;return;} /* 滚出屏幕/上下文丢失：暂停渲染，滚动与阅读不再被抢算力 */
+  /* 静止降帧：无交互、无过渡、升降已落定时约 30fps 呼吸浮动即可（减动效约 12fps），
+     一有指针/相机/时间轴动作立刻恢复满帧——持续满载正是弱机卡顿与发热的来源 */
+  var idle=!busyPrev&&!trans&&!camTween&&!playing&&!scrubbing&&!nowTween&&!downInfo&&now-lastActivity>700;
+  if(idle&&now-lastRenderMs<(REDUCED?80:(smallScr?42:31)))return;
+  lastRenderMs=now;
+  var workT0=performance.now();
+  var rawDt=(now-last)/1000;
+  var dt=Math.min(0.05,rawDt); last=now;
+  var t=now*0.001;
+  var fpsSample=!idle&&rawDt<0.1&&now-startMs>1500;
+  if(fpsSample){fpsAcc+=rawDt; fpsN++;}
+  /* 整图呼吸浮动，悬浮于天幕之中 */
+  mapGroup.position.y=REDUCED?0:Math.sin(t*0.55)*0.55;
+  /* 悬停拾取：指针移动/相机移动/间隔 140ms 才重算，避免每帧对全部挤出三角面做射线检测 */
+  if(pointerEvt&&!downInfo&&viewMode==='province'&&!trans&&
+     (Math.abs(pointerEvt.clientX-lastPickX)>1.5||Math.abs(pointerEvt.clientY-lastPickY)>1.5||
+      camera.position.distanceToSquared(lastPickCam)>0.04||now-lastPickMs>140)){
+   lastPickX=pointerEvt.clientX; lastPickY=pointerEvt.clientY; lastPickMs=now;
+   lastPickCam.copy(camera.position);
+   var name=pick(pointerEvt);
+   setHover(name);
+   if(name){
+    var tipKey=name+(name===selected?'|sel':'');
+    if(tipKey!==lastTipName){
+     lastTipName=tipKey;
+     tip.innerHTML=name+'<small>'+(name===selected?'单击落下 · 双击进入':INFO[name].zone+' · 单击升起 · 双击进入')+'</small>';
+    }
+    tip.classList.add('on');
+   }else lastTipName=null;
+  }
+  if(trans){
+   /* 飞入/飞回：相机走全局 easeInOut；背景区块各走自己的
+      错峰时间窗（delay+sdur），消失时点前后交叉，不再齐刷刷一起没。
+      透明度淡出 easeIn（先留后散）、淡入 easeOut（其逆过程）；
+      下沉/缩小/落回 smoothstep，与透明度轻微错相。纯算术，零分配。 */
+   var elapsed=now-trans.start;
+   var tk=Math.min(1,elapsed/trans.dur);
+   var te=tk<0.5?4*tk*tk*tk:1-Math.pow(-2*tk+2,3)/2;
+   camera.position.lerpVectors(trans.fromPos,trans.toPos,te);
+   camera.position.y+=Math.sin(Math.PI*tk)*trans.arc;
+   controls.target.lerpVectors(trans.fromT,trans.toT,te);
+   for(var ti=0;ti<trans.states.length;ti++){
+    var tst=trans.states[ti], fp, mp;
+    if(tst.sync){fp=te; mp=te;}
+    else{
+     var p=(elapsed-tst.delay)/tst.sdur;
+     p=p<0?0:(p>1?1:p);
+     fp=tst.f1<tst.f0?p*p:1-(1-p)*(1-p);
+     mp=p*p*(3-2*p);
+    }
+    tst.r.fade=tst.f0+(tst.f1-tst.f0)*fp;
+    tst.r.scaleCur=tst.s0+(tst.s1-tst.s0)*mp;
+    tst.r.liftExtra=tst.l0+(tst.l1-tst.l0)*mp;
+    tst.r.sink=tst.k0+(tst.k1-tst.k0)*mp;
+   }
+   shadowDirty=true;
+   if(tk>=1)finishTransition();
+   camera.lookAt(controls.target);
+  }else{
+   if(camTween){
+    var k=Math.min(1,(now-camTween.start)/camTween.dur);
+    var e=k<0.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
+    camera.position.lerpVectors(camTween.fromPos,camTween.toPos,e);
+    controls.target.lerpVectors(camTween.fromT,camTween.toT,e);
+    if(k>=1)camTween=null;
+   }
+   controls.update();
+  }
+  camera.updateMatrixWorld();
+  /* 升起缓动：指数趋近 = ease-out，约 700ms 基本到位，中途改向不跳变 */
+  var kLift=REDUCED?1:(1-Math.exp(-dt/0.21));
+  var kGlow=REDUCED?1:(1-Math.exp(-dt/0.14));
+  var needMats=matsDirty; matsDirty=false;
+  var busyNow=false;
+  /* 植物轮播暂停条件：悬停、拖动中（选中/专属由调度器内部让位） */
+  var plantPaused=!!hoverName||!!downInfo;
+  if(updatePlants(Math.min(0.3,rawDt),t,plantPaused))busyNow=true;
+  for(var i=0;i<regionList.length;i++){
+   var it=regionList[i], r=it.r; if(!r)continue;
+   var n=it.name;
+   /* 等待双击窗口决定落下/飞入期间先轻沉 1 个单位：单击立刻有反馈，
+      窗口过后顺势落到悬停微升高度（鼠标还在）或完全落回（触摸/已移开），
+      若是双击则从轻沉处升起飞入，像下蹲起跳 */
+   var liftT=(n===selected)?((n===pendingDeselect&&!REDUCED)?LIFT_SEL-1.0:LIFT_SEL)
+    :((n===hoverName&&viewMode==='province')?LIFT_HOVER:0);
+   r.lift+=(liftT-r.lift)*kLift;
+   if(Math.abs(liftT-r.lift)<0.008)r.lift=liftT;
+   if(Math.abs(r.lift-r.prevLift)>0.003){shadowDirty=true;r.prevLift=r.lift;}
+   /* 每块极轻微的错落浮动相位，叠加在升起高度之上 */
+   r.floatY=REDUCED?0:Math.sin(t*0.8+r.phase)*0.22;
+   var sc=r.scaleCur;
+   r.group.scale.set(sc,sc,sc);
+   r.group.position.set(r.cx*(1-sc),r.lift+r.floatY+r.liftExtra-r.sink,r.cz*(1-sc));
+   r.group.visible=r.fade>0.012;
+   var cast=r.fade>0.35;
+   if(cast!==r.castOn){r.castOn=cast;for(var mi=0;mi<r.meshes.length;mi++)r.meshes[mi].castShadow=cast;shadowDirty=true;}
+   var glowT=((n===selected)?0.2:((n===hoverName&&viewMode==='province')?0.15:0.08))+r.liftExtra*0.014;
+   r.glow+=(glowT-r.glow)*kGlow;
+   var dimT=(selected&&n!==selected&&n!==hoverName&&viewMode==='province')?1:0;
+   r.dim+=(dimT-r.dim)*kGlow;
+   if(Math.abs(liftT-r.lift)>0.01||Math.abs(glowT-r.glow)>0.004||Math.abs(dimT-r.dim)>0.004)busyNow=true;
+   /* 材质颜色只在光影变化或该块辉光/变暗仍在过渡时重写，静止时零写入 */
+   if(needMats||Math.abs(r.glow-r.lastGlow)>0.0004||Math.abs(r.dim-r.lastDim)>0.0004||Math.abs(r.fade-r.lastFade)>0.0004){
+    r.lastGlow=r.glow; r.lastDim=r.dim; r.lastFade=r.fade;
+    r.topMat.opacity=r.fade; r.sideMat.opacity=r.fade;
+    var dw=r.fade>0.97;
+    if(r.topMat.depthWrite!==dw){r.topMat.depthWrite=dw;r.sideMat.depthWrite=dw;}
+    var opq=r.fade>0.995;
+    if(r.topMat.transparent===opq){r.topMat.transparent=!opq;r.sideMat.transparent=!opq;}
+    r.topMat.color.copy(skyCols.top).lerp(skyCols.dim,r.dim);
+    var hl=Math.max(0,Math.min(0.13,(r.glow-0.08)*0.8));
+    r.topMat.color.lerp(skyCols.edge,hl*(1-r.dim));
+    r.topMat.emissive.copy(skyCols.glowCol);
+    r.topMat.emissiveIntensity=r.glow*emisScale*(1-r.dim*0.55);
+    r.sideMat.color.copy(skyCols.side).lerp(skyCols.dim,r.dim*0.7);
+    r.sideMat.emissive.copy(skyCols.glowCol);
+    r.sideMat.emissiveIntensity=(0.10+r.glow*0.45)*emisScale*(1-r.dim*0.5);
+    r.lineMat.color.copy(skyCols.edge);
+    /* 描边压一档透明度：圆肩凹槽本身已能分界，线条只作柔和的界线提示，不再勒出硬边 */
+    r.lineMat.opacity=Math.min(1,edgeBase*0.7+r.glow*0.9)*(1-r.dim*0.35)*r.fade;
+    r.botLineMat.color.copy(skyCols.glowCol);
+    r.botLineMat.opacity=(0.22+r.glow*1.1)*Math.max(0.35,emisScale)*(1-r.dim*0.45)*r.fade;
+   }
+   /* 名称标签投影到屏幕，跟随区块升起；位移不足半像素不写 DOM */
+   var lab=it.lab;
+   if(lab){
+    tmpV.set(r.cx+(r.center.x-r.cx)*sc,
+     sc*r.center.y+r.lift+r.floatY+r.liftExtra-r.sink+mapGroup.position.y,
+     r.cz+(r.center.z-r.cz)*sc);
+    /* 标签跟随本块的错峰淡出/淡入，不再在过渡开始瞬间齐刷刷消失或结束时弹出 */
+    var lop=r.fade;
+    if(Math.abs(lop-r.labOp)>0.004){r.labOp=lop;lab.style.opacity=lop>=0.999?'':lop.toFixed(2);}
+    tmpV.project(camera);
+    var behind=tmpV.z>1;
+    if(behind!==r.labBehind){r.labBehind=behind;lab.style.display=behind?'none':'block';}
+    if(!behind){
+     var lx=(tmpV.x*0.5+0.5)*boxW, ly=(-tmpV.y*0.5+0.5)*boxH;
+     if(Math.abs(lx-r.labX)>=0.5||Math.abs(ly-r.labY)>=0.5){
+      r.labX=lx; r.labY=ly;
+      lab.style.transform='translate(-50%,-50%) translate('+lx.toFixed(1)+'px,'+ly.toFixed(1)+'px)';
+     }
+    }
+   }
+  }
+  /* 播放光影时阴影至多约 9 次/秒重绘（太阳连续移动，影子略滞后看不出），交互时即时 */
+  if(shadowDirty&&(!playing||trans||now-lastShadowMs>(smallScr?200:110))){
+   renderer.shadowMap.needsUpdate=true; shadowDirty=false; lastShadowMs=now;
+  }
+  updateCalloutProjection(dt);
+  renderer.render(scene,camera);
+  busyPrev=busyNow;
+  if(fpsSample){
+   workAcc+=performance.now()-workT0;
+   if(fpsN>=45){
+    var avg=fpsAcc/fpsN, workAvg=workAcc/fpsN;
+    fpsAcc=0; workAcc=0; fpsN=0;
+    if(now>fpsCooldown){
+     if(avg>0.0215||workAvg>11){
+      /* 降档阶梯：先降像素比 → 停轮播+减摇摆 → 关阴影+停摇摆（不回升，防抖动） */
+      if(dprCur>1){
+       dprCur=Math.max(1,dprCur-0.25);
+       renderer.setPixelRatio(dprCur); resize();
+      }else if(degradeLevel<1){
+       degradeLevel=1; swayScale=0.4; carouselOff=true;
+      }else if(degradeLevel<2){
+       degradeLevel=2; swayScale=0; sun.castShadow=false;
+      }
+      fpsCooldown=now+3000;
+     }else if(degradeLevel===0&&avg<0.0175&&workAvg<7&&dprCur<dprCap){
+      dprCur=Math.min(dprCap,dprCur+0.25);
+      renderer.setPixelRatio(dprCur); resize(); fpsCooldown=now+6000;
+     }
+    }
+   }
+  }
+ }
+ requestAnimationFrame(frame);
+}
+
+/* 初始无选中：16 州市全部落下，左上显示云南全省总览，随机 5–6 州轮播直接开始；
+   用户单击区块 / Dock / 搜索后才升起选中 */
+select(null,false);
+var bootTries=0;
+function boot3D(){
+ var loadingEl=document.getElementById('loading');
+ if(!window.THREE){ /* three.js 已 defer：UI 先画，库到达后再建模 */
+  if(++bootTries<60){setTimeout(boot3D,200);return;}
+ }
+ try{
+  if(!window.THREE)throw new Error('three.js 未加载');
+  init3D();
+  if(loadingEl){loadingEl.classList.add('off');
+   setTimeout(function(){loadingEl.style.display='none';},550);}
+  /* 加载期间若已用面板进入专属视图，补上飞入动画对齐状态 */
+  if(viewMode==='single'&&focusName&&enterRegionImpl){
+   viewMode='province'; enterRegionImpl(focusName);
+  }
+ }catch(err){
+  if(loadingEl)loadingEl.style.display='none';
+  document.getElementById('fallback').style.display='flex';
+  document.getElementById('zin').style.display='none';
+  document.getElementById('zout').style.display='none';
+  document.getElementById('zreset').style.display='none';
+ }
+}
+requestAnimationFrame(function(){requestAnimationFrame(function(){setTimeout(boot3D,0);});});

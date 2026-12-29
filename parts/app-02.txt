@@ -1,0 +1,1408 @@
+    "src": "https://commons.wikimedia.org/wiki/File:%E9%9B%B2%E5%8D%97%E5%B1%B1%E8%8C%B6-%E5%8D%8A%E9%87%8D%E7%93%A3_Camellia_reticulata_Semi-double_Form_-%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%9F%94%E6%B5%B7%E6%BF%B1%E5%85%AC%E5%9C%92_Taipo_Waterfront_Park,_Hong_Kong-_(14464673242).jpg"
+    },
+    {
+     "img": "assets/cded92c0f0f03a1e.jpg",
+     "cap": "‘Captain Rawes’品种花朵特写 · 波尔图植物园",
+     "credit": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Camellia_reticulata_%27Captain_Rawes%27_kz02.jpg"
+    }
+   ]
+  },
+  {
+   "role": "scenery",
+   "kind": "自然风光",
+   "name": "西山 · 滇池",
+   "latin": "",
+   "badge": "云南最大高原湖泊",
+   "text": "滇池水面辽阔，西山如睡美人横卧西岸。自西山龙门俯瞰，湖光与春城尽收眼底。",
+   "more": "滇池是金沙江水系的高原湖泊，海埂大坝一带冬季有红嘴鸥越冬。环湖湿地与西山森林共同构成昆明的生态屏障。",
+   "img": "assets/c568c5b9ae5ad742.jpg",
+   "credit": "Emitchan · CC BY 2.5 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%B1%B1%E8%BF%9C%E7%9C%BA%E6%BB%87%E6%B1%A0.jpg",
+   "anchorArch": "lake",
+   "gallery": [
+    {
+     "img": "assets/c568c5b9ae5ad742.jpg",
+     "cap": "西山远眺滇池",
+     "credit": "Emitchan · CC BY 2.5 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%B1%B1%E8%BF%9C%E7%9C%BA%E6%BB%87%E6%B1%A0.jpg"
+    },
+    {
+     "img": "assets/d100409ef32d54a6.jpg",
+     "cap": "滇池湖滨 · 绿树与湖岸",
+     "credit": "Ngguls · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:20260222_Kunming_Dianchi_Lake_12.jpg"
+    },
+    {
+     "img": "assets/4144832e0a7b8538.jpg",
+     "cap": "滇池落日 · 湖面与远山",
+     "credit": "Yumeto · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:20240501_Dian_Chi.jpg"
+    },
+    {
+     "img": "assets/2a0b30951df1c987.jpg",
+     "cap": "海埂大坝 · 渔船与越冬红嘴鸥",
+     "credit": "drnan tu from Shenzhen, China · CC BY-SA 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E6%BB%87%E6%B1%A0%E6%B5%B7%E5%9F%82_DSC_0906_(8508723073).jpg"
+    }
+   ]
+  }
+ ],
+ "曲靖市": [
+  {
+   "role": "flagship",
+   "kind": "旗舰植物",
+   "name": "云南松",
+   "latin": "Pinus yunnanensis",
+   "badge": "滇中高原广布种",
+   "text": "滇中高原最常见的针叶树，伞形树冠、针叶三针一束。曲靖的山地丘陵上，云南松林连绵成片。",
+   "more": "云南松耐旱耐瘠薄，是高原荒山造林与水土保持的先锋树种，松脂与木材亦为重要林产。",
+   "img": "assets/779850853ffd4152.jpg",
+   "credit": "Greg Grossmeier from San Francisco · CC BY-SA 2.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Pinus_yunnanensis_Yulongxueshan.jpg",
+   "gallery": [
+    {
+     "img": "assets/779850853ffd4152.jpg",
+     "cap": "云南松 · 玉龙雪山山麓",
+     "credit": "Greg Grossmeier from San Francisco · CC BY-SA 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Pinus_yunnanensis_Yulongxueshan.jpg"
+    },
+    {
+     "img": "assets/2f23a94efdc3bdfc.jpg",
+     "cap": "云南松林 · 丽江山地",
+     "credit": "Richard Fuller · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Pinus_yunnanensis_tree_(02).jpg"
+    },
+    {
+     "img": "assets/08777fbd54b34464.jpg",
+     "cap": "针叶与球果 · 迪庆",
+     "credit": "Felix Puff · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Pinus_yunnanensis_needles_(01).jpg"
+    },
+    {
+     "img": "assets/cd87b1134ddbe039.jpg",
+     "cap": "树冠与球果 · 仰望",
+     "credit": "Shiqi Zhou · CC BY 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Pinus_yunnanensis_female_cone_(03).jpg"
+    }
+   ]
+  },
+  {
+   "role": "flower",
+   "kind": "代表花卉",
+   "name": "罗平油菜花",
+   "latin": "Brassica napus",
+   "badge": "百万亩花海 · 早春",
+   "text": "每年二三月，罗平坝子油菜花连片盛开，金黄花海与喀斯特孤峰相映，被誉为中国最美的油菜花海之一。",
+   "more": "罗平地处滇、桂、黔三省交界，油菜种植面积广、花期早。花海与九龙瀑布、多依河同属一条春季赏花线路。",
+   "img": "assets/83c6dc017adc209e.jpg",
+   "credit": "Fanghong · CC BY-SA 3.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Canola_field_in_Luoping.JPG",
+   "gallery": [
+    {
+     "img": "assets/83c6dc017adc209e.jpg",
+     "cap": "罗平油菜花海与孤峰",
+     "credit": "Fanghong · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Canola_field_in_Luoping.JPG"
+    },
+    {
+     "img": "assets/f1b7016bf5347553.jpg",
+     "cap": "罗平坝子 · 花田与村寨",
+     "credit": "Anders Johnson · CC BY 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Luoping_-_panoramio_(2).jpg"
+    },
+    {
+     "img": "assets/b8bd5815ba71199b.jpg",
+     "cap": "花海与喀斯特孤峰",
+     "credit": "Anders Johnson · CC BY 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Luoping_-_panoramio_(1).jpg"
+    }
+   ]
+  },
+  {
+   "role": "scenery",
+   "kind": "自然风光",
+   "name": "九龙瀑布",
+   "latin": "",
+   "badge": "罗平 · 梯级瀑布群",
+   "text": "九龙河上的梯级瀑布群，十级跌水层层相连，丰水期气势磅礴，枯水期秀美清幽。",
+   "more": "瀑布群位于罗平县九龙镇，河水自高原坝子跌入峡谷。春季油菜花开时，瀑布与花海同框，是滇东标志性景观。",
+   "img": "assets/b808076b14b90525.jpg",
+   "credit": "Zhangmoon618 · CC BY-SA 3.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Jiulong_waterfalls_in_Luoping,_Yunnan,_China.jpg",
+   "anchorArch": "river",
+   "gallery": [
+    {
+     "img": "assets/b808076b14b90525.jpg",
+     "cap": "九龙瀑布群",
+     "credit": "Zhangmoon618 · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Jiulong_waterfalls_in_Luoping,_Yunnan,_China.jpg"
+    },
+    {
+     "img": "assets/5292fdec19ae8002.jpg",
+     "cap": "九龙瀑布群 · 梯级跌水",
+     "credit": "Anders Johnson · CC BY 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Jiulong_Waterfalls_-_panoramio_(7).jpg"
+    },
+    {
+     "img": "assets/4a1adfbbb52d35b0.jpg",
+     "cap": "神龙瀑布近景",
+     "credit": "Zhangmoon618 · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:The_Shenlong_waterfall_in_Luoping.jpg"
+    },
+    {
+     "img": "assets/9ebab4209f1f42f2.jpg",
+     "cap": "瀑布与九龙河谷 · 航拍视角",
+     "credit": "储油站 · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E9%BE%99%E7%80%91%E5%B8%83%E7%BE%A4-%E9%A3%8E%E5%85%89_(22324).jpg"
+    }
+   ]
+  }
+ ],
+ "玉溪市": [
+  {
+   "role": "flagship",
+   "kind": "旗舰植物",
+   "name": "海菜花",
+   "latin": "Ottelia acuminata",
+   "badge": "国家二级保护野生植物",
+   "text": "沉水植物，白色小花浮于水面，俗称“水性杨花”。它对水质极为敏感，是高原湖泊生态的试金石。",
+   "more": "海菜花曾广布于云南高原湖泊，因水质变化一度锐减，如今在抚仙湖、洱海等湖泊逐步恢复。花与嫩茎亦是当地时令食材。",
+   "img": "assets/7b1df0a99c76240f.jpg",
+   "credit": "阿橋 HQ · CC BY-SA 2.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E8%8F%9C%E8%8A%B1_Ottelia_acuminata_-%E9%BA%97%E6%B1%9F%E9%BB%91%E9%BE%8D%E6%BD%AD%E5%85%AC%E5%9C%92_Lijiang,_China-_(9229896728).jpg",
+   "gallery": [
+    {
+     "img": "assets/7b1df0a99c76240f.jpg",
+     "cap": "海菜花 · 丽江黑龙潭",
+     "credit": "阿橋 HQ · CC BY-SA 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E8%8F%9C%E8%8A%B1_Ottelia_acuminata_-%E9%BA%97%E6%B1%9F%E9%BB%91%E9%BE%8D%E6%BD%AD%E5%85%AC%E5%9C%92_Lijiang,_China-_(9229896728).jpg"
+    },
+    {
+     "img": "assets/f4886220e9dadfc6.jpg",
+     "cap": "海菜花浮出水面 · 大理洱海观察记录",
+     "credit": "Shiqi Zhou · CC BY · iNaturalist",
+     "src": "https://www.inaturalist.org/observations/190982784"
+    },
+    {
+     "img": "assets/42cfdf2bd1c182b9.jpg",
+     "cap": "波叶海菜花（变种）特写 · 宁蒗观察记录",
+     "credit": "Jiao Sun (孙娇) · CC BY · iNaturalist",
+     "src": "https://www.inaturalist.org/observations/322554650"
+    },
+    {
+     "img": "assets/da5fca96cfe57f8b.jpg",
+     "cap": "波叶海菜花湖面花群 · 泸沽湖",
+     "credit": "Ping an Chang · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E6%B3%A2%E8%91%89%E6%B5%B7%E8%8F%9C%E8%8A%B1_20190928185642_02.jpg"
+    }
+   ]
+  },
+  {
+   "role": "flower",
+   "kind": "代表花卉",
+   "name": "荷花",
+   "latin": "Nelumbo nucifera",
+   "badge": "湖滨夏日 · 出水芙蓉",
+   "text": "抚仙湖、星云湖沿岸荷塘连片，盛夏粉白荷花与海菜花同湖绽放，一高一低相映成趣。",
+   "more": "荷花是玉溪湖滨湿地的夏季主角，莲藕、莲子为地方特产，澄江藕粉即以湖藕制成。",
+   "img": "assets/71ed14cd3c67b86d.jpg",
+   "credit": "J. Patrick Fischer · CC BY-SA 4.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:20240819_171042_Beijing.jpg",
+   "gallery": [
+    {
+     "img": "assets/71ed14cd3c67b86d.jpg",
+     "cap": "荷花",
+     "credit": "J. Patrick Fischer · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:20240819_171042_Beijing.jpg"
+    },
+    {
+     "img": "assets/9c406a485ef4385a.jpg",
+     "cap": "荷花盛开 · 粉瓣黄蕊",
+     "credit": "Famartin · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:2026-08-26_08_30_27_Lotus_flower_in_the_Capital_Health_Medical_Center_-_Hopewell_pond_in_Hopewell_Township,_Mercer_County,_New_Jersey.jpg"
+    },
+    {
+     "img": "assets/cb448cba4f50e90c.jpg",
+     "cap": "荷塘全景 · 莲叶连片",
+     "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Sacred_lotus_leaves_and_flowers_covering_a_pond_in_Don_Det_Laos.jpg"
+    },
+    {
+     "img": "assets/5ca8737e23e2de0f.jpg",
+     "cap": "荷花花苞 · 出水初绽",
+     "credit": "Cartonfox · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Lotus_flowers_in_Dongzi_Cultural_Park_Scenic_Area,_Dezhou_2.jpg"
+    }
+   ]
+  },
+  {
+   "role": "scenery",
+   "kind": "自然风光",
+   "name": "抚仙湖",
+   "latin": "",
+   "badge": "蓄水量居云南湖泊之首",
+   "text": "断陷深水湖，水质清澈、蓄水量居云南湖泊之首。禄充、孤山、月亮湾一带是亲水赏湖的去处。",
+   "more": "抚仙湖平均水深逾八十米，湖底有古建筑遗迹的传说与考古发现。湖畔澄江是寒武纪化石产地，列入世界自然遗产。",
+   "img": "assets/60e35b441ac46d9f.jpg",
+   "credit": "N509FZ · CC BY-SA 4.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Sunset_at_Fuxian_Lake_(20210318185138).jpg",
+   "anchorArch": "lake",
+   "gallery": [
+    {
+     "img": "assets/60e35b441ac46d9f.jpg",
+     "cap": "抚仙湖落日",
+     "credit": "N509FZ · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Sunset_at_Fuxian_Lake_(20210318185138).jpg"
+    },
+    {
+     "img": "assets/ba3cd03a6e0c25da.jpg",
+     "cap": "抚仙湖与湖畔城镇",
+     "credit": "Yumeto · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:20251216_Fuxian_Hu_(144523).jpg"
+    },
+    {
+     "img": "assets/06d9ae053850ca57.jpg",
+     "cap": "湖滨草滩 · 清澈浅水",
+     "credit": "Yumeto · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:20251216_Fuxian_Hu_(140330).jpg"
+    },
+    {
+     "img": "assets/b3efef7fab8a899c.jpg",
+     "cap": "湖面帆船 · 抚仙湖的日常",
+     "credit": "Kcx36 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E6%8A%9A%E4%BB%99%E6%B9%96_%E6%9C%88%E4%BA%AE%E6%B9%BE%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD_2025-08-08_04.jpg"
+    }
+   ]
+  }
+ ],
+ "保山市": [
+  {
+   "role": "flagship",
+   "kind": "旗舰植物",
+   "name": "大树杜鹃",
+   "latin": "Rhododendron protistum var. giganteum",
+   "badge": "极小种群野生植物",
+   "text": "世界最高大的杜鹃乔木，仅分布于腾冲高黎贡山一带，树高可达二十余米，花冠硕大。",
+   "more": "大树杜鹃野生种群数量稀少，是极小种群野生植物保护的代表物种。每年冬春，粉红花团缀满高大树冠。",
+   "img": "assets/ce4769636203ee8e.jpg",
+   "credit": "Eria Wei · CC BY-SA 4.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_protistum.jpg",
+   "gallery": [
+    {
+     "img": "assets/ce4769636203ee8e.jpg",
+     "cap": "大树杜鹃花序",
+     "credit": "Eria Wei · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_protistum.jpg"
+    },
+    {
+     "img": "assets/af65cd87478e077b.jpg",
+     "cap": "植株全貌 · 新西兰 Tannock Glen 栽培",
+     "credit": "Daderot · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_protistum_-_Tannock_Glen_-_Dunedin,_NZ_-_DSC03956.jpg"
+    },
+    {
+     "img": "assets/ec05a365c2087f8e.jpg",
+     "cap": "大树杜鹃变种幼株 · 美国 Mendocino 植物园",
+     "credit": "Daderot · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_protistum_var._giganteum_-_Mendocino_Coast_Botanical_Gardens_-_DSC02093.JPG"
+    }
+   ]
+  },
+  {
+   "role": "flower",
+   "kind": "代表花卉",
+   "name": "大树杜鹃花",
+   "latin": "Rhododendron protistum var. giganteum",
+   "badge": "冬春盛放 · 花团如簇",
+   "text": "大树杜鹃的花序硕大，花色粉红至乳白，单朵花径可逾十厘米，远望如云霞栖于林冠。",
+   "more": "花期集中在冬末春初，是高黎贡山最早报春的信号之一。传粉昆虫与鸟类为之聚集，林间生机盎然。",
+   "img": "assets/43aeaf128633179f.jpg",
+   "credit": "Art Poskanzer from Berkeley, USA · CC BY 2.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_protistum_(8591655820).jpg",
+   "gallery": [
+    {
+     "img": "assets/43aeaf128633179f.jpg",
+     "cap": "大树杜鹃花",
+     "credit": "Art Poskanzer from Berkeley, USA · CC BY 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_protistum_(8591655820).jpg"
+    },
+    {
+     "img": "assets/e436570b98ebc8fb.jpg",
+     "cap": "大树杜鹃花序 · 白花带紫斑",
+     "credit": "Bernard Spragg. NZ from Christchurch, New Zealand · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_Protistum_(8199524688).jpg"
+    }
+   ]
+  },
+  {
+   "role": "scenery",
+   "kind": "自然风光",
+   "name": "高黎贡山",
+   "latin": "",
+   "badge": "世界生物圈保护区",
+   "text": "南北走向的巨大山脉，垂直带谱完整，从河谷季雨林到高山草甸一山囊括，被誉为物种基因库。",
+   "more": "高黎贡山是三江并流世界自然遗产的组成部分，保山段以腾冲、隆阳为门户，火山地热与原始森林同属一域。",
+   "img": "assets/f3ef0177478cc92f.jpg",
+   "credit": "Knautzen · CC BY 2.0 de · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Gaoligongshan_IMGP5778.jpeg",
+   "anchorArch": "greenPeak",
+   "gallery": [
+    {
+     "img": "assets/f3ef0177478cc92f.jpg",
+     "cap": "高黎贡山",
+     "credit": "Knautzen · CC BY 2.0 de · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Gaoligongshan_IMGP5778.jpeg"
+    },
+    {
+     "img": "assets/b8297274c5307e97.jpg",
+     "cap": "高黎贡山彩色湿地 · 高山沼泽",
+     "credit": "Claire liy · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:2.the_colorful_wetland_of_gaoligongshan_mountian.jpg"
+    },
+    {
+     "img": "assets/e86fc191d4105d36.jpg",
+     "cap": "皇冠山及附近山峰 · 高黎贡山",
+     "credit": "瑞丽江的河水 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E7%9A%87%E5%86%A0%E5%B1%B1%E5%8F%8A%E9%99%84%E8%BF%91%E5%B1%B1%E5%B3%B0_-_2024-06-01.jpg"
+    },
+    {
+     "img": "assets/4419177c346e4954.jpg",
+     "cap": "高黎贡山匹河段 · 山峦层叠",
+     "credit": "瑞丽江的河水 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E9%BB%8E%E8%B4%A1%E5%B1%B1%E5%8C%B9%E6%B2%B3%E4%B9%A1%E5%9C%B0%E7%95%8C_-_2024-06-01_02.jpg"
+    }
+   ]
+  }
+ ],
+ "昭通市": [
+  {
+   "role": "flagship",
+   "kind": "旗舰植物",
+   "name": "珙桐",
+   "latin": "Davidia involucrata",
+   "badge": "国家一级保护野生植物",
+   "text": "孑遗植物，两片白色大苞片托着花序，远望如白鸽栖枝，又称“鸽子树”。乌蒙山保护区内有成片分布。",
+   "more": "珙桐是第三纪孑遗植物的代表，野生种群多分布于西南山地。花期在春末，苞片由绿转白，是山林中最醒目的信号。",
+   "img": "assets/2eb2bd8378419be4.jpg",
+   "credit": "Wikimedia Commons 贡献者 · CC BY-SA 3.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Davidia.jpg",
+   "gallery": [
+    {
+     "img": "assets/2eb2bd8378419be4.jpg",
+     "cap": "珙桐 · 白鸽栖枝",
+     "credit": "Wikimedia Commons 贡献者 · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Davidia.jpg"
+    },
+    {
+     "img": "assets/ec8e243f6df65b5c.jpg",
+     "cap": "珙桐大树全貌 · 意大利 Villa Taranto 花园",
+     "credit": "Wolfgang Sauber · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Villa_Taranto_-_Davidia_Involucrata.jpg"
+    },
+    {
+     "img": "assets/2dbb2e1f302369da.jpg",
+     "cap": "满树白苞如鸽群 · 法国 Sens 花园",
+     "credit": "Thomon · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Sens_jardin_Davidia_involucrata.jpg"
+    },
+    {
+     "img": "assets/9605901938f475b9.jpg",
+     "cap": "树冠仰望 · 白苞垂枝",
+     "credit": "Djuna Vaesen · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Davidia_Involicrata_(Vaantjesboom_of_zakdoekenboom)_in_Botanische_tuin.jpg"
+    }
+   ]
+  },
+  {
+   "role": "flower",
+   "kind": "代表花卉",
+   "name": "珙桐花",
+   "latin": "Davidia involucrata",
+   "badge": "白鸽栖枝 · 春末花事",
+   "text": "珙桐的“花”其实是两片白色苞片，真正的花序居于其间，微风过处如鸽群振翅。",
+   "more": "苞片初为淡绿、盛开转乳白、凋谢前泛黄，一树之间可见三色。昭通乌蒙山是观赏野生珙桐的佳处。",
+   "img": "assets/4d0244c4ecef8031.jpg",
+   "credit": "Myrabella · CC BY-SA 4.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Davidia_involucrata_flowering_branch.jpg",
+   "gallery": [
+    {
+     "img": "assets/4d0244c4ecef8031.jpg",
+     "cap": "珙桐花枝",
+     "credit": "Myrabella · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Davidia_involucrata_flowering_branch.jpg"
+    },
+    {
+     "img": "assets/930fbb506553bc96.jpg",
+     "cap": "珙桐花枝 · 苞片初展",
+     "credit": "Krzysztof Ziarnek, Kenraiz · CC BY 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Davidia_involucrata_kz05.jpg"
+    },
+    {
+     "img": "assets/5bf9acb08149c7a1.jpg",
+     "cap": "白苞与花序特写",
+     "credit": "Tsugakuh · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Taschentuchbaum_(Davidia_involucrata)_DSC_0282.jpg"
+    },
+    {
+     "img": "assets/a185b36e6fed5fe1.jpg",
+     "cap": "花序细节 · 深色花心",
+     "credit": "Dwergenpaartje · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Davidiana_involucrata_detail_Villa_Jacoba.jpg"
+    }
+   ]
+  },
+  {
+   "role": "scenery",
+   "kind": "自然风光",
+   "name": "大山包草甸湿地",
+   "latin": "",
+   "badge": "黑颈鹤重要越冬地",
+   "text": "高原草甸与湖泊湿地相连，冬季黑颈鹤成群越冬，清晨的鹤鸣与雾气是滇东北的冬日名片。",
+   "more": "大山包位于昭通市昭阳区西部，海拔三千米上下，是国家级自然保护区。跳墩河、大海子一带为观鹤核心区。",
+   "img": "assets/7c381afa1a1babcf.jpg",
+   "credit": "hilloo · CC BY-SA 3.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%B5%B7%E5%AD%90%E9%BB%91%E9%A2%88%E9%B9%A4_-_panoramio.jpg",
+   "anchorArch": "meadow",
+   "gallery": [
+    {
+     "img": "assets/7c381afa1a1babcf.jpg",
+     "cap": "大山包大海子黑颈鹤",
+     "credit": "hilloo · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%B5%B7%E5%AD%90%E9%BB%91%E9%A2%88%E9%B9%A4_-_panoramio.jpg"
+    },
+    {
+     "img": "assets/ef1b098bbf7eb0d9.jpg",
+     "cap": "大山包草甸 · 黑颈鹤群与湖泊",
+     "credit": "陈永发 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Q30025129-%E9%BB%91%E9%A2%88%E9%B9%A4.jpg"
+    },
+    {
+     "img": "assets/84292b0f9948d5df.jpg",
+     "cap": "黑颈鹤在水边起落",
+     "credit": "爵士鼓手 · CC BY 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E9%BB%91%E9%A2%88%E9%B9%A42-%E7%88%B5%E5%A3%AB%E9%BC%93%E6%89%8B_-_panoramio.jpg"
+    },
+    {
+     "img": "assets/8d72ef0377737019.jpg",
+     "cap": "鸡公山云海 · 崖壁之上",
+     "credit": "hilloo · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%B1%B1%E5%8C%85%E4%BA%91%E6%B5%B7_-_panoramio_(2).jpg"
+    }
+   ]
+  }
+ ],
+ "丽江市": [
+  {
+   "role": "flagship",
+   "kind": "旗舰植物",
+   "name": "玉龙蕨",
+   "latin": "Sorolepidium glaciale",
+   "badge": "高山特有蕨类",
+   "text": "产于玉龙雪山高山带，低矮丛生于雪线附近的流石滩与草甸，是极端高山环境中的蕨类代表。",
+   "more": "玉龙蕨叶片厚实、密被鳞毛，以抵御高山强辐射与低温。图廊照片为台湾高山的研究级观察记录（学名异名 Polystichum glaciale），与玉龙雪山种群同种，模式标本即采自玉龙山。",
+   "img": "assets/b1d3aebe1eebc8ba.jpg",
+   "credit": "crothfels · CC BY · iNaturalist",
+   "src": "https://www.inaturalist.org/observations/375830931",
+   "gallery": [
+    {
+     "img": "assets/b1d3aebe1eebc8ba.jpg",
+     "cap": "玉龙蕨生境 · 高山岩缝（台湾观察记录）",
+     "credit": "crothfels · CC BY · iNaturalist",
+     "src": "https://www.inaturalist.org/observations/375830931"
+    },
+    {
+     "img": "assets/00baa6ef7fd49359.jpg",
+     "cap": "叶片特写 · 密被鳞毛",
+     "credit": "crothfels · CC BY · iNaturalist",
+     "src": "https://www.inaturalist.org/observations/375830931"
+    },
+    {
+     "img": "assets/7882491947219c74.jpg",
+     "cap": "羽叶全貌 · 草甸石隙间",
+     "credit": "曾昱承 Yu-Cheng Zeng · CC BY · iNaturalist",
+     "src": "https://www.inaturalist.org/observations/263637055"
+    }
+   ]
+  },
+  {
+   "role": "flower",
+   "kind": "代表花卉",
+   "name": "大白杜鹃",
+   "latin": "Rhododendron decorum",
+   "badge": "高山杜鹃 · 花大洁白",
+   "text": "滇西北高山杜鹃的代表，花冠宽钟形、洁白带香，春夏之交在玉龙雪山山麓连片盛开。",
+   "more": "大白杜鹃分布于海拔两千五百米以上的山地灌丛与林缘。丽江的杜鹃花季自低海拔向高山推进，可持续数月。",
+   "img": "assets/f80aee76d49797a8.jpg",
+   "credit": "Daderot · CC0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_decorum_-_RHS_Garden_Harlow_Carr_-_North_Yorkshire,_England_-_DSC01272.jpg",
+   "gallery": [
+    {
+     "img": "assets/f80aee76d49797a8.jpg",
+     "cap": "大白杜鹃",
+     "credit": "Daderot · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_decorum_-_RHS_Garden_Harlow_Carr_-_North_Yorkshire,_England_-_DSC01272.jpg"
+    },
+    {
+     "img": "assets/35f5409fb25d5e77.jpg",
+     "cap": "大白杜鹃花序 · 白花初开",
+     "credit": "Ulf Eliasson · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_decorum.JPG"
+    },
+    {
+     "img": "assets/81dc14702a5a68e6.jpg",
+     "cap": "单朵花特写 · 沈阳植物园",
+     "credit": "阿橋 HQ · CC BY-SA 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%99%BD%E6%9D%9C%E9%B5%91_Rhododendron_decorum_-%E7%80%8B%E9%99%BD%E6%A4%8D%E7%89%A9%E5%9C%92_Shenyang_Botanical_Garden,_China-_(9229858300).jpg"
+    },
+    {
+     "img": "assets/6eb96c7c94373e1b.jpg",
+     "cap": "植株全貌 · 英国 Caerhays 花园",
+     "credit": "Daderot · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_decorum_-_Caerhayes_Castle_gardens_-_Cornwall,_England_-_DSC03035.jpg"
+    }
+   ]
+  },
+  {
+   "role": "scenery",
+   "kind": "自然风光",
+   "name": "玉龙雪山",
+   "latin": "",
+   "badge": "北半球纬度最低的雪山之一",
+   "text": "十三峰连绵如玉龙横卧，主峰扇子陡海拔5596米。雪山与丽江古城、蓝月谷构成滇西北的经典画面。",
+   "more": "玉龙雪山是纳西族的神山，现代冰川发育于低纬高山。山脚的甘海子、云杉坪与冰川公园是主要游览区域。",
+   "img": "assets/4c349e9e7f27a598.jpg",
+   "credit": "Munford · CC BY-SA 3.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Yulong_mount.jpg",
+   "anchorArch": "snowPeak",
+   "gallery": [
+    {
+     "img": "assets/4c349e9e7f27a598.jpg",
+     "cap": "玉龙雪山",
+     "credit": "Munford · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Yulong_mount.jpg"
+    },
+    {
+     "img": "assets/1a46af4211506768.jpg",
+     "cap": "玉龙雪山全景 · 山麓草甸",
+     "credit": "祝鱼贵 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:20260224_%E4%BB%8E%E4%B8%BD%E6%B1%9F%E9%9B%AA%E5%B1%B1%E8%A7%82%E5%85%89%E7%81%AB%E8%BD%A6%E7%9C%BA%E6%9C%9B%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1_13.jpg"
+    },
+    {
+     "img": "assets/536570c33ca51eb6.jpg",
+     "cap": "虎跳峡仰望玉龙雪山",
+     "credit": "fish4fish · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:20130528%E9%87%91%E6%B2%99%E6%B1%9F%E8%99%8E%E8%B7%B3%E5%B3%A1%E6%99%AF%E5%8C%BA%E4%B8%9C%E7%8E%AF%E7%BA%BF%E8%B7%AF%E4%B8%8A%E4%BB%B0%E6%9C%9B%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B13_-_panoramio.jpg"
+    },
+    {
+     "img": "assets/f9fba4daf908f414.jpg",
+     "cap": "云杉坪索道 · 森林之上",
+     "credit": "Colin W · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Gondolas,_Jade_Dragon_Snow_Mountain_-_panoramio.jpg"
+    }
+   ]
+  }
+ ],
+ "普洱市": [
+  {
+   "role": "flagship",
+   "kind": "旗舰植物",
+   "name": "思茅松",
+   "latin": "Pinus kesiya var. langbianensis",
+   "badge": "南亚热带山地速生松",
+   "text": "核心分布区在普洱，树干通直、生长迅速，是南亚热带山地森林的建群树种之一。",
+   "more": "思茅松耐旱、适应性强，松脂产量高。普洱的山地间，思茅松林与茶园、季风常绿阔叶林交错分布。",
+   "img": "assets/171a30d6b228fd02.jpg",
+   "credit": "Obsidian Soul · CC0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Pinus_kesiya_(Benguet_pine)_in_Bukidnon,_Philippines_01.jpg",
+   "gallery": [
+    {
+     "img": "assets/171a30d6b228fd02.jpg",
+     "cap": "思茅松林",
+     "credit": "Obsidian Soul · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Pinus_kesiya_(Benguet_pine)_in_Bukidnon,_Philippines_01.jpg"
+    },
+    {
+     "img": "assets/13cbd0f310d6f4df.jpg",
+     "cap": "思茅松林 · 菲律宾 Bukidnon",
+     "credit": "Obsidian Soul · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Pinus_kesiya_(Benguet_pine)_in_Bukidnon,_Philippines_02.jpg"
+    },
+    {
+     "img": "assets/9aeb84e9b6562dda.jpg",
+     "cap": "针叶与雄球花",
+     "credit": "Ben Costamagna · CC BY 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Pinus_kesiya_male_cone_(04).jpg"
+    },
+    {
+     "img": "assets/a118aa0a1cf39fdb.jpg",
+     "cap": "雌球果特写",
+     "credit": "Cheryl Stinchcomb · CC BY 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Pinus_kesiya_female_cone_(04).jpg"
+    }
+   ]
+  },
+  {
+   "role": "flower",
+   "kind": "代表花卉",
+   "name": "金钗石斛",
+   "latin": "Dendrobium nobile",
+   "badge": "兰科 · 附生于树石",
+   "text": "普洱山林间的附生兰，冬春开花，花瓣粉白、唇瓣带紫斑。石斛是普洱重要的林下药材与观赏植物。",
+   "more": "金钗石斛分布于云南南部山地，常附生于树干与岩石。普洱发展林下石斛种植，兼顾生态与生计。",
+   "img": "assets/7ac10ed2a7b816d4.jpg",
+   "credit": "sunoochi from Sapporo, Hokkaido, Japan · CC BY 2.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Dendrobium_nobile_fma._carnea_%27F._Arima%27_CHM_JOGA_SM-CCM_JGP_Lindl.,_Gen._Sp._Orchid._Pl._79_(1830)_(32604461517).jpg",
+   "gallery": [
+    {
+     "img": "assets/7ac10ed2a7b816d4.jpg",
+     "cap": "金钗石斛花",
+     "credit": "sunoochi from Sapporo, Hokkaido, Japan · CC BY 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Dendrobium_nobile_fma._carnea_%27F._Arima%27_CHM_JOGA_SM-CCM_JGP_Lindl.,_Gen._Sp._Orchid._Pl._79_(1830)_(32604461517).jpg"
+    },
+    {
+     "img": "assets/4076c6c50e11af4c.jpg",
+     "cap": "金钗石斛花序 · 附生于树干",
+     "credit": "Wilfredor · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Dendrobium_nobile_in_bloom,_S%C3%A3o_Jos%C3%A9_dos_Pinhais.jpg"
+    },
+    {
+     "img": "assets/b2ecd18b40670b69.jpg",
+     "cap": "附生生境 · 林冠之下",
+     "credit": "Indonesiagood · CC BY 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Anggrek_Dendrobium_Nobile_di_Bale_Tani.jpg"
+    },
+    {
+     "img": "assets/fce949d653ecd9cc.jpg",
+     "cap": "花朵特写 · 唇瓣紫斑",
+     "credit": "阿橋 HQ · CC BY-SA 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E9%87%B5%E7%9F%B3%E6%96%9B_Dendrobium_nobile_-%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park-_(9200945180).jpg"
+    }
+   ]
+  },
+  {
+   "role": "scenery",
+   "kind": "自然风光",
+   "name": "景迈山古茶林",
+   "latin": "",
+   "badge": "世界文化遗产 · 2023",
+   "text": "澜沧县景迈山上，古茶树与森林共生、村寨环绕茶林，是茶文化景观的活态样本。",
+   "more": "景迈山古茶林文化景观于2023年列入世界文化遗产名录。布朗族、傣族村寨世代守护茶林，林茶共生延续千年。",
+   "img": "assets/d5428d1724d6fd80.jpg",
+   "credit": "919sth. · CC BY-SA 4.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Old_Tea_Forest_of_the_Jingmai_Mountain.jpg",
+   "anchorArch": "teaHill",
+   "gallery": [
+    {
+     "img": "assets/d5428d1724d6fd80.jpg",
+     "cap": "景迈山古茶林",
+     "credit": "919sth. · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Old_Tea_Forest_of_the_Jingmai_Mountain.jpg"
+    },
+    {
+     "img": "assets/db322711375a2bb8.jpg",
+     "cap": "景迈山云海 · 茶林之上",
+     "credit": "Liuxingy · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E6%BE%9C%E6%B2%A7_%E6%99%AF%E8%BF%88%E5%B1%B1%E4%B9%8B%E5%90%91%E7%BF%81%E5%9F%BA%E5%8F%A4%E5%AF%A8%E4%B9%8B%E5%8D%97%E7%9A%84%E5%B1%B1%E8%84%89%E6%9C%9B%E5%8E%BB_02.jpg"
+    },
+    {
+     "img": "assets/d001ab23a8808b9c.jpg",
+     "cap": "景迈山村寨与茶林",
+     "credit": "Zhangmoon618 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E8%BF%88%E5%A4%A7%E5%AF%A8%E4%B8%8E%E6%99%AF%E8%BF%88%E5%B1%B1.jpg"
+    },
+    {
+     "img": "assets/61e232f4ffdc6012.jpg",
+     "cap": "景迈山蜂王树 · 古茶林中的大树",
+     "credit": "Zhangmoon618 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E8%BF%88%E5%B1%B1%E8%9C%82%E7%8E%8B%E6%A0%91.jpg"
+    }
+   ]
+  }
+ ],
+ "临沧市": [
+  {
+   "role": "flagship",
+   "kind": "旗舰植物",
+   "name": "古茶树",
+   "latin": "Camellia sinensis var. assamica",
+   "badge": "古茶树群落 · 茶文化遗产",
+   "text": "双江冰岛、勐库大雪山一带古茶树成片分布，树龄数百年的茶树与森林共生，是普洱茶的重要源头。",
+   "more": "勐库古茶园与茶文化系统是重要的农业文化遗产。临沧古茶树以大叶种为主，冰岛、昔归等山头茶闻名遐迩。",
+   "img": "assets/b0134a66ac34f0a0.jpg",
+   "credit": "Steffen Bauer SaatPilot · CC BY 4.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Camellia_sinensis_var._assamica_(Assam_tea),_flowers_and_flower_buds_on_a_tea_plantation_(SaatPilot).jpg",
+   "gallery": [
+    {
+     "img": "assets/b0134a66ac34f0a0.jpg",
+     "cap": "大叶种茶树花与花苞",
+     "credit": "Steffen Bauer SaatPilot · CC BY 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Camellia_sinensis_var._assamica_(Assam_tea),_flowers_and_flower_buds_on_a_tea_plantation_(SaatPilot).jpg"
+    },
+    {
+     "img": "assets/7518a76ee2795fc5.jpg",
+     "cap": "双江勐库古茶园与茶文化系统 · 石碑与古茶树",
+     "credit": "瑞丽江的河水 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8D%97%E5%8F%8C%E6%B1%9F%E5%8B%90%E5%BA%93%E5%8F%A4%E8%8C%B6%E5%9B%AD%E4%B8%8E%E8%8C%B6%E6%96%87%E5%8C%96%E7%B3%BB%E7%BB%9F_-_2024-10-10.jpg"
+    },
+    {
+     "img": "assets/e56827a50a2615b9.jpg",
+     "cap": "普洱茶树 · 西双版纳植物园",
+     "credit": "Yumeto · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:20251225_Pu%E2%80%99er_tea_tree_in_the_Xishuangbanna_Tropical_Botanical_Garden,_Chinese_Academy_of_Sciences.jpg"
+    },
+    {
+     "img": "assets/34611d4b17cc64ba.jpg",
+     "cap": "大叶种茶树叶丛 · 新西兰奥克兰植物园",
+     "credit": "Krzysztof Golik · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Camellia_sinensis_var._assamica_in_Auckland_Botanic_Gardens.jpg"
+    }
+   ]
+  },
+  {
+   "role": "flower",
+   "kind": "代表花卉",
+   "name": "茶树花",
+   "latin": "Camellia sinensis var. assamica",
+   "badge": "秋冬开花 · 白花黄蕊",
+   "text": "茶树在秋冬开出白色小花，黄蕊点点，清香淡雅。古茶园花开时节，蜂群穿梭于茶林之间。",
+   "more": "茶树花与茶果同株相见是茶树的生物学特点。图中为大叶种茶树的花朵特写，与临沧古茶树同属一变种。",
+   "img": "assets/c2fddfb45549f6ec.jpg",
+   "credit": "Steffen Bauer SaatPilot · CC BY 4.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Camellia_sinensis_var._assamica_(Assam_tea),_close-up_of_a_white_flower_(SaatPilot).jpg",
+   "gallery": [
+    {
+     "img": "assets/c2fddfb45549f6ec.jpg",
+     "cap": "茶树花特写",
+     "credit": "Steffen Bauer SaatPilot · CC BY 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Camellia_sinensis_var._assamica_(Assam_tea),_close-up_of_a_white_flower_(SaatPilot).jpg"
+    },
+    {
+     "img": "assets/6b47144c08fe5534.jpg",
+     "cap": "茶树花开 · 白花点点",
+     "credit": "Anton Zelenov · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Tea_flower_close_up.jpg"
+    },
+    {
+     "img": "assets/4329959adc442e03.jpg",
+     "cap": "茶花特写 · 白瓣黄蕊",
+     "credit": "Jakub Serych · Public domain · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Flower_of_camellia_sinensis.jpg"
+    },
+    {
+     "img": "assets/191bd093bd9e8bde.jpg",
+     "cap": "花丛与叶",
+     "credit": "Eric Chan W.C · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Camellia_sinensis_(flowers).JPG"
+    }
+   ]
+  },
+  {
+   "role": "scenery",
+   "kind": "自然风光",
+   "name": "澜沧江",
+   "latin": "",
+   "badge": "纵贯临沧东部",
+   "text": "澜沧江自北向南流经临沧东部，峡谷深切、江面开阔，临翔段两岸青山对峙。",
+   "more": "澜沧江在临沧境内接纳多条支流，沿江分布着茶山与傣族、拉祜族村寨，是滇西南的生态廊道。",
+   "img": "assets/c7a7f8581fc79f5c.jpg",
+   "credit": "瑞丽江的河水 · CC BY-SA 4.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:%E6%BE%9C%E6%B2%A7%E6%B1%9F_-_%E6%99%AF%E8%B0%B7%E4%B8%B4%E7%BF%94%E6%AE%B5_-_%E8%88%AA%E6%8B%8D_-_2024-10-09_02.jpg",
+   "anchorArch": "river",
+   "gallery": [
+    {
+     "img": "assets/c7a7f8581fc79f5c.jpg",
+     "cap": "澜沧江景谷临翔段航拍",
+     "credit": "瑞丽江的河水 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E6%BE%9C%E6%B2%A7%E6%B1%9F_-_%E6%99%AF%E8%B0%B7%E4%B8%B4%E7%BF%94%E6%AE%B5_-_%E8%88%AA%E6%8B%8D_-_2024-10-09_02.jpg"
+    },
+    {
+     "img": "assets/2e0f96542b492317.jpg",
+     "cap": "澜沧江与两岸田园",
+     "credit": "瑞丽江的河水 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E6%BE%9C%E6%B2%A7%E6%B1%9F_-_%E6%99%AF%E8%B0%B7%E4%B8%B4%E7%BF%94%E6%AE%B5_-_2024-10-09_02.jpg"
+    },
+    {
+     "img": "assets/9d676295daf72a56.jpg",
+     "cap": "江峡相依 · 临沧段",
+     "credit": "瑞丽江的河水 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E6%BE%9C%E6%B2%A7%E6%B1%9F_-_%E6%99%AF%E8%B0%B7%E4%B8%B4%E7%BF%94%E6%AE%B5_-_2024-10-09_01.jpg"
+    },
+    {
+     "img": "assets/19ade58789189cc2.jpg",
+     "cap": "澜沧江航拍 · 峡谷江面",
+     "credit": "瑞丽江的河水 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E6%BE%9C%E6%B2%A7%E6%B1%9F_-_%E6%99%AF%E8%B0%B7%E4%B8%B4%E7%BF%94%E6%AE%B5_-_%E8%88%AA%E6%8B%8D_-_2024-10-09_03.jpg"
+    }
+   ]
+  }
+ ],
+ "楚雄彝族自治州": [
+  {
+   "role": "flagship",
+   "kind": "旗舰植物",
+   "name": "攀枝花苏铁",
+   "latin": "Cycas panzhihuaensis",
+   "badge": "国家一级保护野生植物",
+   "text": "古老的苏铁类植物，羽状大叶自粗短茎端展开，分布于元谋、牟定一带金沙江干热河谷。",
+   "more": "苏铁类是恐龙时代的孑遗类群，攀枝花苏铁种群集中于金沙江流域干热河谷，耐旱而生长缓慢。",
+   "img": "assets/98c15cc59c243a78.jpg",
+   "credit": "Stickpen · Public domain · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Cycaspanzhihuaensis.jpg",
+   "gallery": [
+    {
+     "img": "assets/98c15cc59c243a78.jpg",
+     "cap": "攀枝花苏铁",
+     "credit": "Stickpen · Public domain · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Cycaspanzhihuaensis.jpg"
+    },
+    {
+     "img": "assets/24c360056d9fe471.jpg",
+     "cap": "攀枝花苏铁全貌 · 攀枝花观察记录",
+     "credit": "Wang.QG · CC BY · iNaturalist",
+     "src": "https://www.inaturalist.org/observations/312227937"
+    },
+    {
+     "img": "assets/b984831428273905.jpg",
+     "cap": "植株全貌 · 美国 Zilker 植物园",
+     "credit": "Daderot · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Cycas_panzhihuaensis_-_Zilker_Botanical_Garden_-_Austin,_Texas_-_DSC08951.jpg"
+    },
+    {
+     "img": "assets/ac72cd93ee5155eb.jpg",
+     "cap": "球花特写 · 茎端新生",
+     "credit": "Rhododendrites · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Cycas_panzhihuaensis_strobilus_(60448).jpg"
+    }
+   ]
+  },
+  {
+   "role": "flower",
+   "kind": "代表花卉",
+   "name": "马缨花",
+   "latin": "Rhododendron delavayi",
+   "badge": "彝乡春花 · 火红如炬",
+   "text": "马缨杜鹃花色火红，冬春之交在楚雄山地盛开，与彝族火把节的火焰意象彼此呼应。",
+   "more": "马缨花是滇中、滇西山地常见的杜鹃，分布海拔跨度大。花开时节，山坡如燃起团团火焰。",
+   "img": "assets/78e6d93dbc29a1f6.jpg",
+   "credit": "Eria Wei · CC BY-SA 4.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_delavayi_%E9%A9%AC%E7%BC%A8%E6%9D%9C%E9%B9%83.jpg",
+   "gallery": [
+    {
+     "img": "assets/78e6d93dbc29a1f6.jpg",
+     "cap": "马缨杜鹃",
+     "credit": "Eria Wei · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Rhododendron_delavayi_%E9%A9%AC%E7%BC%A8%E6%9D%9C%E9%B9%83.jpg"
+    },
+    {
+     "img": "assets/2320c9c1bef92de4.jpg",
+     "cap": "马缨杜鹃灌丛 · 泰国因他暖山观察记录",
+     "credit": "Jean-Paul Boerekamps · CC0 · iNaturalist",
+     "src": "https://www.inaturalist.org/observations/68999398"
+    },
+    {
+     "img": "assets/cdc8248a02981f2b.jpg",
+     "cap": "山地生境 · 因他暖山花开坡面",
+     "credit": "Jean-Paul Boerekamps · CC0 · iNaturalist",
+     "src": "https://www.inaturalist.org/observations/68999398"
+    },
+    {
+     "img": "assets/ca42c9915e8f36ef.jpg",
+     "cap": "单朵红花特写 · 因他暖山",
+     "credit": "呂一起(Lyu yi-chi) · CC BY · iNaturalist",
+     "src": "https://www.inaturalist.org/observations/260168131"
+    }
+   ]
+  },
+  {
+   "role": "scenery",
+   "kind": "自然风光",
+   "name": "元谋土林",
+   "latin": "",
+   "badge": "干热河谷的土柱奇观",
+   "text": "元谋盆地中土柱林立、沟壑纵横，是干热气候与流水侵蚀共同塑造的地貌奇观，色泽随日光变幻。",
+   "more": "元谋是元谋人化石发现地，土林与古人类遗址同属一域。清晨与黄昏的低角度光线最能显出土林的层次。",
+   "img": "assets/cb88e4620e45468e.jpg",
+   "credit": "zhanyoun · CC BY-SA 3.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:%E5%85%83%E8%B0%8B%E5%9C%9F%E6%9E%97_-_panoramio.jpg",
+   "anchorArch": "greenPeak",
+   "gallery": [
+    {
+     "img": "assets/cb88e4620e45468e.jpg",
+     "cap": "元谋土林",
+     "credit": "zhanyoun · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E5%85%83%E8%B0%8B%E5%9C%9F%E6%9E%97_-_panoramio.jpg"
+    },
+    {
+     "img": "assets/2060d674267d6d1e.jpg",
+     "cap": "元谋土林全景 · 夕照",
+     "credit": "Kcx36 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E5%85%83%E8%B0%8B%E7%89%A9%E8%8C%82%E5%9C%9F%E6%9E%97_01.jpg"
+    },
+    {
+     "img": "assets/2a55ca5793cd1097.jpg",
+     "cap": "土柱林立 · 蓝天之下",
+     "credit": "zhanyoun · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E6%99%AF_-_panoramio_-_zhanyoun.jpg"
+    },
+    {
+     "img": "assets/128c2f1f37598766.jpg",
+     "cap": "土林近景 · 沟壑纵横",
+     "credit": "Lph4444 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Earth_forest3.jpg"
+    }
+   ]
+  }
+ ],
+ "红河哈尼族彝族自治州": [
+  {
+   "role": "flagship",
+   "kind": "旗舰植物",
+   "name": "桫椤",
+   "latin": "Alsophila spinulosa",
+   "badge": "国家二级保护野生植物",
+   "text": "木本蕨类，茎干高耸、羽叶如伞，见于屏边大围山等湿润山地，是恐龙时代的活化石。",
+   "more": "桫椤类曾是远古森林的主角，如今退守于热带、亚热带湿润沟谷。大围山是红河州桫椤的重要分布地。",
+   "img": "assets/639b9ffbc52ddeb0.jpg",
+   "credit": "Wikimedia Commons 贡献者 · CC BY 3.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Cyathea_spinulosa.jpg",
+   "gallery": [
+    {
+     "img": "assets/639b9ffbc52ddeb0.jpg",
+     "cap": "桫椤",
+     "credit": "Wikimedia Commons 贡献者 · CC BY 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Cyathea_spinulosa.jpg"
+    },
+    {
+     "img": "assets/9956a00ae358e21e.jpg",
+     "cap": "桫椤全貌 · 台湾溪头，高干羽叶如伞",
+     "credit": "Ping an Chang · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E6%A1%AB%E6%AC%8F_Alsophila_spinulosa_20211202084921_06.jpg"
+    },
+    {
+     "img": "assets/1349b218f8c41348.jpg",
+     "cap": "林下桫椤 · 台湾溪头湿润沟谷",
+     "credit": "Ping an Chang · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E6%A1%AB%E6%AC%8F_Alsophila_spinulosa_20211202084921_07.jpg"
+    },
+    {
+     "img": "assets/4126c800a3e2adc6.jpg",
+     "cap": "羽叶特写",
+     "credit": "Dinesh Valke from Thane, India · CC BY-SA 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Cyathea_spinulosa_Wall._ex_Hook._(51956890119).jpg"
+    }
+   ]
+  },
+  {
+   "role": "flower",
+   "kind": "代表花卉",
+   "name": "木棉花",
+   "latin": "Bombax ceiba",
+   "badge": "干热河谷 · 英雄花",
+   "text": "木棉先花后叶，冬春之交枝头缀满橙红大花，红河、元江干热河谷沿岸尤为醒目。",
+   "more": "木棉耐旱、速生，是干热河谷的标志树种。花开时节，傣族村寨与江岸同被染红。",
+   "img": "assets/355d05f4a34eb635.jpg",
+   "credit": "Jubayer 2005 · CC BY 4.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Bombax_ceiba_flower_in_Bangladesh.jpg%E0%A5%A4.jpg",
+   "gallery": [
+    {
+     "img": "assets/355d05f4a34eb635.jpg",
+     "cap": "木棉花",
+     "credit": "Jubayer 2005 · CC BY 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Bombax_ceiba_flower_in_Bangladesh.jpg%E0%A5%A4.jpg"
+    },
+    {
+     "img": "assets/03cbc136811ecb5f.jpg",
+     "cap": "木棉花特写 · 橙红五瓣",
+     "credit": "V C Balakrishnan · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Bombax_ceiba_(1).JPG_-_Photo_by_V_C_Balakrishnan.jpg"
+    },
+    {
+     "img": "assets/caf1e5c7e9437624.jpg",
+     "cap": "木棉花枝与远山 · 先花后叶",
+     "credit": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Bombax_ceiba_kz03.jpg"
+    },
+    {
+     "img": "assets/6ae5cd79ffc80a80.jpg",
+     "cap": "枝头花簇",
+     "credit": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Bombax_ceiba_kz02.jpg"
+    }
+   ]
+  },
+  {
+   "role": "scenery",
+   "kind": "自然风光",
+   "name": "元阳哈尼梯田",
+   "latin": "",
+   "badge": "世界文化遗产 · 2013",
+   "text": "哈尼族世代雕刻的山地梯田，冬春灌水时如镜面层层叠向天际，多依树、坝达是观日出的佳处。",
+   "more": "红河哈尼梯田于2013年列入世界文化遗产名录。森林、村寨、梯田、水系四素同构，是山地农耕文明的典范。",
+   "img": "assets/da2c75cc4092aa2e.jpg",
+   "credit": "N509FZ · CC BY-SA 4.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Duoyishu_Hani_Terraces_(20210320072517).jpg",
+   "anchorArch": "terrace",
+   "gallery": [
+    {
+     "img": "assets/da2c75cc4092aa2e.jpg",
+     "cap": "元阳多依树梯田日出",
+     "credit": "N509FZ · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Duoyishu_Hani_Terraces_(20210320072517).jpg"
+    },
+    {
+     "img": "assets/add666aa3c3ef716.jpg",
+     "cap": "哈尼梯田 · 夏日绿浪",
+     "credit": "xiquinhosilva · CC BY 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Hani_Rice_Terraces_(53696392854).jpg"
+    },
+    {
+     "img": "assets/1bc54bdb86649fbc.jpg",
+     "cap": "元阳梯田 · 水田与绿田相间",
+     "credit": "Anders Johnson · CC BY 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Yuanyang_-_panoramio_cropped.jpg"
+    },
+    {
+     "img": "assets/ebbdb6edbca486f2.jpg",
+     "cap": "冬春灌水 · 梯田如镜",
+     "credit": "Yulin Jia (U.S. Department of Agriculture: Dale Bumpers Nati · CC BY 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Rice_paddy_in_Yuanyang,_China.jpeg"
+    }
+   ]
+  }
+ ],
+ "文山壮族苗族自治州": [
+  {
+   "role": "flagship",
+   "kind": "旗舰植物",
+   "name": "华盖木",
+   "latin": "Pachylarnax sinica",
+   "badge": "国家一级保护野生植物",
+   "text": "仅分布于文山西畴、马关等地，树冠宽广如华盖，花大而洁白，是极度濒危的古老木兰科植物。",
+   "more": "华盖木野生个体稀少，种子萌发与幼苗存活不易，迁地保护与野外回归是其守护重点。",
+   "img": "assets/ab95c563ff80a5ff.jpg",
+   "credit": "Daderot · CC0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Magnolia_sinica_(Manglietiastrum_sinicum)_-_Mendocino_Coast_Botanical_Gardens_-_DSC02074.JPG",
+   "gallery": [
+    {
+     "img": "assets/ab95c563ff80a5ff.jpg",
+     "cap": "华盖木叶丛",
+     "credit": "Daderot · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Magnolia_sinica_(Manglietiastrum_sinicum)_-_Mendocino_Coast_Botanical_Gardens_-_DSC02074.JPG"
+    },
+    {
+     "img": "assets/3121c9511e7cfd6e.jpg",
+     "cap": "华盖木全貌 · 美国 Quarryhill 植物园",
+     "credit": "Daderot · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Magnolia_sinica_(Manglietiastrum_sinicum)_-_Quarryhill_Botanical_Garden_-_DSC03402.JPG"
+    },
+    {
+     "img": "assets/308f7c988f0bdff9.jpg",
+     "cap": "叶丛特写 · 轮生大叶",
+     "credit": "Daderot · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Magnolia_sinica_(Manglietiastrum_sinicum)_-_Quarryhill_Botanical_Garden_-_DSC03405.JPG"
+    },
+    {
+     "img": "assets/cd319b10d96b2483.jpg",
+     "cap": "生境与形态图版 · 论文图",
+     "credit": "Lei Cai, Detuan Liu, Fengmao Yang, Rengang Zhang, Quanzheng  · CC BY 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Magnolia_sinica_habitat_and_morphological_characteristics.jpg"
+    }
+   ]
+  },
+  {
+   "role": "flower",
+   "kind": "代表花卉",
+   "name": "麻栗坡兜兰",
+   "latin": "Paphiopedilum malipoense",
+   "badge": "兰科 · 文山特产",
+   "text": "以麻栗坡县命名的兜兰，唇瓣如兜、花色黄绿带纹，是文山喀斯特山地的兰科珍品。",
+   "more": "麻栗坡兜兰分布于文山南部石灰岩山地，野外种群稀少。兜兰属植物整体受保护，观赏以栽培个体为宜。",
+   "img": "assets/8e62041e9bca9edf.jpg",
+   "credit": "Ronincmc · CC BY-SA 4.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Jade_Slipper_Orchid_3890.jpg",
+   "gallery": [
+    {
+     "img": "assets/8e62041e9bca9edf.jpg",
+     "cap": "麻栗坡兜兰",
+     "credit": "Ronincmc · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Jade_Slipper_Orchid_3890.jpg"
+    },
+    {
+     "img": "assets/50ce9da144015dfe.jpg",
+     "cap": "麻栗坡兜兰特写 · 兜状唇瓣",
+     "credit": "Geoff McKay from Palmerston North, New Zealand · CC BY 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Paphiopedilum_malipoense_(50386433423).jpg"
+    },
+    {
+     "img": "assets/9f2696f5512f5b9e.jpg",
+     "cap": "双花同枝 · 栽培个体",
+     "credit": "Manfred Werner - Tsui · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Paphiopedilum_malipoense_-_Internationale_Orchideen-_und_Tillandsienschau_Blumeng%C3%A4rten_Hirschstetten_2016_a.jpg"
+    },
+    {
+     "img": "assets/eddcab7dde9698ec.jpg",
+     "cap": "浅色花型 · 栽培品种",
+     "credit": "sunoochi from Sapporo, Hokkaido, Japan · CC BY 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Paphiopedilum_malipoense_%27Suigyoku%27_S.C.Chen_%26_Z.H.Tsi,_Acta_Phytotax._Sin._22_119_(1984)_(40453908322).jpg"
+    }
+   ]
+  },
+  {
+   "role": "scenery",
+   "kind": "自然风光",
+   "name": "普者黑",
+   "latin": "",
+   "badge": "喀斯特峰林湖泊",
+   "text": "丘北普者黑孤峰林立、湖泊相连，夏日荷花满湖，峰林倒影如水墨长卷。",
+   "more": "普者黑是滇东南喀斯特地貌的代表，湖泊、峰林、溶洞与彝族村寨相依，属国家湿地公园。",
+   "img": "assets/8919c94b5d12ed9e.jpg",
+   "credit": "Zhangmoon618 · CC BY-SA 3.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Puzhehei_in_Yunnan,_China.jpg",
+   "anchorArch": "karst",
+   "gallery": [
+    {
+     "img": "assets/8919c94b5d12ed9e.jpg",
+     "cap": "普者黑峰林湖泊",
+     "credit": "Zhangmoon618 · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Puzhehei_in_Yunnan,_China.jpg"
+    },
+    {
+     "img": "assets/f7a96b831306caba.jpg",
+     "cap": "普者黑湖泊与峰林",
+     "credit": "Nyx Ning · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8D%97_%E6%99%AE%E8%80%85%E9%BB%91%E9%9C%B2%E8%90%A5%E5%8C%BA_-_panoramio.jpg"
+    },
+    {
+     "img": "assets/99b4bc7d484c4b5e.jpg",
+     "cap": "荷湖与喀斯特孤峰",
+     "credit": "Nyx Ning · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8D%97_%E6%99%AE%E8%80%85%E9%BB%91%E8%8D%B7%E5%A1%98%E6%99%AF%E8%89%B2_-_panoramio.jpg"
+    },
+    {
+     "img": "assets/9c7f54aed0e40961.jpg",
+     "cap": "普者黑溶洞 · 地下河",
+     "credit": "Anders Johnson · CC BY 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Puzhehei_Yunnan_-_panoramio_(9).jpg"
+    }
+   ]
+  }
+ ],
+ "西双版纳傣族自治州": [
+  {
+   "role": "flagship",
+   "kind": "旗舰植物",
+   "name": "望天树",
+   "latin": "Parashorea chinensis",
+   "badge": "国家一级保护野生植物",
+   "text": "热带雨林最高层乔木，通直高干冲出林冠，树高可达六十米以上，是版纳雨林的标志种。",
+   "more": "望天树林是我国热带雨林的代表类型，勐腊一带保存较完整。林下板根、绞杀与附生植物共同构成雨林奇观。",
+   "img": "assets/e98c3ab4afcc0c71.jpg",
+   "credit": "Hungda · CC BY-SA 3.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Parashorea_chinensis_Cho_chi.JPG",
+   "gallery": [
+    {
+     "img": "assets/e98c3ab4afcc0c71.jpg",
+     "cap": "望天树树干与林冠",
+     "credit": "Hungda · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Parashorea_chinensis_Cho_chi.JPG"
+    },
+    {
+     "img": "assets/05e5b2eb5125a2e2.jpg",
+     "cap": "望天树全貌 · 冲出林冠的高干",
+     "credit": "Sun Jiao (Interaccoonale) · CC BY 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Shorea_wangtianshuea.jpg"
+    }
+   ]
+  },
+  {
+   "role": "flower",
+   "kind": "代表花卉",
+   "name": "鸡蛋花",
+   "latin": "Plumeria rubra",
+   "badge": "傣乡庭院 · 清香洁白",
+   "text": "鸡蛋花白瓣黄心、清香浓郁，是版纳傣族村寨与寺院庭院中常见的花木，几乎全年可见花。",
+   "more": "鸡蛋花原产热带美洲，在版纳的热带气候中长势旺盛，落花常被拾作供花与头饰。",
+   "img": "assets/0fba0fd776d0bcbd.jpg",
+   "credit": "Craig Franklin · CC BY-SA 3.0 au · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:BCBG_Plumeria_rubra_01.jpg",
+   "gallery": [
+    {
+     "img": "assets/0fba0fd776d0bcbd.jpg",
+     "cap": "鸡蛋花",
+     "credit": "Craig Franklin · CC BY-SA 3.0 au · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:BCBG_Plumeria_rubra_01.jpg"
+    },
+    {
+     "img": "assets/26abf64cf7fe0df8.jpg",
+     "cap": "鸡蛋花 · 白瓣粉边",
+     "credit": "Carlos A. Padrón P · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Plumeria_rubra_01-06-2023.jpg"
+    },
+    {
+     "img": "assets/5c81f88703aa3550.jpg",
+     "cap": "花簇 · 园艺色型",
+     "credit": "Marisankar Mk · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Plumeria_rubra_flowers_or_p.rupa.jpg"
+    },
+    {
+     "img": "assets/b6f3bc25e8eabb8b.jpg",
+     "cap": "枝头初花与叶",
+     "credit": "Dinkun Chen · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Plumeria_rubra_in_China_(8).jpg"
+    }
+   ]
+  },
+  {
+   "role": "scenery",
+   "kind": "自然风光",
+   "name": "野象谷热带雨林",
+   "latin": "",
+   "badge": "亚洲象家园",
+   "text": "勐养一带的热带雨林沟谷，亚洲象时常出没，林冠栈道可俯瞰雨林层次。",
+   "more": "西双版纳国家级自然保护区是我国热带雨林与亚洲象保护的核心区域，澜沧江穿境而过。",
+   "img": "assets/a7f608380883cac6.jpg",
+   "credit": "zhanyoun · CC BY-SA 3.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:%E9%87%8E%E8%B1%A1%E8%B0%B7%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97_-_panoramio.jpg",
+   "anchorArch": "rainforest",
+   "gallery": [
+    {
+     "img": "assets/a7f608380883cac6.jpg",
+     "cap": "野象谷热带雨林",
+     "credit": "zhanyoun · CC BY-SA 3.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E9%87%8E%E8%B1%A1%E8%B0%B7%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97_-_panoramio.jpg"
+    },
+    {
+     "img": "assets/bb9ebb3519791e14.jpg",
+     "cap": "版纳植物园雨林 · 林下幽深",
+     "credit": "Yumeto · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:20251225_Tropical_rainforest_in_the_Xishuangbanna_Tropical_Botanical_Garden,_Chinese_Academy_of_Sciences.jpg"
+    },
+    {
+     "img": "assets/3e8764a5d6364b63.jpg",
+     "cap": "林冠栈道 · 俯瞰雨林",
+     "credit": "Hanno Böck · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Elephantvalley-walkway.jpg"
+    },
+    {
+     "img": "assets/21426d1ec93e3216.jpg",
+     "cap": "雨林林冠全景",
+     "credit": "維基小霸王 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E9%87%8E%E8%B1%A1%E8%B0%B7%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97%E6%99%AF%E5%8C%BA_107.jpg"
+    }
+   ]
+  }
+ ],
+ "大理白族自治州": [
+  {
+   "role": "flagship",
+   "kind": "旗舰植物",
+   "name": "苍山冷杉",
+   "latin": "Abies delavayi",
+   "badge": "苍山高山针叶林建群种",
+   "text": "苍山高海拔针叶林的建群树种，塔形树冠挺立于云雾之间，与杜鹃灌丛构成苍山的高山植被带。",
+   "more": "苍山冷杉分布于海拔三千米上下，耐寒耐阴。苍山十九峰的雪线之下，冷杉林是水源涵养的屏障。",
+   "img": "assets/f6b7bcd9296ce573.jpg",
+   "credit": "SarahDepper on Flickr · CC BY 2.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Abies_delavayi_Cangshan1.jpg",
+   "gallery": [
+    {
+     "img": "assets/f6b7bcd9296ce573.jpg",
+     "cap": "苍山冷杉林",
+     "credit": "SarahDepper on Flickr · CC BY 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Abies_delavayi_Cangshan1.jpg"
+    },
+    {
+     "img": "assets/fe680816c5b6a6be.jpg",
+     "cap": "苍山冷杉林 · 苍山高海拔带",
+     "credit": "Sarah Jamerson · CC BY-SA 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Abies_delavayi_Cangshan3.jpg"
+    },
+    {
+     "img": "assets/c1b1d3d9013638d1.jpg",
+     "cap": "冷杉林与云雾峡谷 · 苍山",
+     "credit": "SarahDepper on Flickr · CC BY 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Abies_delavayi_Cangshan2.jpg"
+    },
+    {
+     "img": "assets/8645c430caa37bda.jpg",
+     "cap": "球果特写 · 紫黑色直立球果",
+     "credit": "S. Rae from Scotland, UK · CC BY 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Abies_delavayi_-_Flickr_-_S._Rae_(1).jpg"
+    }
+   ]
+  },
+  {
+   "role": "flower",
+   "kind": "代表花卉",
+   "name": "马缨杜鹃",
+   "latin": "Rhododendron delavayi",
+   "badge": "苍山春花 · 红艳满坡",
+   "text": "苍山山麓至中山带，马缨杜鹃冬春盛开，红花与苍山雪峰、洱海碧波同框，是大理的春日名片。",
+   "more": "大理的杜鹃种类丰富，花期随海拔梯次推进。苍山杜鹃与山茶同为白族庭院与山野的常见花木。",
+   "img": "assets/5467311685c66777.jpg",
+   "credit": "阿橋 HQ · CC BY-SA 2.0 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:%E9%A6%AC%E7%BA%93%E6%9D%9C%E9%B5%91_Rhododendron_delavayi_-%E6%98%86%E6%98%8E%E9%87%91%E6%AE%BF%E6%A4%8D%E7%89%A9%E5%9C%92_Kunming_YuanLin_Botanic_Gardens,_China-_(25314659357).jpg",
+   "gallery": [
+    {
+     "img": "assets/5467311685c66777.jpg",
+     "cap": "马缨杜鹃 · 昆明金殿",
+     "credit": "阿橋 HQ · CC BY-SA 2.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:%E9%A6%AC%E7%BA%93%E6%9D%9C%E9%B5%91_Rhododendron_delavayi_-%E6%98%86%E6%98%8E%E9%87%91%E6%AE%BF%E6%A4%8D%E7%89%A9%E5%9C%92_Kunming_YuanLin_Botanic_Gardens,_China-_(25314659357).jpg"
+    },
+    {
+     "img": "assets/29ddacb9fa75b96a.jpg",
+     "cap": "马缨杜鹃山地生境 · 泰国因他暖山观察记录",
+     "credit": "dhfischer · CC BY · iNaturalist",
+     "src": "https://www.inaturalist.org/observations/264756073"
+    },
+    {
+     "img": "assets/717481d4e1b9c12b.jpg",
+     "cap": "红花与苔藓枝干 · 因他暖山",
+     "credit": "dhfischer · CC BY · iNaturalist",
+     "src": "https://www.inaturalist.org/observations/264756073"
+    },
+    {
+     "img": "assets/45ec55e050ec8c9d.jpg",
+     "cap": "马缨杜鹃红花 · 美国加州大学植物园",
+     "credit": "Stickpen · Public domain · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Rhododendronarboreumdelavayi.jpg"
+    }
+   ]
+  },
+  {
+   "role": "scenery",
+   "kind": "自然风光",
+   "name": "洱海",
+   "latin": "",
+   "badge": "苍山洱海 · 风花雪月",
+   "text": "高原湖泊洱海西倚苍山、东临坝子，环湖村镇与湿地相连，渔舟与水鸟是湖面的日常。",
+   "more": "洱海是云南第二大高原湖泊，大理古城、喜洲、双廊环湖分布。苍山雪、洱海月并称大理风花雪月之二。",
+   "img": "assets/5f538f17d0a638a3.jpg",
+   "credit": "Ariel Steiner (Asteiner) · CC BY 2.5 · Wikimedia Commons",
+   "src": "https://commons.wikimedia.org/wiki/File:Erhai_lake,_Yunnan,_China.jpg",
+   "anchorArch": "lake",
+   "gallery": [
+    {
+     "img": "assets/5f538f17d0a638a3.jpg",
+     "cap": "洱海",
+     "credit": "Ariel Steiner (Asteiner) · CC BY 2.5 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Erhai_lake,_Yunnan,_China.jpg"
+    },
+    {
+     "img": "assets/559c8f7e27eaceca.jpg",
+     "cap": "洱海湖滨 · 岩石与垂柳",
+     "credit": "GeorgeFH · CC0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:Erhai_Lake_in_January_2023.jpg"
+    },
+    {
+     "img": "assets/bb258931ea013671.jpg",
+     "cap": "生态廊道 · 湖畔绿地",
+     "credit": "Jonashtand · CC BY-SA 4.0 · Wikimedia Commons",
+     "src": "https://commons.wikimedia.org/wiki/File:202605_Views_of_Erhai_from_the_Ecological_Corridor_31.jpg"
+    },
+    {
+     "img": "assets/c32f6165ecf65432.jpg",
+     "cap": "洱海静水与苍山云影",
+     "credit": "Kcx36 · CC BY-SA 4.0 · Wikimedia Commons",
+     "src":

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0b1626">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>云南省交互地图</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0d2a26"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"></head>
+<body>
+<section class="mapcard" id="mapcard">
+<svg class="orbit-line" viewBox="0 0 1000 640" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+   <defs>
+    <linearGradient id="orbitBackFade" gradientUnits="userSpaceOnUse" x1="40" y1="325" x2="970" y2="325" gradientTransform="rotate(-13 505 325)">
+     <stop offset="0" stop-color="#f7fbff" stop-opacity=".45"/>
+     <stop offset=".5" stop-color="#f7fbff" stop-opacity=".12"/>
+     <stop offset="1" stop-color="#f7fbff" stop-opacity=".45"/>
+    </linearGradient>
+    <linearGradient id="orbitFrontFade" gradientUnits="userSpaceOnUse" x1="40" y1="325" x2="970" y2="325" gradientTransform="rotate(-13 505 325)">
+     <stop offset="0" stop-color="#f7fbff" stop-opacity=".45"/>
+     <stop offset=".5" stop-color="#f7fbff" stop-opacity=".85"/>
+     <stop offset="1" stop-color="#f7fbff" stop-opacity=".45"/>
+    </linearGradient>
+   </defs>
+   <path class="arc-back" d="M 40 325 A 465 178 0 0 1 970 325" transform="rotate(-13 505 325)" vector-effect="non-scaling-stroke"/>
+   <path class="arc-front" d="M 40 325 A 465 178 0 0 0 970 325" transform="rotate(-13 505 325)" vector-effect="non-scaling-stroke"/>
+  </svg>
+<div class="night-stars" aria-hidden="true">
+   <i style="left:12.3%;top:6.1%;--s:.9px;--o:.31"></i>
+   <i class="tw" style="left:19.2%;top:9.4%;--s:1.6px;--o:.71;--d:6.7s"></i>
+   <i style="left:20.7%;top:11.8%;--s:.8px;--o:.26"></i>
+   <i style="left:18.4%;top:13.1%;--s:1.1px;--o:.44"></i>
+   <i style="left:27.8%;top:5.7%;--s:1.3px;--o:.52"></i>
+   <i style="left:34.6%;top:8.2%;--s:.9px;--o:.34"></i>
+   <i style="left:40.5%;top:6.4%;--s:.9px;--o:.36"></i>
+   <i style="left:38.9%;top:13.7%;--s:1px;--o:.29"></i>
+   <i style="left:15.1%;top:17.9%;--s:1.4px;--o:.58"></i>
+   <i style="left:24.5%;top:18.3%;--s:.8px;--o:.24"></i>
+   <i class="tw" style="left:31.2%;top:16.9%;--s:1.7px;--o:.76;--d:5.9s"></i>
+   <i style="left:32.5%;top:19.4%;--s:.9px;--o:.37"></i>
+   <i style="left:37.4%;top:17.6%;--s:.8px;--o:.27"></i>
+   <i style="left:12.9%;top:24.6%;--s:1px;--o:.33"></i>
+   <i style="left:21.9%;top:24.9%;--s:1.2px;--o:.47"></i>
+   <i style="left:28.9%;top:25.8%;--s:1.1px;--o:.41"></i>
+   <i style="left:66.2%;top:84.1%;--s:.9px;--o:.32"></i>
+   <i style="left:63.4%;top:88.7%;--s:1px;--o:.35"></i>
+   <i style="left:71.2%;top:92.3%;--s:1.5px;--o:.63"></i>
+   <i style="left:72.6%;top:90.1%;--s:.8px;--o:.25"></i>
+   <i style="left:70.1%;top:94.8%;--s:1.1px;--o:.42"></i>
+   <i style="left:75.3%;top:95.9%;--s:.9px;--o:.34"></i>
+   <i class="tw" style="left:77.5%;top:84.6%;--s:1.6px;--o:.74;--d:6.3s"></i>
+   <i style="left:80.6%;top:76.9%;--s:1.1px;--o:.44"></i>
+   <i style="left:83.8%;top:93.1%;--s:.9px;--o:.3"></i>
+   <i style="left:85.9%;top:90.4%;--s:1.2px;--o:.49"></i>
+   <i class="tw" style="left:88.1%;top:86.7%;--s:1.4px;--o:.66;--d:7.1s"></i>
+   <i style="left:92.8%;top:68.9%;--s:1.2px;--o:.46"></i>
+   <i style="left:90.2%;top:74.3%;--s:1px;--o:.38"></i>
+   <i style="left:94.7%;top:82.8%;--s:1.3px;--o:.55"></i>
+   <i style="left:96.3%;top:93.5%;--s:.8px;--o:.27"></i>
+  </div>
+  <div class="orbit-sun" id="orbitSun" aria-hidden="true"></div>
+  <div id="map3d" role="application" tabindex="0" aria-label="云南省16个州市三维交互地图：悬停州市区块会临时微升，单击区块升起选中、再单击已升起区块落下取消，快速双击同一区块进入该州市专属三维视图，按 Esc 或返回按钮回到全省总览，可拖动旋转、滚轮缩放。也可使用底部 Dock 切换州市、右侧抽屉查看详情。">
+   <div class="labels" id="labels" aria-hidden="true"></div>
+   <div class="loading" id="loading">地图加载中…</div>
+   <div class="fallback" id="fallback">三维地图未能启动（浏览器不支持 WebGL）。<br>仍可通过搜索、底部 Dock 与右侧抽屉查看每个州市的详情。</div>
+  </div>
+  <div class="focus-card" id="focusCard" aria-hidden="true"><strong id="focusTitle"></strong><span id="focusMeta"></span></div>
+  <div class="tip" id="tip"></div>
+</section>
+
+<div id="calloutLayer" aria-hidden="true">
+ <svg id="calloutSvg" aria-hidden="true" focusable="false">
+  <polyline id="calloutLine" points=""></polyline>
+  <circle id="calloutEnd" r="3.2" cx="-10" cy="-10"></circle>
+ </svg>
+ <div id="calloutDots"></div>
+ <article id="calloutCard" class="hide" aria-label="物种展示小窗口，点击展开详情"></article>
+</div>
+<div id="splitTag" aria-hidden="true"></div>
+<aside id="splitPanel" aria-label="物种详情" aria-hidden="true"></aside>
+
+<header class="hero" id="hero">
+ <p class="brand">YUNNAN · 植物王国</p>
+ <h1 id="heroPlace">云南</h1>
+ <div class="bignum"><b id="heroNum">39.41</b><span id="heroUnit">万 km² · 全省面积</span></div>
+ <p class="status" id="heroStatus">彩云之南，十六州市</p>
+ <div class="metrics" id="heroMetrics"></div>
+ <button class="back-btn" id="backBtn" type="button" disabled>← 返回全省</button>
+</header>
+
+<div class="hint"><span class="hint-desk"><b>单击</b>升起/落下 · <b>双击</b>进入专属视图 · 拖动旋转</span><span class="hint-mob"><b>单击</b>升起 · <b>双击</b>进入 · 双指缩放</span></div>
+
+<div class="topbar">
+ <button id="searchToggle" type="button" aria-label="搜索州市" aria-expanded="false"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+ <div class="search">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+  <input id="q" type="search" placeholder="搜索州市" aria-label="搜索州市，如大理、普洱、版纳" enterkeyhint="search" autocomplete="off">
+  <button id="searchCancel" type="button">取消</button>
+ </div>
+ <div class="sep" aria-hidden="true"></div>
+ <div class="controls">
+  <button id="zin" aria-label="放大地图">＋</button>
+  <button id="zout" aria-label="缩小地图">－</button>
+  <button id="zreset" class="reset" aria-label="重置视角"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9a8 8 0 1 1-.6 5"/><path d="M4 4v5h5"/></svg><span>重置视角</span></button>
+ </div>
+</div>
+
+<aside class="drawer" id="drawer">
+ <div class="drawer-head">
+  <div><span id="drawerKicker">州市详情</span><strong id="drawerTitle">云南总览</strong></div>
+  <button id="drawerToggle" type="button" aria-label="收起或展开详情抽屉" aria-expanded="true">⌄</button>
+ </div>
+ <nav class="tabs" role="tablist" aria-label="详情分类">
+  <button type="button" role="tab" data-tab="overview" class="on">概览</button>
+  <button type="button" role="tab" data-tab="plant">植物</button>
+  <button type="button" role="tab" data-tab="flower">花卉</button>
+  <button type="button" role="tab" data-tab="scenery">风光</button>
+ </nav>
+ <div class="drawer-body">
+  <section id="info" aria-live="polite"></section>
+  <p class="note">边界数据：阿里 DataV GeoAtlas 云南省（530000）下辖州市 GeoJSON，构建时嵌入本页。本图为<b>示意地图，非标准地图</b>（区块轮廓经圆润化平滑处理），不作为行政区划依据，正式使用请以自然资源主管部门审图号地图为准。面积为第二次全国土地调查结果，人口为 2020 年第七次全国人口普查常住人口（来源：<a href="https://zh.wikipedia.org/wiki/%E4%BA%91%E5%8D%97%E4%BA%BA" target="_blank" rel="noopener">云南省行政区划表</a>汇总）。24 小时光影为艺术示意：默认跟随本地时间，日出约 6:30、日落约 18:30，可拖动 Dock 中的时间轴或播放流转。每州市代表植物与花卉均真实分布于该州市，自然风光微缩景观按真实方位摆放；3D 形态为按真实特征制作的 Q 版黏土艺术化示意，非植物学图谱。专属视图标注小窗口与详情图廊中的真实照片来自 Wikimedia Commons 与 iNaturalist 开放授权图库，每条标注 2–4 张（全貌/特写/生境），逐张注明图注、作者、授权并链接原图页；玉龙蕨、贡山三尖杉为研究级观察记录，已注明学名异名与拍摄地，异地或植物园栽培拍摄亦在图注说明。</p>
+ </div>
+</aside>
+
+<nav class="dock" id="dock" aria-label="州市切换与 24 小时光影">
+ <div class="timebar" id="timebar" role="group" aria-label="24 小时光影时间轴">
+  <div class="tb-head">
+   <span class="tb-clock" id="tbClock">--:--</span>
+   <span class="tb-phase" id="tbPhase">—</span>
+   <span class="tb-live" id="tbLive">实时</span>
+  </div>
+  <div class="tb-trackwrap">
+   <input id="tbRange" type="range" min="0" max="24" step="0.01" value="12" aria-label="24 小时时刻，左右拖动改变日光月光">
+   <span class="tb-orb" aria-hidden="true">
+    <svg class="ic-sun" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="4.2" fill="currentColor" stroke="none"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M18.7 5.3l-1.8 1.8M7.1 16.9l-1.8 1.8"/></svg>
+    <svg class="ic-moon" width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M20.6 14.2A8.8 8.8 0 1 1 9.8 3.4a7.2 7.2 0 1 0 10.8 10.8z"/></svg>
+   </span>
+   <span class="tb-tick" style="--p:0">0</span>
+   <span class="tb-tick" style="--p:.25">6</span>
+   <span class="tb-tick" style="--p:.5">12</span>
+   <span class="tb-tick" style="--p:.75">18</span>
+   <span class="tb-tick" style="--p:1">24</span>
+  </div>
+  <div class="tb-btns">
+   <button id="tbPlay" type="button" aria-label="播放 24 小时光影流转"></button>
+   <button id="tbSpeed" type="button" aria-label="切换播放速度">1×</button>
+   <button id="tbNow" type="button" aria-label="回到现在"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9a8 8 0 1 1-.6 5"/><path d="M4 4v5h5"/><path d="M12 8v4l2.6 1.6"/></svg></button>
+  </div>
+ </div>
+ <div class="dock-sep" aria-hidden="true"></div>
+ <div class="chips" id="chips" aria-label="16 州市：点击升起选中，再点进入专属视图"></div>
+ <div class="empty" id="empty">没有匹配的州市，换个关键词试试。</div>
+</nav>
+
+<script>window.__libParts=["lib-00.txt", "lib-01.txt", "lib-02.txt", "lib-03.txt", "lib-04.txt", "lib-05.txt", "lib-06.txt", "lib-07.txt", "lib-08.txt", "lib-09.txt", "lib-10.txt", "lib-11.txt", "lib-12.txt", "lib-13.txt", "lib-14.txt", "lib-15.txt"];</script>
+<script>(async()=>{async function load(names){let c="";for(const n of names)c+=await(await fetch("parts/"+n)).text();const s=document.createElement("script");s.textContent=c;document.body.appendChild(s);}await load(window.__libParts||[]);await load(["app-00.txt", "app-01.txt", "app-02.txt", "app-03.txt", "app-04.txt", "app-05.txt"]);})();</script>
+<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');</script></body>
+</html>
