@@ -18,6 +18,8 @@ jobs:
           mkdir -p www
           cp index.html style.css manifest.webmanifest sw.js www/
           cp -r parts www/
+          mkdir -p www/assets
+while read f; do curl -sL "https://yunnan-zhiwu.vercel.app/assets/$f" -o "www/assets/$f"; done < assets-list.txt
       - name: Init Capacitor
         run: |
           npm init -y
